@@ -17,7 +17,7 @@
    "items": [
     {
      "id": "evnt_m0edzak95y",
-     "title": "Martina Hefter – Lesung",
+     "title": "Martina Hefter",
      "when": "Di 8.12.",
      "time": "19:30",
      "date": "2026-12-08",
@@ -32,6 +32,42 @@
      "label": "Tickets & Infos",
      "img": "a9e48ec80d006113.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_4dsz513b2j",
+     "title": "Fräulein Müller bitte zum Matriarchat",
+     "when": "Di 8.12.",
+     "time": "20:00",
+     "date": "2026-12-08",
+     "span": [
+      "2026-12-08",
+      "2026-12-08"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/fraulein-muller-bitte-zum-matriarchat-evnt_4dsz513b2j",
+     "label": "Tickets & Infos",
+     "img": "a1f22c632bd0bdb2.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Di–Di",
+     "time": "10:40",
+     "date": "2026-12-08",
+     "span": [
+      "2026-12-08",
+      "2026-12-08"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
@@ -123,7 +159,7 @@
    "items": [
     {
      "id": "evnt_m0edzak95y",
-     "title": "Martina Hefter – Lesung",
+     "title": "Martina Hefter",
      "when": "Di 8.12.",
      "time": "19:30",
      "date": "2026-12-08",
@@ -137,6 +173,24 @@
      "url": "https://louco.app/events/martina-hefter-nach-der-sonne-schauen-evnt_m0edzak95y",
      "label": "Tickets & Infos",
      "img": "a9e48ec80d006113.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_4dsz513b2j",
+     "title": "Fräulein Müller bitte zum Matriarchat",
+     "when": "Di 8.12.",
+     "time": "20:00",
+     "date": "2026-12-08",
+     "span": [
+      "2026-12-08",
+      "2026-12-08"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/fraulein-muller-bitte-zum-matriarchat-evnt_4dsz513b2j",
+     "label": "Tickets & Infos",
+     "img": "a1f22c632bd0bdb2.jpg",
      "multi": false
     },
     {
@@ -264,6 +318,24 @@
      "label": "Tickets & Infos",
      "img": "005ee85a9e6df279.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Di–Di",
+     "time": "10:40",
+     "date": "2026-12-08",
+     "span": [
+      "2026-12-08",
+      "2026-12-08"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
@@ -275,7 +347,7 @@
    "items": [
     {
      "id": "evnt_m0edzak95y",
-     "title": "Martina Hefter – Lesung",
+     "title": "Martina Hefter",
      "when": "Di 8.12.",
      "time": "19:30",
      "date": "2026-12-08",
@@ -289,6 +361,24 @@
      "url": "https://louco.app/events/martina-hefter-nach-der-sonne-schauen-evnt_m0edzak95y",
      "label": "Tickets & Infos",
      "img": "a9e48ec80d006113.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_4dsz513b2j",
+     "title": "Fräulein Müller bitte zum Matriarchat",
+     "when": "Di 8.12.",
+     "time": "20:00",
+     "date": "2026-12-08",
+     "span": [
+      "2026-12-08",
+      "2026-12-08"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/fraulein-muller-bitte-zum-matriarchat-evnt_4dsz513b2j",
+     "label": "Tickets & Infos",
+     "img": "a1f22c632bd0bdb2.jpg",
      "multi": false
     },
     {
@@ -416,6 +506,24 @@
      "label": "Tickets & Infos",
      "img": "005ee85a9e6df279.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Di–Di",
+     "time": "10:40",
+     "date": "2026-12-08",
+     "span": [
+      "2026-12-08",
+      "2026-12-08"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   }
