@@ -7,7 +7,62 @@
     "2026-12-07",
     "2026-12-07"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "ext_fb2ca1aac3",
+     "title": "Bonez MC & RAF Camora",
+     "when": "Mo 7.12.",
+     "time": "19:00",
+     "date": "2026-12-07",
+     "span": [
+      "2026-12-07",
+      "2026-12-07"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "ab 74,90 €",
+     "kind": "Konzerte",
+     "url": "https://www.eventim.de/event/bonez-mc-raf-camora-10-jahre-palmen-aus-plastik-arena-tour-2026-festhalle-frankfurt-21935622/",
+     "label": "Tickets & Infos",
+     "img": "1306ddc647c263e4.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s82tfklc6b",
+     "title": "STALBURG EXPERIMENTAL",
+     "when": "Mo 7.12.",
+     "time": "20:00",
+     "date": "2026-12-07",
+     "span": [
+      "2026-12-07",
+      "2026-12-07"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/stalburg-experimental-caroline-creutzburg-und-judith-altmeyer-ein-abend-zwischen-konzert-und-theater-evnt_s82tfklc6b",
+     "label": "Tickets & Infos",
+     "img": "3842426632d44f37.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Mo–Mo",
+     "time": "10:40",
+     "date": "2026-12-07",
+     "span": [
+      "2026-12-07",
+      "2026-12-07"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
+    }
+   ]
   },
   "morgen": {
    "range": [
@@ -50,24 +105,6 @@
      "label": "Tickets & Infos",
      "img": "a1f22c632bd0bdb2.jpg",
      "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Di–Di",
-     "time": "10:40",
-     "date": "2026-12-08",
-     "span": [
-      "2026-12-08",
-      "2026-12-08"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
     }
    ]
   },
@@ -158,6 +195,42 @@
    ],
    "items": [
     {
+     "id": "ext_fb2ca1aac3",
+     "title": "Bonez MC & RAF Camora",
+     "when": "Mo 7.12.",
+     "time": "19:00",
+     "date": "2026-12-07",
+     "span": [
+      "2026-12-07",
+      "2026-12-07"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "ab 74,90 €",
+     "kind": "Konzerte",
+     "url": "https://www.eventim.de/event/bonez-mc-raf-camora-10-jahre-palmen-aus-plastik-arena-tour-2026-festhalle-frankfurt-21935622/",
+     "label": "Tickets & Infos",
+     "img": "1306ddc647c263e4.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s82tfklc6b",
+     "title": "STALBURG EXPERIMENTAL",
+     "when": "Mo 7.12.",
+     "time": "20:00",
+     "date": "2026-12-07",
+     "span": [
+      "2026-12-07",
+      "2026-12-07"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/stalburg-experimental-caroline-creutzburg-und-judith-altmeyer-ein-abend-zwischen-konzert-und-theater-evnt_s82tfklc6b",
+     "label": "Tickets & Infos",
+     "img": "3842426632d44f37.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_m0edzak95y",
      "title": "Martina Hefter",
      "when": "Di 8.12.",
@@ -322,12 +395,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Di–Di",
+     "when": "Mo–Mo",
      "time": "10:40",
-     "date": "2026-12-08",
+     "date": "2026-12-07",
      "span": [
-      "2026-12-08",
-      "2026-12-08"
+      "2026-12-07",
+      "2026-12-07"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -346,6 +419,42 @@
    ],
    "items": [
     {
+     "id": "ext_fb2ca1aac3",
+     "title": "Bonez MC & RAF Camora",
+     "when": "Mo 7.12.",
+     "time": "19:00",
+     "date": "2026-12-07",
+     "span": [
+      "2026-12-07",
+      "2026-12-07"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "ab 74,90 €",
+     "kind": "Konzerte",
+     "url": "https://www.eventim.de/event/bonez-mc-raf-camora-10-jahre-palmen-aus-plastik-arena-tour-2026-festhalle-frankfurt-21935622/",
+     "label": "Tickets & Infos",
+     "img": "1306ddc647c263e4.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s82tfklc6b",
+     "title": "STALBURG EXPERIMENTAL",
+     "when": "Mo 7.12.",
+     "time": "20:00",
+     "date": "2026-12-07",
+     "span": [
+      "2026-12-07",
+      "2026-12-07"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/stalburg-experimental-caroline-creutzburg-und-judith-altmeyer-ein-abend-zwischen-konzert-und-theater-evnt_s82tfklc6b",
+     "label": "Tickets & Infos",
+     "img": "3842426632d44f37.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_m0edzak95y",
      "title": "Martina Hefter",
      "when": "Di 8.12.",
@@ -510,12 +619,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Di–Di",
+     "when": "Mo–Mo",
      "time": "10:40",
-     "date": "2026-12-08",
+     "date": "2026-12-07",
      "span": [
-      "2026-12-08",
-      "2026-12-08"
+      "2026-12-07",
+      "2026-12-07"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
