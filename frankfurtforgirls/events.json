@@ -45,6 +45,24 @@
      "multi": false
     },
     {
+     "id": "ext_c313f1fe7c",
+     "title": "Ralph Ruthe",
+     "when": "Mi 9.12.",
+     "time": "20:00",
+     "date": "2026-12-09",
+     "span": [
+      "2026-12-09",
+      "2026-12-09"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 35,50 €",
+     "kind": "Comedy-Shows",
+     "url": "https://www.batschkapp.net/events/ralph-ruthe-frankfurt-batschkapp-2026-12-09-200000",
+     "label": "Tickets & Infos",
+     "img": "1b871762fa2a04ce.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mg4gc6jb3l",
      "title": "Ariana Baborie - Toll die Energie!",
      "when": "Mi 9.12.",
@@ -249,6 +267,24 @@
      "multi": false
     },
     {
+     "id": "ext_c313f1fe7c",
+     "title": "Ralph Ruthe",
+     "when": "Mi 9.12.",
+     "time": "20:00",
+     "date": "2026-12-09",
+     "span": [
+      "2026-12-09",
+      "2026-12-09"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 35,50 €",
+     "kind": "Comedy-Shows",
+     "url": "https://www.batschkapp.net/events/ralph-ruthe-frankfurt-batschkapp-2026-12-09-200000",
+     "label": "Tickets & Infos",
+     "img": "1b871762fa2a04ce.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mg4gc6jb3l",
      "title": "Ariana Baborie - Toll die Energie!",
      "when": "Mi 9.12.",
@@ -434,6 +470,24 @@
      "url": "https://louco.app/events/2026-stories-evnt_mgadfj2jqy",
      "label": "Tickets & Infos",
      "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_c313f1fe7c",
+     "title": "Ralph Ruthe",
+     "when": "Mi 9.12.",
+     "time": "20:00",
+     "date": "2026-12-09",
+     "span": [
+      "2026-12-09",
+      "2026-12-09"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 35,50 €",
+     "kind": "Comedy-Shows",
+     "url": "https://www.batschkapp.net/events/ralph-ruthe-frankfurt-batschkapp-2026-12-09-200000",
+     "label": "Tickets & Infos",
+     "img": "1b871762fa2a04ce.jpg",
      "multi": false
     },
     {
