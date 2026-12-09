@@ -1,34 +1,8 @@
 {
  "handle": "069millenials",
- "built": "2026-12-08",
+ "built": "2026-12-09",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-08",
-    "2026-12-08"
-   ],
-   "items": [
-    {
-     "id": "evnt_vl0zumcw9t",
-     "title": "Hildebrandts Irrfahrt",
-     "when": "Di 8.12.",
-     "time": "20:00",
-     "date": "2026-12-08",
-     "span": [
-      "2026-12-08",
-      "2026-12-08"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 21 €",
-     "kind": "Lesung",
-     "url": "https://louco.app/events/hildebrandts-irrfahrt-von-bert-bresgen-szenische-lesung-evnt_vl0zumcw9t",
-     "label": "Tickets & Infos",
-     "img": "a6e8aafc18826422.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-09",
     "2026-12-09"
@@ -126,6 +100,32 @@
     }
    ]
   },
+  "morgen": {
+   "range": [
+    "2026-12-10",
+    "2026-12-10"
+   ],
+   "items": [
+    {
+     "id": "evnt_c82ul1bfwx",
+     "title": "Simone Dede Ayivi & Kompliz*innen",
+     "when": "Do 10.12.",
+     "time": "20:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Mousonturm",
+     "price": "ab 8 €",
+     "kind": "",
+     "url": "https://louco.app/events/simone-dede-ayivi-komplizinnen-schwarze-leute-reclaiming-memories-evnt_c82ul1bfwx",
+     "label": "Tickets & Infos",
+     "img": "bafe4e13231ddcab.jpg",
+     "multi": false
+    }
+   ]
+  },
   "wochenende": {
    "range": [
     "2026-12-11",
@@ -208,28 +208,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-08",
+    "2026-12-09",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "evnt_vl0zumcw9t",
-     "title": "Hildebrandts Irrfahrt",
-     "when": "Di 8.12.",
-     "time": "20:00",
-     "date": "2026-12-08",
-     "span": [
-      "2026-12-08",
-      "2026-12-08"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 21 €",
-     "kind": "Lesung",
-     "url": "https://louco.app/events/hildebrandts-irrfahrt-von-bert-bresgen-szenische-lesung-evnt_vl0zumcw9t",
-     "label": "Tickets & Infos",
-     "img": "a6e8aafc18826422.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_apjkca9ajp",
      "title": "Löwen Frankfurt vs. Augsburger Panther",
@@ -414,28 +396,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-08",
+    "2026-12-09",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_vl0zumcw9t",
-     "title": "Hildebrandts Irrfahrt",
-     "when": "Di 8.12.",
-     "time": "20:00",
-     "date": "2026-12-08",
-     "span": [
-      "2026-12-08",
-      "2026-12-08"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 21 €",
-     "kind": "Lesung",
-     "url": "https://louco.app/events/hildebrandts-irrfahrt-von-bert-bresgen-szenische-lesung-evnt_vl0zumcw9t",
-     "label": "Tickets & Infos",
-     "img": "a6e8aafc18826422.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_apjkca9ajp",
      "title": "Löwen Frankfurt vs. Augsburger Panther",
