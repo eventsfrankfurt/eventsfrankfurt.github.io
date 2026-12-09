@@ -125,6 +125,96 @@
    ],
    "items": [
     {
+     "id": "evnt_nnc389fvco",
+     "title": "Weihnachtsmarkt",
+     "when": "Do 10.12.",
+     "time": "16:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Frankfurt University of Applied Sciences",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/weihnachtsmarkt-frankfurt-university-evnt_nnc389fvco",
+     "label": "Tickets & Infos",
+     "img": "39d4ebd92f790981.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mknad0033p",
+     "title": "Große Reihe · Mahler 2",
+     "when": "Do 10.12.",
+     "time": "19:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 22 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/grosse-reihe-mahler-2-evnt_mknad0033p",
+     "label": "Tickets & Infos",
+     "img": "1d94f6ea2e0b34ce.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_xscvoratgc",
+     "title": "Claire Waldoff",
+     "when": "Do 10.12.",
+     "time": "19:30",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 25 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/claire-waldoff-anders-als-die-andern-lieder-und-leben-der-queeren-kabarettikone-der-1920er-jahre-evnt_xscvoratgc",
+     "label": "Tickets & Infos",
+     "img": "793d5a63ba0bef89.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8oxr21xlm",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 10.12.",
+     "time": "20:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_sd43fau8w7",
+     "title": "Herz rotschwarz gestreift",
+     "when": "Do 10.12.",
+     "time": "20:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Kabarett Die Käs",
+     "price": "ab 34 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/herz-rotschwarz-gestreift-der-eintracht-talk-mit-henni-nachtsheim-gast-matze-thoma-evnt_sd43fau8w7",
+     "label": "Tickets & Infos",
+     "img": "450ccea43a35654c.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_75e682b70e",
      "title": "Urban Club Band – Live & DJs",
      "when": "Do 10.12.",
@@ -318,6 +408,96 @@
      "url": "https://louco.app/events/verurteilt-der-gerichtspodcast-live-evnt_mkmmoluwjj",
      "label": "Tickets & Infos",
      "img": "a318c208257c1a68.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_nnc389fvco",
+     "title": "Weihnachtsmarkt",
+     "when": "Do 10.12.",
+     "time": "16:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Frankfurt University of Applied Sciences",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/weihnachtsmarkt-frankfurt-university-evnt_nnc389fvco",
+     "label": "Tickets & Infos",
+     "img": "39d4ebd92f790981.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mknad0033p",
+     "title": "Große Reihe · Mahler 2",
+     "when": "Do 10.12.",
+     "time": "19:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 22 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/grosse-reihe-mahler-2-evnt_mknad0033p",
+     "label": "Tickets & Infos",
+     "img": "1d94f6ea2e0b34ce.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_xscvoratgc",
+     "title": "Claire Waldoff",
+     "when": "Do 10.12.",
+     "time": "19:30",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 25 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/claire-waldoff-anders-als-die-andern-lieder-und-leben-der-queeren-kabarettikone-der-1920er-jahre-evnt_xscvoratgc",
+     "label": "Tickets & Infos",
+     "img": "793d5a63ba0bef89.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8oxr21xlm",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 10.12.",
+     "time": "20:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_sd43fau8w7",
+     "title": "Herz rotschwarz gestreift",
+     "when": "Do 10.12.",
+     "time": "20:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Kabarett Die Käs",
+     "price": "ab 34 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/herz-rotschwarz-gestreift-der-eintracht-talk-mit-henni-nachtsheim-gast-matze-thoma-evnt_sd43fau8w7",
+     "label": "Tickets & Infos",
+     "img": "450ccea43a35654c.jpg",
      "multi": false
     },
     {
@@ -524,6 +704,96 @@
      "url": "https://louco.app/events/verurteilt-der-gerichtspodcast-live-evnt_mkmmoluwjj",
      "label": "Tickets & Infos",
      "img": "a318c208257c1a68.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_nnc389fvco",
+     "title": "Weihnachtsmarkt",
+     "when": "Do 10.12.",
+     "time": "16:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Frankfurt University of Applied Sciences",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/weihnachtsmarkt-frankfurt-university-evnt_nnc389fvco",
+     "label": "Tickets & Infos",
+     "img": "39d4ebd92f790981.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mknad0033p",
+     "title": "Große Reihe · Mahler 2",
+     "when": "Do 10.12.",
+     "time": "19:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 22 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/grosse-reihe-mahler-2-evnt_mknad0033p",
+     "label": "Tickets & Infos",
+     "img": "1d94f6ea2e0b34ce.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_xscvoratgc",
+     "title": "Claire Waldoff",
+     "when": "Do 10.12.",
+     "time": "19:30",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 25 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/claire-waldoff-anders-als-die-andern-lieder-und-leben-der-queeren-kabarettikone-der-1920er-jahre-evnt_xscvoratgc",
+     "label": "Tickets & Infos",
+     "img": "793d5a63ba0bef89.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8oxr21xlm",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 10.12.",
+     "time": "20:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_sd43fau8w7",
+     "title": "Herz rotschwarz gestreift",
+     "when": "Do 10.12.",
+     "time": "20:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Kabarett Die Käs",
+     "price": "ab 34 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/herz-rotschwarz-gestreift-der-eintracht-talk-mit-henni-nachtsheim-gast-matze-thoma-evnt_sd43fau8w7",
+     "label": "Tickets & Infos",
+     "img": "450ccea43a35654c.jpg",
      "multi": false
     },
     {
