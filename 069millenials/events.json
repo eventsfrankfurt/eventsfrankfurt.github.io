@@ -1,106 +1,8 @@
 {
  "handle": "069millenials",
- "built": "2026-12-09",
+ "built": "2026-12-10",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-09",
-    "2026-12-09"
-   ],
-   "items": [
-    {
-     "id": "evnt_apjkca9ajp",
-     "title": "Löwen Frankfurt vs. Augsburger Panther",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-augsburger-panther-evnt_apjkca9ajp",
-     "label": "Tickets & Infos",
-     "img": "298a772b00a0237a.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mgadfj2jqy",
-     "title": "2026 - STORIES",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 34,30 €",
-     "kind": "",
-     "url": "https://louco.app/events/2026-stories-evnt_mgadfj2jqy",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
-    {
-     "id": "evnt_mg4gc6jb3l",
-     "title": "Ariana Baborie - Toll die Energie!",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Club",
-     "price": "ab 32,95 €",
-     "kind": "Comedy-Shows",
-     "url": "https://louco.app/events/ariana-baborie-toll-die-energie-evnt_mg4gc6jb3l",
-     "label": "Tickets & Infos",
-     "img": "bcc5d3f1873bcb6e.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkmmoluwjj",
-     "title": "Verurteilt! Der Gerichtspodcast",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 34 €",
-     "kind": "Podcast live",
-     "url": "https://louco.app/events/verurteilt-der-gerichtspodcast-live-evnt_mkmmoluwjj",
-     "label": "Tickets & Infos",
-     "img": "a318c208257c1a68.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-10",
     "2026-12-10"
@@ -122,6 +24,50 @@
      "url": "https://louco.app/events/simone-dede-ayivi-komplizinnen-schwarze-leute-reclaiming-memories-evnt_c82ul1bfwx",
      "label": "Tickets & Infos",
      "img": "bafe4e13231ddcab.jpg",
+     "multi": false
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-11",
+    "2026-12-11"
+   ],
+   "items": [
+    {
+     "id": "evnt_s8b2eoi4le",
+     "title": "CITY OF THE SUN",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 28,50 €",
+     "kind": "Alternative & Indie Rock",
+     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
+     "label": "Tickets & Infos",
+     "img": "d7f56dbbfc97e83f.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkpha7i9b6",
+     "title": "Four Imaginary Boys",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "DAS BETT",
+     "price": "ab 26,30 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
+     "label": "Tickets & Infos",
+     "img": "ec1febc6847c7cff.jpg",
      "multi": false
     }
    ]
@@ -208,82 +154,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-09",
+    "2026-12-10",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "evnt_apjkca9ajp",
-     "title": "Löwen Frankfurt vs. Augsburger Panther",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-augsburger-panther-evnt_apjkca9ajp",
-     "label": "Tickets & Infos",
-     "img": "298a772b00a0237a.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mgadfj2jqy",
-     "title": "2026 - STORIES",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 34,30 €",
-     "kind": "",
-     "url": "https://louco.app/events/2026-stories-evnt_mgadfj2jqy",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
-    {
-     "id": "evnt_mg4gc6jb3l",
-     "title": "Ariana Baborie - Toll die Energie!",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Club",
-     "price": "ab 32,95 €",
-     "kind": "Comedy-Shows",
-     "url": "https://louco.app/events/ariana-baborie-toll-die-energie-evnt_mg4gc6jb3l",
-     "label": "Tickets & Infos",
-     "img": "bcc5d3f1873bcb6e.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkmmoluwjj",
-     "title": "Verurteilt! Der Gerichtspodcast",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 34 €",
-     "kind": "Podcast live",
-     "url": "https://louco.app/events/verurteilt-der-gerichtspodcast-live-evnt_mkmmoluwjj",
-     "label": "Tickets & Infos",
-     "img": "a318c208257c1a68.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_c82ul1bfwx",
      "title": "Simone Dede Ayivi & Kompliz*innen",
@@ -373,105 +247,15 @@
      "label": "Tickets & Infos",
      "img": "50434121b05e0c85.jpg",
      "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
     }
    ]
   },
   "monat": {
    "range": [
-    "2026-12-09",
+    "2026-12-10",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_apjkca9ajp",
-     "title": "Löwen Frankfurt vs. Augsburger Panther",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-augsburger-panther-evnt_apjkca9ajp",
-     "label": "Tickets & Infos",
-     "img": "298a772b00a0237a.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mgadfj2jqy",
-     "title": "2026 - STORIES",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 34,30 €",
-     "kind": "",
-     "url": "https://louco.app/events/2026-stories-evnt_mgadfj2jqy",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
-    {
-     "id": "evnt_mg4gc6jb3l",
-     "title": "Ariana Baborie - Toll die Energie!",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Club",
-     "price": "ab 32,95 €",
-     "kind": "Comedy-Shows",
-     "url": "https://louco.app/events/ariana-baborie-toll-die-energie-evnt_mg4gc6jb3l",
-     "label": "Tickets & Infos",
-     "img": "bcc5d3f1873bcb6e.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkmmoluwjj",
-     "title": "Verurteilt! Der Gerichtspodcast",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 34 €",
-     "kind": "Podcast live",
-     "url": "https://louco.app/events/verurteilt-der-gerichtspodcast-live-evnt_mkmmoluwjj",
-     "label": "Tickets & Infos",
-     "img": "a318c208257c1a68.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_c82ul1bfwx",
      "title": "Simone Dede Ayivi & Kompliz*innen",
@@ -561,24 +345,6 @@
      "label": "Tickets & Infos",
      "img": "50434121b05e0c85.jpg",
      "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
     }
    ]
   }

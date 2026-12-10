@@ -1,160 +1,8 @@
 {
  "handle": "events.frankfurt",
- "built": "2026-12-09",
+ "built": "2026-12-10",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-09",
-    "2026-12-09"
-   ],
-   "items": [
-    {
-     "id": "evnt_apjkca9ajp",
-     "title": "Löwen Frankfurt vs. Augsburger Panther",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-augsburger-panther-evnt_apjkca9ajp",
-     "label": "Tickets & Infos",
-     "img": "298a772b00a0237a.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_bc7e92564b",
-     "title": "Kinky Boots – The Musical",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 51,35 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mgadfj2jqy",
-     "title": "2026 - STORIES",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 34,30 €",
-     "kind": "",
-     "url": "https://louco.app/events/2026-stories-evnt_mgadfj2jqy",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
-    {
-     "id": "ext_c313f1fe7c",
-     "title": "Ralph Ruthe",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 35,50 €",
-     "kind": "Comedy-Shows",
-     "url": "https://www.batschkapp.net/events/ralph-ruthe-frankfurt-batschkapp-2026-12-09-200000",
-     "label": "Tickets & Infos",
-     "img": "1b871762fa2a04ce.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_b9134cb5e9",
-     "title": "London Philharmonic Orchestra mit…",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Alte Oper Frankfurt",
-     "price": "ab 43,80 €",
-     "kind": "Klassikkonzerte",
-     "url": "https://www.alteoper.de/de/programm/london-philharmonic-orchestra/19000",
-     "label": "Tickets & Infos",
-     "img": "099590bdccf63630.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mg4gc6jb3l",
-     "title": "Ariana Baborie - Toll die Energie!",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Club",
-     "price": "ab 32,95 €",
-     "kind": "Comedy-Shows",
-     "url": "https://louco.app/events/ariana-baborie-toll-die-energie-evnt_mg4gc6jb3l",
-     "label": "Tickets & Infos",
-     "img": "bcc5d3f1873bcb6e.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkmmoluwjj",
-     "title": "Verurteilt! Der Gerichtspodcast",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 34 €",
-     "kind": "Podcast live",
-     "url": "https://louco.app/events/verurteilt-der-gerichtspodcast-live-evnt_mkmmoluwjj",
-     "label": "Tickets & Infos",
-     "img": "a318c208257c1a68.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-10",
     "2026-12-10"
@@ -249,6 +97,68 @@
      "label": "Tickets & Infos",
      "img": "ce7d96bdc4775d05.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Do–Do",
+     "time": "10:40",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-11",
+    "2026-12-11"
+   ],
+   "items": [
+    {
+     "id": "evnt_mkpha7i9b6",
+     "title": "Four Imaginary Boys",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "DAS BETT",
+     "price": "ab 26,30 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
+     "label": "Tickets & Infos",
+     "img": "ec1febc6847c7cff.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s8b2eoi4le",
+     "title": "CITY OF THE SUN",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 28,50 €",
+     "kind": "Alternative & Indie Rock",
+     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
+     "label": "Tickets & Infos",
+     "img": "d7f56dbbfc97e83f.jpg",
+     "multi": false
     }
    ]
   },
@@ -334,136 +244,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-09",
+    "2026-12-10",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "evnt_apjkca9ajp",
-     "title": "Löwen Frankfurt vs. Augsburger Panther",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-augsburger-panther-evnt_apjkca9ajp",
-     "label": "Tickets & Infos",
-     "img": "298a772b00a0237a.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_bc7e92564b",
-     "title": "Kinky Boots – The Musical",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 51,35 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mgadfj2jqy",
-     "title": "2026 - STORIES",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 34,30 €",
-     "kind": "",
-     "url": "https://louco.app/events/2026-stories-evnt_mgadfj2jqy",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
-    {
-     "id": "ext_c313f1fe7c",
-     "title": "Ralph Ruthe",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 35,50 €",
-     "kind": "Comedy-Shows",
-     "url": "https://www.batschkapp.net/events/ralph-ruthe-frankfurt-batschkapp-2026-12-09-200000",
-     "label": "Tickets & Infos",
-     "img": "1b871762fa2a04ce.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_b9134cb5e9",
-     "title": "London Philharmonic Orchestra mit…",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Alte Oper Frankfurt",
-     "price": "ab 43,80 €",
-     "kind": "Klassikkonzerte",
-     "url": "https://www.alteoper.de/de/programm/london-philharmonic-orchestra/19000",
-     "label": "Tickets & Infos",
-     "img": "099590bdccf63630.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mg4gc6jb3l",
-     "title": "Ariana Baborie - Toll die Energie!",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Club",
-     "price": "ab 32,95 €",
-     "kind": "Comedy-Shows",
-     "url": "https://louco.app/events/ariana-baborie-toll-die-energie-evnt_mg4gc6jb3l",
-     "label": "Tickets & Infos",
-     "img": "bcc5d3f1873bcb6e.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkmmoluwjj",
-     "title": "Verurteilt! Der Gerichtspodcast",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 34 €",
-     "kind": "Podcast live",
-     "url": "https://louco.app/events/verurteilt-der-gerichtspodcast-live-evnt_mkmmoluwjj",
-     "label": "Tickets & Infos",
-     "img": "a318c208257c1a68.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_nnc389fvco",
      "title": "Weihnachtsmarkt",
@@ -629,12 +413,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
+     "when": "Do–Do",
      "time": "10:40",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "span": [
-      "2026-12-09",
-      "2026-12-09"
+      "2026-12-10",
+      "2026-12-10"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -648,136 +432,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-09",
+    "2026-12-10",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_apjkca9ajp",
-     "title": "Löwen Frankfurt vs. Augsburger Panther",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-augsburger-panther-evnt_apjkca9ajp",
-     "label": "Tickets & Infos",
-     "img": "298a772b00a0237a.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_bc7e92564b",
-     "title": "Kinky Boots – The Musical",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 51,35 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mgadfj2jqy",
-     "title": "2026 - STORIES",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 34,30 €",
-     "kind": "",
-     "url": "https://louco.app/events/2026-stories-evnt_mgadfj2jqy",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
-    {
-     "id": "ext_c313f1fe7c",
-     "title": "Ralph Ruthe",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 35,50 €",
-     "kind": "Comedy-Shows",
-     "url": "https://www.batschkapp.net/events/ralph-ruthe-frankfurt-batschkapp-2026-12-09-200000",
-     "label": "Tickets & Infos",
-     "img": "1b871762fa2a04ce.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_b9134cb5e9",
-     "title": "London Philharmonic Orchestra mit…",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Alte Oper Frankfurt",
-     "price": "ab 43,80 €",
-     "kind": "Klassikkonzerte",
-     "url": "https://www.alteoper.de/de/programm/london-philharmonic-orchestra/19000",
-     "label": "Tickets & Infos",
-     "img": "099590bdccf63630.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mg4gc6jb3l",
-     "title": "Ariana Baborie - Toll die Energie!",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Jahrhunderthalle Club",
-     "price": "ab 32,95 €",
-     "kind": "Comedy-Shows",
-     "url": "https://louco.app/events/ariana-baborie-toll-die-energie-evnt_mg4gc6jb3l",
-     "label": "Tickets & Infos",
-     "img": "bcc5d3f1873bcb6e.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkmmoluwjj",
-     "title": "Verurteilt! Der Gerichtspodcast",
-     "when": "Mi 9.12.",
-     "time": "20:00",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 34 €",
-     "kind": "Podcast live",
-     "url": "https://louco.app/events/verurteilt-der-gerichtspodcast-live-evnt_mkmmoluwjj",
-     "label": "Tickets & Infos",
-     "img": "a318c208257c1a68.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_nnc389fvco",
      "title": "Weihnachtsmarkt",
@@ -943,12 +601,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
+     "when": "Do–Do",
      "time": "10:40",
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "span": [
-      "2026-12-09",
-      "2026-12-09"
+      "2026-12-10",
+      "2026-12-10"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",

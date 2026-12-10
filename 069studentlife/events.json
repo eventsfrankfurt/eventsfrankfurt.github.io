@@ -1,34 +1,8 @@
 {
  "handle": "069studentlife",
- "built": "2026-12-09",
+ "built": "2026-12-10",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-09",
-    "2026-12-09"
-   ],
-   "items": [
-    {
-     "id": "evnt_apjkca9ajp",
-     "title": "Löwen Frankfurt vs. Augsburger Panther",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-augsburger-panther-evnt_apjkca9ajp",
-     "label": "Tickets & Infos",
-     "img": "298a772b00a0237a.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-10",
     "2026-12-10"
@@ -50,6 +24,32 @@
      "url": "https://louco.app/events/weihnachtsmarkt-frankfurt-university-evnt_nnc389fvco",
      "label": "Tickets & Infos",
      "img": "39d4ebd92f790981.jpg",
+     "multi": false
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-11",
+    "2026-12-11"
+   ],
+   "items": [
+    {
+     "id": "evnt_4aen43340n",
+     "title": "Ndanane Percussion Collective",
+     "when": "Fr 11.12.",
+     "time": "20:30",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Sankt Bonifatius Frankfurt",
+     "price": "ab 17,50 €",
+     "kind": "Weltmusik",
+     "url": "https://louco.app/events/ndanane-percussion-collective-percussion-workshop-tradition-trifft-moderne-evnt_4aen43340n",
+     "label": "Tickets & Infos",
+     "img": "1785d8e0386ed1d4.jpg",
      "multi": false
     }
    ]
@@ -82,28 +82,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-09",
+    "2026-12-10",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "evnt_apjkca9ajp",
-     "title": "Löwen Frankfurt vs. Augsburger Panther",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-augsburger-panther-evnt_apjkca9ajp",
-     "label": "Tickets & Infos",
-     "img": "298a772b00a0237a.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_nnc389fvco",
      "title": "Weihnachtsmarkt",
@@ -144,28 +126,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-09",
+    "2026-12-10",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_apjkca9ajp",
-     "title": "Löwen Frankfurt vs. Augsburger Panther",
-     "when": "Mi 9.12.",
-     "time": "19:30",
-     "date": "2026-12-09",
-     "span": [
-      "2026-12-09",
-      "2026-12-09"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-augsburger-panther-evnt_apjkca9ajp",
-     "label": "Tickets & Infos",
-     "img": "298a772b00a0237a.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_nnc389fvco",
      "title": "Weihnachtsmarkt",
