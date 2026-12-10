@@ -45,6 +45,24 @@
      "multi": false
     },
     {
+     "id": "ext_3989a002bf",
+     "title": "Kinky Boots – The Musical",
+     "when": "Do 10.12.",
+     "time": "19:30",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "The English Theatre",
+     "price": "ab 47 €",
+     "kind": "Musical",
+     "url": "https://english-theatre.de/kinky-boots/",
+     "label": "Tickets & Infos",
+     "img": "1429a0f8aed6c0e8.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_xscvoratgc",
      "title": "Claire Waldoff",
      "when": "Do 10.12.",
@@ -114,6 +132,42 @@
      "url": "https://gibson-club.de/events/urban-club-band-4/",
      "label": "Tickets & Infos",
      "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a694a85628",
+     "title": "Urban Club Band – Live-Band & DJs",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-4/",
+     "label": "Tickets & Infos",
+     "img": "e8736688edf0fa94.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_d3ccc67131",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
+     "label": "Tickets & Infos",
+     "img": "91e4c8619acf3031.jpg",
      "multi": false
     },
     {
@@ -393,6 +447,24 @@
      "multi": false
     },
     {
+     "id": "ext_3989a002bf",
+     "title": "Kinky Boots – The Musical",
+     "when": "Do 10.12.",
+     "time": "19:30",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "The English Theatre",
+     "price": "ab 47 €",
+     "kind": "Musical",
+     "url": "https://english-theatre.de/kinky-boots/",
+     "label": "Tickets & Infos",
+     "img": "1429a0f8aed6c0e8.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_xscvoratgc",
      "title": "Claire Waldoff",
      "when": "Do 10.12.",
@@ -462,6 +534,42 @@
      "url": "https://gibson-club.de/events/urban-club-band-4/",
      "label": "Tickets & Infos",
      "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a694a85628",
+     "title": "Urban Club Band – Live-Band & DJs",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-4/",
+     "label": "Tickets & Infos",
+     "img": "e8736688edf0fa94.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_d3ccc67131",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
+     "label": "Tickets & Infos",
+     "img": "91e4c8619acf3031.jpg",
      "multi": false
     },
     {
@@ -671,6 +779,24 @@
      "multi": false
     },
     {
+     "id": "ext_3989a002bf",
+     "title": "Kinky Boots – The Musical",
+     "when": "Do 10.12.",
+     "time": "19:30",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "The English Theatre",
+     "price": "ab 47 €",
+     "kind": "Musical",
+     "url": "https://english-theatre.de/kinky-boots/",
+     "label": "Tickets & Infos",
+     "img": "1429a0f8aed6c0e8.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_xscvoratgc",
      "title": "Claire Waldoff",
      "when": "Do 10.12.",
@@ -740,6 +866,42 @@
      "url": "https://gibson-club.de/events/urban-club-band-4/",
      "label": "Tickets & Infos",
      "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a694a85628",
+     "title": "Urban Club Band – Live-Band & DJs",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-4/",
+     "label": "Tickets & Infos",
+     "img": "e8736688edf0fa94.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_d3ccc67131",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
+     "label": "Tickets & Infos",
+     "img": "91e4c8619acf3031.jpg",
      "multi": false
     },
     {

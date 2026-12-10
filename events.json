@@ -45,24 +45,6 @@
      "multi": false
     },
     {
-     "id": "ext_1f81bc66f4",
-     "title": "STORIES – The Tap Dance Sensation",
-     "when": "Do 10.12.",
-     "time": "19:30",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 50,40 €",
-     "kind": "Shows",
-     "url": "https://www.eventim.de/noapp/event/20975510/",
-     "label": "Tickets & Infos",
-     "img": "d48fd8e828b472f1.jpg",
-     "multi": false
-    },
-    {
      "id": "ext_3989a002bf",
      "title": "Kinky Boots – The Musical",
      "when": "Do 10.12.",
@@ -81,6 +63,24 @@
      "multi": false
     },
     {
+     "id": "ext_1f81bc66f4",
+     "title": "STORIES – The Tap Dance Sensation",
+     "when": "Do 10.12.",
+     "time": "19:30",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 50,40 €",
+     "kind": "Shows",
+     "url": "https://www.eventim.de/noapp/event/20975510/",
+     "label": "Tickets & Infos",
+     "img": "d48fd8e828b472f1.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_b8oxr21xlm",
      "title": "Wennnichtjetztwanndann Best-of",
      "when": "Do 10.12.",
@@ -96,6 +96,42 @@
      "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
      "label": "Tickets & Infos",
      "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a694a85628",
+     "title": "Urban Club Band – Live-Band & DJs",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-4/",
+     "label": "Tickets & Infos",
+     "img": "e8736688edf0fa94.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_d3ccc67131",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
+     "label": "Tickets & Infos",
+     "img": "91e4c8619acf3031.jpg",
      "multi": false
     },
     {
@@ -411,24 +447,6 @@
      "multi": false
     },
     {
-     "id": "ext_1f81bc66f4",
-     "title": "STORIES – The Tap Dance Sensation",
-     "when": "Do 10.12.",
-     "time": "19:30",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 50,40 €",
-     "kind": "Shows",
-     "url": "https://www.eventim.de/noapp/event/20975510/",
-     "label": "Tickets & Infos",
-     "img": "d48fd8e828b472f1.jpg",
-     "multi": false
-    },
-    {
      "id": "ext_3989a002bf",
      "title": "Kinky Boots – The Musical",
      "when": "Do 10.12.",
@@ -447,6 +465,24 @@
      "multi": false
     },
     {
+     "id": "ext_1f81bc66f4",
+     "title": "STORIES – The Tap Dance Sensation",
+     "when": "Do 10.12.",
+     "time": "19:30",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 50,40 €",
+     "kind": "Shows",
+     "url": "https://www.eventim.de/noapp/event/20975510/",
+     "label": "Tickets & Infos",
+     "img": "d48fd8e828b472f1.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_b8oxr21xlm",
      "title": "Wennnichtjetztwanndann Best-of",
      "when": "Do 10.12.",
@@ -462,6 +498,42 @@
      "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
      "label": "Tickets & Infos",
      "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a694a85628",
+     "title": "Urban Club Band – Live-Band & DJs",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-4/",
+     "label": "Tickets & Infos",
+     "img": "e8736688edf0fa94.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_d3ccc67131",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
+     "label": "Tickets & Infos",
+     "img": "91e4c8619acf3031.jpg",
      "multi": false
     },
     {
@@ -689,24 +761,6 @@
      "multi": false
     },
     {
-     "id": "ext_1f81bc66f4",
-     "title": "STORIES – The Tap Dance Sensation",
-     "when": "Do 10.12.",
-     "time": "19:30",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 50,40 €",
-     "kind": "Shows",
-     "url": "https://www.eventim.de/noapp/event/20975510/",
-     "label": "Tickets & Infos",
-     "img": "d48fd8e828b472f1.jpg",
-     "multi": false
-    },
-    {
      "id": "ext_3989a002bf",
      "title": "Kinky Boots – The Musical",
      "when": "Do 10.12.",
@@ -725,6 +779,24 @@
      "multi": false
     },
     {
+     "id": "ext_1f81bc66f4",
+     "title": "STORIES – The Tap Dance Sensation",
+     "when": "Do 10.12.",
+     "time": "19:30",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 50,40 €",
+     "kind": "Shows",
+     "url": "https://www.eventim.de/noapp/event/20975510/",
+     "label": "Tickets & Infos",
+     "img": "d48fd8e828b472f1.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_b8oxr21xlm",
      "title": "Wennnichtjetztwanndann Best-of",
      "when": "Do 10.12.",
@@ -740,6 +812,42 @@
      "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
      "label": "Tickets & Infos",
      "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a694a85628",
+     "title": "Urban Club Band – Live-Band & DJs",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-4/",
+     "label": "Tickets & Infos",
+     "img": "e8736688edf0fa94.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_d3ccc67131",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
+     "label": "Tickets & Infos",
+     "img": "91e4c8619acf3031.jpg",
      "multi": false
     },
     {

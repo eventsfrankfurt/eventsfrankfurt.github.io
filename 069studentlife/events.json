@@ -25,6 +25,78 @@
      "label": "Tickets & Infos",
      "img": "39d4ebd92f790981.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_b8oxr21xlm",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 10.12.",
+     "time": "20:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_d3ccc67131",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
+     "label": "Tickets & Infos",
+     "img": "91e4c8619acf3031.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a694a85628",
+     "title": "Urban Club Band – Live-Band & DJs",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-4/",
+     "label": "Tickets & Infos",
+     "img": "e8736688edf0fa94.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Do–Do",
+     "time": "10:40",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
@@ -231,6 +303,60 @@
      "multi": false
     },
     {
+     "id": "evnt_b8oxr21xlm",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 10.12.",
+     "time": "20:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_d3ccc67131",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
+     "label": "Tickets & Infos",
+     "img": "91e4c8619acf3031.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a694a85628",
+     "title": "Urban Club Band – Live-Band & DJs",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-4/",
+     "label": "Tickets & Infos",
+     "img": "e8736688edf0fa94.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_4aen43340n",
      "title": "Ndanane Percussion Collective",
      "when": "Fr 11.12.",
@@ -337,6 +463,24 @@
      "label": "Tickets & Infos",
      "img": "25600d68fad7fa92.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Do–Do",
+     "time": "10:40",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
@@ -365,6 +509,60 @@
      "multi": false
     },
     {
+     "id": "evnt_b8oxr21xlm",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 10.12.",
+     "time": "20:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_d3ccc67131",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
+     "label": "Tickets & Infos",
+     "img": "91e4c8619acf3031.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a694a85628",
+     "title": "Urban Club Band – Live-Band & DJs",
+     "when": "Do 10.12.",
+     "time": "22:00",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-4/",
+     "label": "Tickets & Infos",
+     "img": "e8736688edf0fa94.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_4aen43340n",
      "title": "Ndanane Percussion Collective",
      "when": "Fr 11.12.",
@@ -471,6 +669,24 @@
      "label": "Tickets & Infos",
      "img": "25600d68fad7fa92.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Do–Do",
+     "time": "10:40",
+     "date": "2026-12-10",
+     "span": [
+      "2026-12-10",
+      "2026-12-10"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   }
