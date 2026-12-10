@@ -161,21 +161,21 @@
    ],
    "items": [
     {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
+     "id": "ext_924675df16",
+     "title": "Kinky Boots – The Musical",
      "when": "Fr 11.12.",
-     "time": "20:00",
+     "time": "19:30",
      "date": "2026-12-11",
      "span": [
       "2026-12-11",
       "2026-12-11"
      ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
+     "venue": "The English Theatre",
+     "price": "ab 56,35 €",
+     "kind": "Musical",
+     "url": "https://english-theatre.de/kinky-boots/",
      "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
+     "img": "1429a0f8aed6c0e8.jpg",
      "multi": false
     },
     {
@@ -197,6 +197,24 @@
      "multi": false
     },
     {
+     "id": "ext_cb879a8ac6",
+     "title": "Swinging Christmas",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "hr-Sendesaal",
+     "price": "ab 29 €",
+     "kind": "Konzert",
+     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "label": "Tickets & Infos",
+     "img": "4b04b71e7f102d4d.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_aeea52500e",
      "title": "GOLDSTANDARD",
      "when": "Fr 11.12.",
@@ -215,8 +233,8 @@
      "multi": false
     },
     {
-     "id": "ext_cb879a8ac6",
-     "title": "Swinging Christmas",
+     "id": "evnt_mkpha7i9b6",
+     "title": "Four Imaginary Boys",
      "when": "Fr 11.12.",
      "time": "20:00",
      "date": "2026-12-11",
@@ -224,12 +242,12 @@
       "2026-12-11",
       "2026-12-11"
      ],
-     "venue": "hr-Sendesaal",
-     "price": "ab 29 €",
-     "kind": "Konzert",
-     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "venue": "DAS BETT",
+     "price": "ab 26,30 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
      "label": "Tickets & Infos",
-     "img": "4b04b71e7f102d4d.jpg",
+     "img": "ec1febc6847c7cff.jpg",
      "multi": false
     }
    ]
@@ -241,21 +259,21 @@
    ],
    "items": [
     {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
+     "id": "ext_924675df16",
+     "title": "Kinky Boots – The Musical",
      "when": "Fr 11.12.",
-     "time": "20:00",
+     "time": "19:30",
      "date": "2026-12-11",
      "span": [
       "2026-12-11",
       "2026-12-11"
      ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
+     "venue": "The English Theatre",
+     "price": "ab 56,35 €",
+     "kind": "Musical",
+     "url": "https://english-theatre.de/kinky-boots/",
      "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
+     "img": "1429a0f8aed6c0e8.jpg",
      "multi": false
     },
     {
@@ -277,6 +295,24 @@
      "multi": false
     },
     {
+     "id": "ext_cb879a8ac6",
+     "title": "Swinging Christmas",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "hr-Sendesaal",
+     "price": "ab 29 €",
+     "kind": "Konzert",
+     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "label": "Tickets & Infos",
+     "img": "4b04b71e7f102d4d.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_aeea52500e",
      "title": "GOLDSTANDARD",
      "when": "Fr 11.12.",
@@ -295,8 +331,8 @@
      "multi": false
     },
     {
-     "id": "ext_cb879a8ac6",
-     "title": "Swinging Christmas",
+     "id": "evnt_mkpha7i9b6",
+     "title": "Four Imaginary Boys",
      "when": "Fr 11.12.",
      "time": "20:00",
      "date": "2026-12-11",
@@ -304,12 +340,12 @@
       "2026-12-11",
       "2026-12-11"
      ],
-     "venue": "hr-Sendesaal",
-     "price": "ab 29 €",
-     "kind": "Konzert",
-     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "venue": "DAS BETT",
+     "price": "ab 26,30 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
      "label": "Tickets & Infos",
-     "img": "4b04b71e7f102d4d.jpg",
+     "img": "ec1febc6847c7cff.jpg",
      "multi": false
     },
     {
@@ -537,21 +573,21 @@
      "multi": false
     },
     {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
+     "id": "ext_924675df16",
+     "title": "Kinky Boots – The Musical",
      "when": "Fr 11.12.",
-     "time": "20:00",
+     "time": "19:30",
      "date": "2026-12-11",
      "span": [
       "2026-12-11",
       "2026-12-11"
      ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
+     "venue": "The English Theatre",
+     "price": "ab 56,35 €",
+     "kind": "Musical",
+     "url": "https://english-theatre.de/kinky-boots/",
      "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
+     "img": "1429a0f8aed6c0e8.jpg",
      "multi": false
     },
     {
@@ -573,6 +609,24 @@
      "multi": false
     },
     {
+     "id": "ext_cb879a8ac6",
+     "title": "Swinging Christmas",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "hr-Sendesaal",
+     "price": "ab 29 €",
+     "kind": "Konzert",
+     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "label": "Tickets & Infos",
+     "img": "4b04b71e7f102d4d.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_aeea52500e",
      "title": "GOLDSTANDARD",
      "when": "Fr 11.12.",
@@ -591,8 +645,8 @@
      "multi": false
     },
     {
-     "id": "ext_cb879a8ac6",
-     "title": "Swinging Christmas",
+     "id": "evnt_mkpha7i9b6",
+     "title": "Four Imaginary Boys",
      "when": "Fr 11.12.",
      "time": "20:00",
      "date": "2026-12-11",
@@ -600,12 +654,12 @@
       "2026-12-11",
       "2026-12-11"
      ],
-     "venue": "hr-Sendesaal",
-     "price": "ab 29 €",
-     "kind": "Konzert",
-     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "venue": "DAS BETT",
+     "price": "ab 26,30 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
      "label": "Tickets & Infos",
-     "img": "4b04b71e7f102d4d.jpg",
+     "img": "ec1febc6847c7cff.jpg",
      "multi": false
     },
     {
@@ -851,21 +905,21 @@
      "multi": false
     },
     {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
+     "id": "ext_924675df16",
+     "title": "Kinky Boots – The Musical",
      "when": "Fr 11.12.",
-     "time": "20:00",
+     "time": "19:30",
      "date": "2026-12-11",
      "span": [
       "2026-12-11",
       "2026-12-11"
      ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
+     "venue": "The English Theatre",
+     "price": "ab 56,35 €",
+     "kind": "Musical",
+     "url": "https://english-theatre.de/kinky-boots/",
      "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
+     "img": "1429a0f8aed6c0e8.jpg",
      "multi": false
     },
     {
@@ -887,6 +941,24 @@
      "multi": false
     },
     {
+     "id": "ext_cb879a8ac6",
+     "title": "Swinging Christmas",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "hr-Sendesaal",
+     "price": "ab 29 €",
+     "kind": "Konzert",
+     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "label": "Tickets & Infos",
+     "img": "4b04b71e7f102d4d.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_aeea52500e",
      "title": "GOLDSTANDARD",
      "when": "Fr 11.12.",
@@ -905,8 +977,8 @@
      "multi": false
     },
     {
-     "id": "ext_cb879a8ac6",
-     "title": "Swinging Christmas",
+     "id": "evnt_mkpha7i9b6",
+     "title": "Four Imaginary Boys",
      "when": "Fr 11.12.",
      "time": "20:00",
      "date": "2026-12-11",
@@ -914,12 +986,12 @@
       "2026-12-11",
       "2026-12-11"
      ],
-     "venue": "hr-Sendesaal",
-     "price": "ab 29 €",
-     "kind": "Konzert",
-     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "venue": "DAS BETT",
+     "price": "ab 26,30 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
      "label": "Tickets & Infos",
-     "img": "4b04b71e7f102d4d.jpg",
+     "img": "ec1febc6847c7cff.jpg",
      "multi": false
     },
     {

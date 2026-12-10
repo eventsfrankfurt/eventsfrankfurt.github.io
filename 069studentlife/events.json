@@ -107,8 +107,62 @@
    ],
    "items": [
     {
+     "id": "evnt_j74ie6ml1g",
+     "title": "Verantwortung",
+     "when": "Fr 11.12.",
+     "time": "19:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Haus am Dom",
+     "price": "ab 9 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/verantwortung-dr-volker-wissing-bundesminister-ad-evnt_j74ie6ml1g",
+     "label": "Tickets & Infos",
+     "img": "4b444919444dfbdc.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_aeea52500e",
+     "title": "GOLDSTANDARD",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 12,90 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
+     "label": "Tickets & Infos",
+     "img": "cd9398ed05edf251.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_2huulz3je0",
+     "title": "Heartstrings Duett",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/heartstrings-duett-the-greatest-christmas-songs-and-why-evnt_2huulz3je0",
+     "label": "Tickets & Infos",
+     "img": "26aebcb57fbff57d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_4aen43340n",
-     "title": "Ndanane Percussion Collective",
+     "title": "Ndanane Percussion Collective &…",
      "when": "Fr 11.12.",
      "time": "20:30",
      "date": "2026-12-11",
@@ -169,8 +223,62 @@
    ],
    "items": [
     {
+     "id": "evnt_j74ie6ml1g",
+     "title": "Verantwortung",
+     "when": "Fr 11.12.",
+     "time": "19:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Haus am Dom",
+     "price": "ab 9 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/verantwortung-dr-volker-wissing-bundesminister-ad-evnt_j74ie6ml1g",
+     "label": "Tickets & Infos",
+     "img": "4b444919444dfbdc.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_aeea52500e",
+     "title": "GOLDSTANDARD",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 12,90 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
+     "label": "Tickets & Infos",
+     "img": "cd9398ed05edf251.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_2huulz3je0",
+     "title": "Heartstrings Duett",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/heartstrings-duett-the-greatest-christmas-songs-and-why-evnt_2huulz3je0",
+     "label": "Tickets & Infos",
+     "img": "26aebcb57fbff57d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_4aen43340n",
-     "title": "Ndanane Percussion Collective",
+     "title": "Ndanane Percussion Collective &…",
      "when": "Fr 11.12.",
      "time": "20:30",
      "date": "2026-12-11",
@@ -357,8 +465,62 @@
      "multi": false
     },
     {
+     "id": "evnt_j74ie6ml1g",
+     "title": "Verantwortung",
+     "when": "Fr 11.12.",
+     "time": "19:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Haus am Dom",
+     "price": "ab 9 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/verantwortung-dr-volker-wissing-bundesminister-ad-evnt_j74ie6ml1g",
+     "label": "Tickets & Infos",
+     "img": "4b444919444dfbdc.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_aeea52500e",
+     "title": "GOLDSTANDARD",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 12,90 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
+     "label": "Tickets & Infos",
+     "img": "cd9398ed05edf251.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_2huulz3je0",
+     "title": "Heartstrings Duett",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/heartstrings-duett-the-greatest-christmas-songs-and-why-evnt_2huulz3je0",
+     "label": "Tickets & Infos",
+     "img": "26aebcb57fbff57d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_4aen43340n",
-     "title": "Ndanane Percussion Collective",
+     "title": "Ndanane Percussion Collective &…",
      "when": "Fr 11.12.",
      "time": "20:30",
      "date": "2026-12-11",
@@ -563,8 +725,62 @@
      "multi": false
     },
     {
+     "id": "evnt_j74ie6ml1g",
+     "title": "Verantwortung",
+     "when": "Fr 11.12.",
+     "time": "19:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Haus am Dom",
+     "price": "ab 9 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/verantwortung-dr-volker-wissing-bundesminister-ad-evnt_j74ie6ml1g",
+     "label": "Tickets & Infos",
+     "img": "4b444919444dfbdc.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_aeea52500e",
+     "title": "GOLDSTANDARD",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 12,90 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
+     "label": "Tickets & Infos",
+     "img": "cd9398ed05edf251.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_2huulz3je0",
+     "title": "Heartstrings Duett",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/heartstrings-duett-the-greatest-christmas-songs-and-why-evnt_2huulz3je0",
+     "label": "Tickets & Infos",
+     "img": "26aebcb57fbff57d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_4aen43340n",
-     "title": "Ndanane Percussion Collective",
+     "title": "Ndanane Percussion Collective &…",
      "when": "Fr 11.12.",
      "time": "20:30",
      "date": "2026-12-11",
