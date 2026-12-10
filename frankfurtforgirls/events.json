@@ -143,6 +143,42 @@
    ],
    "items": [
     {
+     "id": "evnt_s8b2eoi4le",
+     "title": "CITY OF THE SUN",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 28,50 €",
+     "kind": "Alternative & Indie Rock",
+     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
+     "label": "Tickets & Infos",
+     "img": "d7f56dbbfc97e83f.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_fab20bff0a",
+     "title": "Tanz in Frankfurt",
+     "when": "Fr 11.12.",
+     "time": "22:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_5696710b06",
      "title": "HYPERTRANCE – The End",
      "when": "Fr 11.12.",
@@ -169,6 +205,42 @@
    ],
    "items": [
     {
+     "id": "evnt_s8b2eoi4le",
+     "title": "CITY OF THE SUN",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 28,50 €",
+     "kind": "Alternative & Indie Rock",
+     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
+     "label": "Tickets & Infos",
+     "img": "d7f56dbbfc97e83f.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_fab20bff0a",
+     "title": "Tanz in Frankfurt",
+     "when": "Fr 11.12.",
+     "time": "22:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_5696710b06",
      "title": "HYPERTRANCE – The End",
      "when": "Fr 11.12.",
@@ -184,6 +256,24 @@
      "url": "https://xceed.me/en/frankfurt/event/hypertrance-6/251364",
      "label": "Tickets & Infos",
      "img": "5678759d0aa1708d.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_348c9569c5",
+     "title": "Flohmarkt am Museumsufer",
+     "when": "Sa 12.12.",
+     "time": "09:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Schaumainkai",
+     "price": "Eintritt frei",
+     "kind": "Vintage-Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
      "multi": false
     },
     {
@@ -238,6 +328,24 @@
      "url": "https://zoomfrankfurt.com/programm/bratty-party-2026-12",
      "label": "Tickets & Infos",
      "img": "bd680a3e57ad030c.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8qkxx6fct",
+     "title": "Szenenritter - Impro-Theater",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Impro",
+     "url": "https://louco.app/events/szenenritter-impro-theater-evnt_b8qkxx6fct",
+     "label": "Tickets & Infos",
+     "img": "25600d68fad7fa92.jpg",
      "multi": false
     }
    ]
@@ -357,6 +465,42 @@
      "multi": false
     },
     {
+     "id": "evnt_s8b2eoi4le",
+     "title": "CITY OF THE SUN",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 28,50 €",
+     "kind": "Alternative & Indie Rock",
+     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
+     "label": "Tickets & Infos",
+     "img": "d7f56dbbfc97e83f.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_fab20bff0a",
+     "title": "Tanz in Frankfurt",
+     "when": "Fr 11.12.",
+     "time": "22:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_5696710b06",
      "title": "HYPERTRANCE – The End",
      "when": "Fr 11.12.",
@@ -372,6 +516,24 @@
      "url": "https://xceed.me/en/frankfurt/event/hypertrance-6/251364",
      "label": "Tickets & Infos",
      "img": "5678759d0aa1708d.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_348c9569c5",
+     "title": "Flohmarkt am Museumsufer",
+     "when": "Sa 12.12.",
+     "time": "09:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Schaumainkai",
+     "price": "Eintritt frei",
+     "kind": "Vintage-Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
      "multi": false
     },
     {
@@ -426,6 +588,24 @@
      "url": "https://zoomfrankfurt.com/programm/bratty-party-2026-12",
      "label": "Tickets & Infos",
      "img": "bd680a3e57ad030c.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8qkxx6fct",
+     "title": "Szenenritter - Impro-Theater",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Impro",
+     "url": "https://louco.app/events/szenenritter-impro-theater-evnt_b8qkxx6fct",
+     "label": "Tickets & Infos",
+     "img": "25600d68fad7fa92.jpg",
      "multi": false
     },
     {
@@ -563,6 +743,42 @@
      "multi": false
     },
     {
+     "id": "evnt_s8b2eoi4le",
+     "title": "CITY OF THE SUN",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 28,50 €",
+     "kind": "Alternative & Indie Rock",
+     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
+     "label": "Tickets & Infos",
+     "img": "d7f56dbbfc97e83f.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_fab20bff0a",
+     "title": "Tanz in Frankfurt",
+     "when": "Fr 11.12.",
+     "time": "22:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_5696710b06",
      "title": "HYPERTRANCE – The End",
      "when": "Fr 11.12.",
@@ -578,6 +794,24 @@
      "url": "https://xceed.me/en/frankfurt/event/hypertrance-6/251364",
      "label": "Tickets & Infos",
      "img": "5678759d0aa1708d.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_348c9569c5",
+     "title": "Flohmarkt am Museumsufer",
+     "when": "Sa 12.12.",
+     "time": "09:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Schaumainkai",
+     "price": "Eintritt frei",
+     "kind": "Vintage-Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
      "multi": false
     },
     {
@@ -632,6 +866,24 @@
      "url": "https://zoomfrankfurt.com/programm/bratty-party-2026-12",
      "label": "Tickets & Infos",
      "img": "bd680a3e57ad030c.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8qkxx6fct",
+     "title": "Szenenritter - Impro-Theater",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Impro",
+     "url": "https://louco.app/events/szenenritter-impro-theater-evnt_b8qkxx6fct",
+     "label": "Tickets & Infos",
+     "img": "25600d68fad7fa92.jpg",
      "multi": false
     },
     {
