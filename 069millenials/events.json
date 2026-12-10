@@ -69,6 +69,24 @@
      "label": "Tickets & Infos",
      "img": "ec1febc6847c7cff.jpg",
      "multi": false
+    },
+    {
+     "id": "ext_fab20bff0a",
+     "title": "Tanz in Frankfurt",
+     "when": "Fr 11.12.",
+     "time": "22:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
+     "multi": false
     }
    ]
   },
@@ -115,6 +133,42 @@
      "multi": false
     },
     {
+     "id": "ext_fab20bff0a",
+     "title": "Tanz in Frankfurt",
+     "when": "Fr 11.12.",
+     "time": "22:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_348c9569c5",
+     "title": "Flohmarkt am Museumsufer",
+     "when": "Sa 12.12.",
+     "time": "09:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Schaumainkai",
+     "price": "Eintritt frei",
+     "kind": "Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_go9e3aq36z",
      "title": "Cool Aid - X-mas Konzert",
      "when": "Sa 12.12.",
@@ -148,6 +202,42 @@
      "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
      "label": "Tickets & Infos",
      "img": "50434121b05e0c85.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cc45e68559",
+     "title": "TEEN SPIRIT – 90s/2000s Rock Party",
+     "when": "Sa 12.12.",
+     "time": "21:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 9,52 €",
+     "kind": "Party",
+     "url": "https://www.eventbrite.de/e/teen-spirit-90s-2000s-rock-party-frankfurt-tickets-2002466790074",
+     "label": "Tickets & Infos",
+     "img": "74b33d7e317d3057.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_758d7c4ac8",
+     "title": "De Ding & de Anner",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Batschkapp",
+     "price": "",
+     "kind": "Comedy",
+     "url": "https://www.batschkapp.net/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
+     "label": "Tickets & Infos",
+     "img": "12337b51b147c062.jpg",
      "multi": false
     }
    ]
@@ -213,6 +303,42 @@
      "multi": false
     },
     {
+     "id": "ext_fab20bff0a",
+     "title": "Tanz in Frankfurt",
+     "when": "Fr 11.12.",
+     "time": "22:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_348c9569c5",
+     "title": "Flohmarkt am Museumsufer",
+     "when": "Sa 12.12.",
+     "time": "09:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Schaumainkai",
+     "price": "Eintritt frei",
+     "kind": "Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_go9e3aq36z",
      "title": "Cool Aid - X-mas Konzert",
      "when": "Sa 12.12.",
@@ -246,6 +372,42 @@
      "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
      "label": "Tickets & Infos",
      "img": "50434121b05e0c85.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cc45e68559",
+     "title": "TEEN SPIRIT – 90s/2000s Rock Party",
+     "when": "Sa 12.12.",
+     "time": "21:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 9,52 €",
+     "kind": "Party",
+     "url": "https://www.eventbrite.de/e/teen-spirit-90s-2000s-rock-party-frankfurt-tickets-2002466790074",
+     "label": "Tickets & Infos",
+     "img": "74b33d7e317d3057.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_758d7c4ac8",
+     "title": "De Ding & de Anner",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Batschkapp",
+     "price": "",
+     "kind": "Comedy",
+     "url": "https://www.batschkapp.net/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
+     "label": "Tickets & Infos",
+     "img": "12337b51b147c062.jpg",
      "multi": false
     }
    ]
@@ -311,6 +473,42 @@
      "multi": false
     },
     {
+     "id": "ext_fab20bff0a",
+     "title": "Tanz in Frankfurt",
+     "when": "Fr 11.12.",
+     "time": "22:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_348c9569c5",
+     "title": "Flohmarkt am Museumsufer",
+     "when": "Sa 12.12.",
+     "time": "09:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Schaumainkai",
+     "price": "Eintritt frei",
+     "kind": "Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_go9e3aq36z",
      "title": "Cool Aid - X-mas Konzert",
      "when": "Sa 12.12.",
@@ -344,6 +542,42 @@
      "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
      "label": "Tickets & Infos",
      "img": "50434121b05e0c85.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cc45e68559",
+     "title": "TEEN SPIRIT – 90s/2000s Rock Party",
+     "when": "Sa 12.12.",
+     "time": "21:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 9,52 €",
+     "kind": "Party",
+     "url": "https://www.eventbrite.de/e/teen-spirit-90s-2000s-rock-party-frankfurt-tickets-2002466790074",
+     "label": "Tickets & Infos",
+     "img": "74b33d7e317d3057.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_758d7c4ac8",
+     "title": "De Ding & de Anner",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Batschkapp",
+     "price": "",
+     "kind": "Comedy",
+     "url": "https://www.batschkapp.net/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
+     "label": "Tickets & Infos",
+     "img": "12337b51b147c062.jpg",
      "multi": false
     }
    ]
