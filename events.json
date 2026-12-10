@@ -159,6 +159,42 @@
      "label": "Tickets & Infos",
      "img": "d7f56dbbfc97e83f.jpg",
      "multi": false
+    },
+    {
+     "id": "ext_aeea52500e",
+     "title": "GOLDSTANDARD",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 12,90 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
+     "label": "Tickets & Infos",
+     "img": "cd9398ed05edf251.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cb879a8ac6",
+     "title": "Swinging Christmas",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "hr-Sendesaal",
+     "price": "ab 29 €",
+     "kind": "Konzert",
+     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "label": "Tickets & Infos",
+     "img": "4b04b71e7f102d4d.jpg",
+     "multi": false
     }
    ]
   },
@@ -205,6 +241,42 @@
      "multi": false
     },
     {
+     "id": "ext_aeea52500e",
+     "title": "GOLDSTANDARD",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 12,90 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
+     "label": "Tickets & Infos",
+     "img": "cd9398ed05edf251.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cb879a8ac6",
+     "title": "Swinging Christmas",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "hr-Sendesaal",
+     "price": "ab 29 €",
+     "kind": "Konzert",
+     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "label": "Tickets & Infos",
+     "img": "4b04b71e7f102d4d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_1qfrfbxzrk",
      "title": "EBI – Live 2026",
      "when": "Sa 12.12.",
@@ -220,6 +292,60 @@
      "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
      "label": "Tickets & Infos",
      "img": "50434121b05e0c85.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_00f069ae99",
+     "title": "Neelix & Friends Showcase",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 41,70 €",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/neelix-2026",
+     "label": "Tickets & Infos",
+     "img": "d1ee32537591f231.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_758d7c4ac8",
+     "title": "De Ding & de Anner",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 39,90 €",
+     "kind": "Comedy",
+     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
+     "label": "Tickets & Infos",
+     "img": "4fa15a528f2fd6b3.jpg",
      "multi": false
     },
     {
@@ -375,6 +501,42 @@
      "multi": false
     },
     {
+     "id": "ext_aeea52500e",
+     "title": "GOLDSTANDARD",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 12,90 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
+     "label": "Tickets & Infos",
+     "img": "cd9398ed05edf251.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cb879a8ac6",
+     "title": "Swinging Christmas",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "hr-Sendesaal",
+     "price": "ab 29 €",
+     "kind": "Konzert",
+     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "label": "Tickets & Infos",
+     "img": "4b04b71e7f102d4d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_1qfrfbxzrk",
      "title": "EBI – Live 2026",
      "when": "Sa 12.12.",
@@ -390,6 +552,60 @@
      "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
      "label": "Tickets & Infos",
      "img": "50434121b05e0c85.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_00f069ae99",
+     "title": "Neelix & Friends Showcase",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 41,70 €",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/neelix-2026",
+     "label": "Tickets & Infos",
+     "img": "d1ee32537591f231.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_758d7c4ac8",
+     "title": "De Ding & de Anner",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 39,90 €",
+     "kind": "Comedy",
+     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
+     "label": "Tickets & Infos",
+     "img": "4fa15a528f2fd6b3.jpg",
      "multi": false
     },
     {
@@ -563,6 +779,42 @@
      "multi": false
     },
     {
+     "id": "ext_aeea52500e",
+     "title": "GOLDSTANDARD",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 12,90 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
+     "label": "Tickets & Infos",
+     "img": "cd9398ed05edf251.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cb879a8ac6",
+     "title": "Swinging Christmas",
+     "when": "Fr 11.12.",
+     "time": "20:00",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "hr-Sendesaal",
+     "price": "ab 29 €",
+     "kind": "Konzert",
+     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
+     "label": "Tickets & Infos",
+     "img": "4b04b71e7f102d4d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_1qfrfbxzrk",
      "title": "EBI – Live 2026",
      "when": "Sa 12.12.",
@@ -578,6 +830,60 @@
      "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
      "label": "Tickets & Infos",
      "img": "50434121b05e0c85.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_00f069ae99",
+     "title": "Neelix & Friends Showcase",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 41,70 €",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/neelix-2026",
+     "label": "Tickets & Infos",
+     "img": "d1ee32537591f231.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_758d7c4ac8",
+     "title": "De Ding & de Anner",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 39,90 €",
+     "kind": "Comedy",
+     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
+     "label": "Tickets & Infos",
+     "img": "4fa15a528f2fd6b3.jpg",
      "multi": false
     },
     {
