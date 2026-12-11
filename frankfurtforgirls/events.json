@@ -179,6 +179,42 @@
      "multi": false
     },
     {
+     "id": "ext_e6cd411250",
+     "title": "AFROCROWD – Christmas Wonderland",
+     "when": "Sa 12.12.",
+     "time": "16:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Ocean Club Gateway Gardens",
+     "price": "ab 19,30 €",
+     "kind": "Party",
+     "url": "https://www.eventbrite.de/e/afrocrowd-frankfurt-christmas-wonderland-tickets-2004126511345",
+     "label": "Tickets & Infos",
+     "img": "43000813e0e7824d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkro7gd1xt",
+     "title": "Bis dass Dein Tod uns scheidet",
+     "when": "Sa 12.12.",
+     "time": "19:30",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Theater Alte Brücke",
+     "price": "ab 21,80 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/bis-dass-dein-tod-uns-scheidet-eine-rabenschwarze-komodie-von-lars-lienen-evnt_mkro7gd1xt",
+     "label": "Tickets & Infos",
+     "img": "e52a6d853c4f172a.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_qx8k8urc8j",
      "title": "DepecheBoot",
      "when": "Sa 12.12.",
@@ -215,6 +251,24 @@
      "multi": false
     },
     {
+     "id": "evnt_1qfrfbxzrk",
+     "title": "Live 2026 - EBI",
+     "when": "Sa 12.12.",
+     "time": "21:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 80,15 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
+     "label": "Tickets & Infos",
+     "img": "50434121b05e0c85.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4cc09247e1",
      "title": "Bratty Party",
      "when": "Sa 12.12.",
@@ -230,6 +284,24 @@
      "url": "https://zoomfrankfurt.com/programm/bratty-party-2026-12",
      "label": "Tickets & Infos",
      "img": "bd680a3e57ad030c.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_1a8e7c0ba5",
+     "title": "COLOURS mit WOODKIN live",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 19 €",
+     "kind": "Party",
+     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
+     "label": "Tickets & Infos",
+     "img": "6e30491462b73b6b.jpg",
      "multi": false
     }
    ]
@@ -385,6 +457,42 @@
      "multi": false
     },
     {
+     "id": "ext_e6cd411250",
+     "title": "AFROCROWD – Christmas Wonderland",
+     "when": "Sa 12.12.",
+     "time": "16:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Ocean Club Gateway Gardens",
+     "price": "ab 19,30 €",
+     "kind": "Party",
+     "url": "https://www.eventbrite.de/e/afrocrowd-frankfurt-christmas-wonderland-tickets-2004126511345",
+     "label": "Tickets & Infos",
+     "img": "43000813e0e7824d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkro7gd1xt",
+     "title": "Bis dass Dein Tod uns scheidet",
+     "when": "Sa 12.12.",
+     "time": "19:30",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Theater Alte Brücke",
+     "price": "ab 21,80 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/bis-dass-dein-tod-uns-scheidet-eine-rabenschwarze-komodie-von-lars-lienen-evnt_mkro7gd1xt",
+     "label": "Tickets & Infos",
+     "img": "e52a6d853c4f172a.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_qx8k8urc8j",
      "title": "DepecheBoot",
      "when": "Sa 12.12.",
@@ -421,6 +529,24 @@
      "multi": false
     },
     {
+     "id": "evnt_1qfrfbxzrk",
+     "title": "Live 2026 - EBI",
+     "when": "Sa 12.12.",
+     "time": "21:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 80,15 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
+     "label": "Tickets & Infos",
+     "img": "50434121b05e0c85.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4cc09247e1",
      "title": "Bratty Party",
      "when": "Sa 12.12.",
@@ -436,6 +562,24 @@
      "url": "https://zoomfrankfurt.com/programm/bratty-party-2026-12",
      "label": "Tickets & Infos",
      "img": "bd680a3e57ad030c.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_1a8e7c0ba5",
+     "title": "COLOURS mit WOODKIN live",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 19 €",
+     "kind": "Party",
+     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
+     "label": "Tickets & Infos",
+     "img": "6e30491462b73b6b.jpg",
      "multi": false
     },
     {
@@ -627,6 +771,42 @@
      "multi": false
     },
     {
+     "id": "ext_e6cd411250",
+     "title": "AFROCROWD – Christmas Wonderland",
+     "when": "Sa 12.12.",
+     "time": "16:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Ocean Club Gateway Gardens",
+     "price": "ab 19,30 €",
+     "kind": "Party",
+     "url": "https://www.eventbrite.de/e/afrocrowd-frankfurt-christmas-wonderland-tickets-2004126511345",
+     "label": "Tickets & Infos",
+     "img": "43000813e0e7824d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkro7gd1xt",
+     "title": "Bis dass Dein Tod uns scheidet",
+     "when": "Sa 12.12.",
+     "time": "19:30",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Theater Alte Brücke",
+     "price": "ab 21,80 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/bis-dass-dein-tod-uns-scheidet-eine-rabenschwarze-komodie-von-lars-lienen-evnt_mkro7gd1xt",
+     "label": "Tickets & Infos",
+     "img": "e52a6d853c4f172a.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_qx8k8urc8j",
      "title": "DepecheBoot",
      "when": "Sa 12.12.",
@@ -663,6 +843,24 @@
      "multi": false
     },
     {
+     "id": "evnt_1qfrfbxzrk",
+     "title": "Live 2026 - EBI",
+     "when": "Sa 12.12.",
+     "time": "21:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 80,15 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
+     "label": "Tickets & Infos",
+     "img": "50434121b05e0c85.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4cc09247e1",
      "title": "Bratty Party",
      "when": "Sa 12.12.",
@@ -678,6 +876,24 @@
      "url": "https://zoomfrankfurt.com/programm/bratty-party-2026-12",
      "label": "Tickets & Infos",
      "img": "bd680a3e57ad030c.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_1a8e7c0ba5",
+     "title": "COLOURS mit WOODKIN live",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 19 €",
+     "kind": "Party",
+     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
+     "label": "Tickets & Infos",
+     "img": "6e30491462b73b6b.jpg",
      "multi": false
     },
     {
@@ -869,6 +1085,42 @@
      "multi": false
     },
     {
+     "id": "ext_e6cd411250",
+     "title": "AFROCROWD – Christmas Wonderland",
+     "when": "Sa 12.12.",
+     "time": "16:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Ocean Club Gateway Gardens",
+     "price": "ab 19,30 €",
+     "kind": "Party",
+     "url": "https://www.eventbrite.de/e/afrocrowd-frankfurt-christmas-wonderland-tickets-2004126511345",
+     "label": "Tickets & Infos",
+     "img": "43000813e0e7824d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkro7gd1xt",
+     "title": "Bis dass Dein Tod uns scheidet",
+     "when": "Sa 12.12.",
+     "time": "19:30",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Theater Alte Brücke",
+     "price": "ab 21,80 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/bis-dass-dein-tod-uns-scheidet-eine-rabenschwarze-komodie-von-lars-lienen-evnt_mkro7gd1xt",
+     "label": "Tickets & Infos",
+     "img": "e52a6d853c4f172a.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_qx8k8urc8j",
      "title": "DepecheBoot",
      "when": "Sa 12.12.",
@@ -905,6 +1157,24 @@
      "multi": false
     },
     {
+     "id": "evnt_1qfrfbxzrk",
+     "title": "Live 2026 - EBI",
+     "when": "Sa 12.12.",
+     "time": "21:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 80,15 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
+     "label": "Tickets & Infos",
+     "img": "50434121b05e0c85.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4cc09247e1",
      "title": "Bratty Party",
      "when": "Sa 12.12.",
@@ -920,6 +1190,24 @@
      "url": "https://zoomfrankfurt.com/programm/bratty-party-2026-12",
      "label": "Tickets & Infos",
      "img": "bd680a3e57ad030c.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_1a8e7c0ba5",
+     "title": "COLOURS mit WOODKIN live",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 19 €",
+     "kind": "Party",
+     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
+     "label": "Tickets & Infos",
+     "img": "6e30491462b73b6b.jpg",
      "multi": false
     },
     {
