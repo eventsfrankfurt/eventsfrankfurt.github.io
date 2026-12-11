@@ -1,160 +1,8 @@
 {
  "handle": "events.frankfurt",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-10",
-    "2026-12-10"
-   ],
-   "items": [
-    {
-     "id": "evnt_nnc389fvco",
-     "title": "Weihnachtsmarkt",
-     "when": "Do 10.12.",
-     "time": "16:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Frankfurt University of Applied Sciences",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/weihnachtsmarkt-frankfurt-university-evnt_nnc389fvco",
-     "label": "Tickets & Infos",
-     "img": "39d4ebd92f790981.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mknad0033p",
-     "title": "Große Reihe · Mahler 2",
-     "when": "Do 10.12.",
-     "time": "19:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 22 €",
-     "kind": "Klassikkonzerte",
-     "url": "https://louco.app/events/grosse-reihe-mahler-2-evnt_mknad0033p",
-     "label": "Tickets & Infos",
-     "img": "1d94f6ea2e0b34ce.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_3989a002bf",
-     "title": "Kinky Boots – The Musical",
-     "when": "Do 10.12.",
-     "time": "19:30",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 47 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_1f81bc66f4",
-     "title": "STORIES – The Tap Dance Sensation",
-     "when": "Do 10.12.",
-     "time": "19:30",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 50,40 €",
-     "kind": "Shows",
-     "url": "https://www.eventim.de/noapp/event/20975510/",
-     "label": "Tickets & Infos",
-     "img": "d48fd8e828b472f1.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b8oxr21xlm",
-     "title": "Wennnichtjetztwanndann Best-of",
-     "when": "Do 10.12.",
-     "time": "20:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
-     "label": "Tickets & Infos",
-     "img": "ce7d96bdc4775d05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a694a85628",
-     "title": "Urban Club Band – Live-Band & DJs",
-     "when": "Do 10.12.",
-     "time": "22:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "GIBSON Club",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://gibson-club.de/events/urban-club-band-4/",
-     "label": "Tickets & Infos",
-     "img": "e8736688edf0fa94.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_d3ccc67131",
-     "title": "OOPS NIGHT – Karaoke",
-     "when": "Do 10.12.",
-     "time": "22:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Elferclub",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
-     "label": "Tickets & Infos",
-     "img": "91e4c8619acf3031.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Do–Do",
-     "time": "10:40",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-11",
     "2026-12-11"
@@ -248,6 +96,68 @@
      "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
      "label": "Tickets & Infos",
      "img": "ec1febc6847c7cff.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Fr–Fr",
+     "time": "10:40",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-12",
+    "2026-12-12"
+   ],
+   "items": [
+    {
+     "id": "evnt_1qfrfbxzrk",
+     "title": "EBI – Live 2026",
+     "when": "Sa 12.12.",
+     "time": "21:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 80,15 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
+     "label": "Tickets & Infos",
+     "img": "50434121b05e0c85.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_00f069ae99",
+     "title": "Neelix & Friends Showcase",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 41,70 €",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/neelix-2026",
+     "label": "Tickets & Infos",
+     "img": "d1ee32537591f231.jpg",
      "multi": false
     }
    ]
@@ -381,7 +291,7 @@
      "kind": "Party",
      "url": "https://zoomfrankfurt.com/programm/neelix-2026",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "d1ee32537591f231.jpg",
      "multi": false
     },
     {
@@ -437,141 +347,33 @@
      "label": "Tickets & Infos",
      "img": "005ee85a9e6df279.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Fr–Fr",
+     "time": "10:40",
+     "date": "2026-12-11",
+     "span": [
+      "2026-12-11",
+      "2026-12-11"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
   "woche": {
    "range": [
-    "2026-12-10",
+    "2026-12-11",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "evnt_nnc389fvco",
-     "title": "Weihnachtsmarkt",
-     "when": "Do 10.12.",
-     "time": "16:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Frankfurt University of Applied Sciences",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/weihnachtsmarkt-frankfurt-university-evnt_nnc389fvco",
-     "label": "Tickets & Infos",
-     "img": "39d4ebd92f790981.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mknad0033p",
-     "title": "Große Reihe · Mahler 2",
-     "when": "Do 10.12.",
-     "time": "19:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 22 €",
-     "kind": "Klassikkonzerte",
-     "url": "https://louco.app/events/grosse-reihe-mahler-2-evnt_mknad0033p",
-     "label": "Tickets & Infos",
-     "img": "1d94f6ea2e0b34ce.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_3989a002bf",
-     "title": "Kinky Boots – The Musical",
-     "when": "Do 10.12.",
-     "time": "19:30",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 47 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_1f81bc66f4",
-     "title": "STORIES – The Tap Dance Sensation",
-     "when": "Do 10.12.",
-     "time": "19:30",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 50,40 €",
-     "kind": "Shows",
-     "url": "https://www.eventim.de/noapp/event/20975510/",
-     "label": "Tickets & Infos",
-     "img": "d48fd8e828b472f1.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b8oxr21xlm",
-     "title": "Wennnichtjetztwanndann Best-of",
-     "when": "Do 10.12.",
-     "time": "20:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
-     "label": "Tickets & Infos",
-     "img": "ce7d96bdc4775d05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a694a85628",
-     "title": "Urban Club Band – Live-Band & DJs",
-     "when": "Do 10.12.",
-     "time": "22:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "GIBSON Club",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://gibson-club.de/events/urban-club-band-4/",
-     "label": "Tickets & Infos",
-     "img": "e8736688edf0fa94.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_d3ccc67131",
-     "title": "OOPS NIGHT – Karaoke",
-     "when": "Do 10.12.",
-     "time": "22:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Elferclub",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
-     "label": "Tickets & Infos",
-     "img": "91e4c8619acf3031.jpg",
-     "multi": false
-    },
     {
      "id": "ext_924675df16",
      "title": "Kinky Boots – The Musical",
@@ -695,7 +497,7 @@
      "kind": "Party",
      "url": "https://zoomfrankfurt.com/programm/neelix-2026",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "d1ee32537591f231.jpg",
      "multi": false
     },
     {
@@ -755,12 +557,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Do–Do",
+     "when": "Fr–Fr",
      "time": "10:40",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "span": [
-      "2026-12-10",
-      "2026-12-10"
+      "2026-12-11",
+      "2026-12-11"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -774,136 +576,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-10",
+    "2026-12-11",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_nnc389fvco",
-     "title": "Weihnachtsmarkt",
-     "when": "Do 10.12.",
-     "time": "16:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Frankfurt University of Applied Sciences",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/weihnachtsmarkt-frankfurt-university-evnt_nnc389fvco",
-     "label": "Tickets & Infos",
-     "img": "39d4ebd92f790981.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mknad0033p",
-     "title": "Große Reihe · Mahler 2",
-     "when": "Do 10.12.",
-     "time": "19:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 22 €",
-     "kind": "Klassikkonzerte",
-     "url": "https://louco.app/events/grosse-reihe-mahler-2-evnt_mknad0033p",
-     "label": "Tickets & Infos",
-     "img": "1d94f6ea2e0b34ce.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_3989a002bf",
-     "title": "Kinky Boots – The Musical",
-     "when": "Do 10.12.",
-     "time": "19:30",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 47 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_1f81bc66f4",
-     "title": "STORIES – The Tap Dance Sensation",
-     "when": "Do 10.12.",
-     "time": "19:30",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 50,40 €",
-     "kind": "Shows",
-     "url": "https://www.eventim.de/noapp/event/20975510/",
-     "label": "Tickets & Infos",
-     "img": "d48fd8e828b472f1.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b8oxr21xlm",
-     "title": "Wennnichtjetztwanndann Best-of",
-     "when": "Do 10.12.",
-     "time": "20:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8oxr21xlm",
-     "label": "Tickets & Infos",
-     "img": "ce7d96bdc4775d05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a694a85628",
-     "title": "Urban Club Band – Live-Band & DJs",
-     "when": "Do 10.12.",
-     "time": "22:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "GIBSON Club",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://gibson-club.de/events/urban-club-band-4/",
-     "label": "Tickets & Infos",
-     "img": "e8736688edf0fa94.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_d3ccc67131",
-     "title": "OOPS NIGHT – Karaoke",
-     "when": "Do 10.12.",
-     "time": "22:00",
-     "date": "2026-12-10",
-     "span": [
-      "2026-12-10",
-      "2026-12-10"
-     ],
-     "venue": "Elferclub",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://elferclub.de/events/a3316b8d-84ee-4335-ba96-9c975d91be21",
-     "label": "Tickets & Infos",
-     "img": "91e4c8619acf3031.jpg",
-     "multi": false
-    },
     {
      "id": "ext_924675df16",
      "title": "Kinky Boots – The Musical",
@@ -1027,7 +703,7 @@
      "kind": "Party",
      "url": "https://zoomfrankfurt.com/programm/neelix-2026",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "d1ee32537591f231.jpg",
      "multi": false
     },
     {
@@ -1087,12 +763,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Do–Do",
+     "when": "Fr–Fr",
      "time": "10:40",
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "span": [
-      "2026-12-10",
-      "2026-12-10"
+      "2026-12-11",
+      "2026-12-11"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
