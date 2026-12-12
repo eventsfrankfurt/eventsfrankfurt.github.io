@@ -45,6 +45,24 @@
      "multi": false
     },
     {
+     "id": "ext_7fe5fdaec1",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Sa 12.12.",
+     "time": "20:30",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885057639",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_1qfrfbxzrk",
      "title": "Live 2026 - EBI",
      "when": "Sa 12.12.",
@@ -77,8 +95,44 @@
      "kind": "Party",
      "url": "https://www.eventbrite.de/e/teen-spirit-90s-2000s-rock-party-frankfurt-tickets-2002466790074",
      "label": "Tickets & Infos",
-     "img": "74b33d7e317d3057.jpg",
+     "img": "251af06ffb3d0e22.jpg",
      "multi": false
+    },
+    {
+     "id": "ext_00f069ae99",
+     "title": "Neelix & Friends Showcase",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 41,70 €",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/neelix-2026",
+     "label": "Tickets & Infos",
+     "img": "d1ee32537591f231.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Sa–Sa",
+     "time": "10:40",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
@@ -151,6 +205,24 @@
      "multi": false
     },
     {
+     "id": "ext_7fe5fdaec1",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Sa 12.12.",
+     "time": "20:30",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885057639",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_1qfrfbxzrk",
      "title": "Live 2026 - EBI",
      "when": "Sa 12.12.",
@@ -183,7 +255,25 @@
      "kind": "Party",
      "url": "https://www.eventbrite.de/e/teen-spirit-90s-2000s-rock-party-frankfurt-tickets-2002466790074",
      "label": "Tickets & Infos",
-     "img": "74b33d7e317d3057.jpg",
+     "img": "251af06ffb3d0e22.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_00f069ae99",
+     "title": "Neelix & Friends Showcase",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 41,70 €",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/neelix-2026",
+     "label": "Tickets & Infos",
+     "img": "d1ee32537591f231.jpg",
      "multi": false
     },
     {
@@ -203,6 +293,24 @@
      "label": "Tickets & Infos",
      "img": "12337b51b147c062.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Sa–Sa",
+     "time": "10:40",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
@@ -249,6 +357,24 @@
      "multi": false
     },
     {
+     "id": "ext_7fe5fdaec1",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Sa 12.12.",
+     "time": "20:30",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885057639",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_1qfrfbxzrk",
      "title": "Live 2026 - EBI",
      "when": "Sa 12.12.",
@@ -281,7 +407,25 @@
      "kind": "Party",
      "url": "https://www.eventbrite.de/e/teen-spirit-90s-2000s-rock-party-frankfurt-tickets-2002466790074",
      "label": "Tickets & Infos",
-     "img": "74b33d7e317d3057.jpg",
+     "img": "251af06ffb3d0e22.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_00f069ae99",
+     "title": "Neelix & Friends Showcase",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 41,70 €",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/neelix-2026",
+     "label": "Tickets & Infos",
+     "img": "d1ee32537591f231.jpg",
      "multi": false
     },
     {
@@ -301,6 +445,24 @@
      "label": "Tickets & Infos",
      "img": "12337b51b147c062.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Sa–Sa",
+     "time": "10:40",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
@@ -347,6 +509,24 @@
      "multi": false
     },
     {
+     "id": "ext_7fe5fdaec1",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Sa 12.12.",
+     "time": "20:30",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885057639",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_1qfrfbxzrk",
      "title": "Live 2026 - EBI",
      "when": "Sa 12.12.",
@@ -379,7 +559,25 @@
      "kind": "Party",
      "url": "https://www.eventbrite.de/e/teen-spirit-90s-2000s-rock-party-frankfurt-tickets-2002466790074",
      "label": "Tickets & Infos",
-     "img": "74b33d7e317d3057.jpg",
+     "img": "251af06ffb3d0e22.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_00f069ae99",
+     "title": "Neelix & Friends Showcase",
+     "when": "Sa 12.12.",
+     "time": "23:00",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 41,70 €",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/neelix-2026",
+     "label": "Tickets & Infos",
+     "img": "d1ee32537591f231.jpg",
      "multi": false
     },
     {
@@ -399,6 +597,24 @@
      "label": "Tickets & Infos",
      "img": "12337b51b147c062.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Sa–Sa",
+     "time": "10:40",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   }
