@@ -1,70 +1,8 @@
 {
  "handle": "069millenials",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-11",
-    "2026-12-11"
-   ],
-   "items": [
-    {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
-     "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_fab20bff0a",
-     "title": "Tanz in Frankfurt",
-     "when": "Fr 11.12.",
-     "time": "22:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
-     "label": "Tickets & Infos",
-     "img": "8c65028fd7515e48.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-12",
     "2026-12-12"
@@ -144,66 +82,38 @@
     }
    ]
   },
-  "wochenende": {
+  "morgen": {
    "range": [
-    "2026-12-11",
+    "2026-12-13",
     "2026-12-13"
    ],
    "items": [
     {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
+     "id": "ext_758d7c4ac8",
+     "title": "De Ding & de Anner",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
      "span": [
-      "2026-12-11",
-      "2026-12-11"
+      "2026-12-13",
+      "2026-12-13"
      ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
+     "venue": "Batschkapp",
+     "price": "",
+     "kind": "Comedy",
+     "url": "https://www.batschkapp.net/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
      "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
+     "img": "12337b51b147c062.jpg",
      "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_fab20bff0a",
-     "title": "Tanz in Frankfurt",
-     "when": "Fr 11.12.",
-     "time": "22:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
-     "label": "Tickets & Infos",
-     "img": "8c65028fd7515e48.jpg",
-     "multi": false
-    },
+    }
+   ]
+  },
+  "wochenende": {
+   "range": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "items": [
     {
      "id": "ext_348c9569c5",
      "title": "Flohmarkt am Museumsufer",
@@ -298,64 +208,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-11",
+    "2026-12-12",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
-     "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_fab20bff0a",
-     "title": "Tanz in Frankfurt",
-     "when": "Fr 11.12.",
-     "time": "22:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
-     "label": "Tickets & Infos",
-     "img": "8c65028fd7515e48.jpg",
-     "multi": false
-    },
     {
      "id": "ext_348c9569c5",
      "title": "Flohmarkt am Museumsufer",
@@ -450,64 +306,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-11",
+    "2026-12-12",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
-     "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_fab20bff0a",
-     "title": "Tanz in Frankfurt",
-     "when": "Fr 11.12.",
-     "time": "22:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
-     "label": "Tickets & Infos",
-     "img": "8c65028fd7515e48.jpg",
-     "multi": false
-    },
     {
      "id": "ext_348c9569c5",
      "title": "Flohmarkt am Museumsufer",

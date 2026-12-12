@@ -1,124 +1,8 @@
 {
  "handle": "events.frankfurt",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-11",
-    "2026-12-11"
-   ],
-   "items": [
-    {
-     "id": "ext_924675df16",
-     "title": "Kinky Boots – The Musical",
-     "when": "Fr 11.12.",
-     "time": "19:30",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 56,35 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
-     "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_cb879a8ac6",
-     "title": "Swinging Christmas",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "hr-Sendesaal",
-     "price": "ab 29 €",
-     "kind": "Konzert",
-     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
-     "label": "Tickets & Infos",
-     "img": "4b04b71e7f102d4d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_aeea52500e",
-     "title": "GOLDSTANDARD",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 12,90 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
-     "label": "Tickets & Infos",
-     "img": "cd9398ed05edf251.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Fr–Fr",
-     "time": "10:40",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-12",
     "2026-12-12"
@@ -231,105 +115,95 @@
      "label": "Tickets & Infos",
      "img": "d1ee32537591f231.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Sa–Sa",
+     "time": "10:40",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-13",
+    "2026-12-13"
+   ],
+   "items": [
+    {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_758d7c4ac8",
+     "title": "De Ding & de Anner",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 39,90 €",
+     "kind": "Comedy",
+     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
+     "label": "Tickets & Infos",
+     "img": "4fa15a528f2fd6b3.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_l9tq5ulwfw",
+     "title": "AVATAR",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 56,05 €",
+     "kind": "Tanz",
+     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
+     "label": "Tickets & Infos",
+     "img": "005ee85a9e6df279.jpg",
+     "multi": false
     }
    ]
   },
   "wochenende": {
    "range": [
-    "2026-12-11",
+    "2026-12-12",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "ext_924675df16",
-     "title": "Kinky Boots – The Musical",
-     "when": "Fr 11.12.",
-     "time": "19:30",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 56,35 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
-     "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_cb879a8ac6",
-     "title": "Swinging Christmas",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "hr-Sendesaal",
-     "price": "ab 29 €",
-     "kind": "Konzert",
-     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
-     "label": "Tickets & Infos",
-     "img": "4b04b71e7f102d4d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_aeea52500e",
-     "title": "GOLDSTANDARD",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 12,90 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
-     "label": "Tickets & Infos",
-     "img": "cd9398ed05edf251.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
     {
      "id": "ext_e6cd411250",
      "title": "AFROCROWD – Christmas Wonderland",
@@ -495,12 +369,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Fr–Fr",
+     "when": "Sa–Sa",
      "time": "10:40",
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "span": [
-      "2026-12-11",
-      "2026-12-11"
+      "2026-12-12",
+      "2026-12-12"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -514,100 +388,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-11",
+    "2026-12-12",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "ext_924675df16",
-     "title": "Kinky Boots – The Musical",
-     "when": "Fr 11.12.",
-     "time": "19:30",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 56,35 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
-     "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_cb879a8ac6",
-     "title": "Swinging Christmas",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "hr-Sendesaal",
-     "price": "ab 29 €",
-     "kind": "Konzert",
-     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
-     "label": "Tickets & Infos",
-     "img": "4b04b71e7f102d4d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_aeea52500e",
-     "title": "GOLDSTANDARD",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 12,90 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
-     "label": "Tickets & Infos",
-     "img": "cd9398ed05edf251.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
     {
      "id": "ext_e6cd411250",
      "title": "AFROCROWD – Christmas Wonderland",
@@ -773,12 +557,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Fr–Fr",
+     "when": "Sa–Sa",
      "time": "10:40",
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "span": [
-      "2026-12-11",
-      "2026-12-11"
+      "2026-12-12",
+      "2026-12-12"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -792,100 +576,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-11",
+    "2026-12-12",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "ext_924675df16",
-     "title": "Kinky Boots – The Musical",
-     "when": "Fr 11.12.",
-     "time": "19:30",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 56,35 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
-     "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_cb879a8ac6",
-     "title": "Swinging Christmas",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "hr-Sendesaal",
-     "price": "ab 29 €",
-     "kind": "Konzert",
-     "url": "https://www.hr-bigband.de/konzerte/konzerte-2026-27/konzert-swinging-christmas-,swinging-christmas-112.html",
-     "label": "Tickets & Infos",
-     "img": "4b04b71e7f102d4d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_aeea52500e",
-     "title": "GOLDSTANDARD",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 12,90 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
-     "label": "Tickets & Infos",
-     "img": "cd9398ed05edf251.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
     {
      "id": "ext_e6cd411250",
      "title": "AFROCROWD – Christmas Wonderland",
@@ -1051,12 +745,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Fr–Fr",
+     "when": "Sa–Sa",
      "time": "10:40",
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "span": [
-      "2026-12-11",
-      "2026-12-11"
+      "2026-12-12",
+      "2026-12-12"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",

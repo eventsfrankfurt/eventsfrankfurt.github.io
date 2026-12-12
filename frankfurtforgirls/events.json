@@ -1,160 +1,8 @@
 {
  "handle": "frankfurtforgirls",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-11",
-    "2026-12-11"
-   ],
-   "items": [
-    {
-     "id": "ext_924675df16",
-     "title": "Kinky Boots – The Musical",
-     "when": "Fr 11.12.",
-     "time": "19:30",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 56,35 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
-     "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_aeea52500e",
-     "title": "GOLDSTANDARD",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 12,90 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
-     "label": "Tickets & Infos",
-     "img": "cd9398ed05edf251.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_fab20bff0a",
-     "title": "Tanz in Frankfurt",
-     "when": "Fr 11.12.",
-     "time": "22:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
-     "label": "Tickets & Infos",
-     "img": "8c65028fd7515e48.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_5696710b06",
-     "title": "HYPERTRANCE – The End",
-     "when": "Fr 11.12.",
-     "time": "23:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 15 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/hypertrance-6/251364",
-     "label": "Tickets & Infos",
-     "img": "5678759d0aa1708d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a6b5351eea",
-     "title": "Way 2 Sexy – Girls Only Party",
-     "when": "Fr 11.12.",
-     "time": "23:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "nullsechsneun Roofgarden",
-     "price": "",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/way-2-sexy-girls-only-party-tickets-2003916267500",
-     "label": "Tickets & Infos",
-     "img": "1e9ec87c8a8bc452.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Fr–Fr",
-     "time": "10:40",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-12",
     "2026-12-12"
@@ -303,141 +151,59 @@
      "label": "Tickets & Infos",
      "img": "6e30491462b73b6b.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Sa–Sa",
+     "time": "10:40",
+     "date": "2026-12-12",
+     "span": [
+      "2026-12-12",
+      "2026-12-12"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-13",
+    "2026-12-13"
+   ],
+   "items": [
+    {
+     "id": "evnt_b8qkxx6fct",
+     "title": "Szenenritter - Impro-Theater",
+     "when": "So 13.12.",
+     "time": "19:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Impro",
+     "url": "https://louco.app/events/szenenritter-impro-theater-evnt_b8qkxx6fct",
+     "label": "Tickets & Infos",
+     "img": "25600d68fad7fa92.jpg",
+     "multi": false
     }
    ]
   },
   "wochenende": {
    "range": [
-    "2026-12-11",
+    "2026-12-12",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "ext_924675df16",
-     "title": "Kinky Boots – The Musical",
-     "when": "Fr 11.12.",
-     "time": "19:30",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 56,35 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
-     "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_aeea52500e",
-     "title": "GOLDSTANDARD",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 12,90 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
-     "label": "Tickets & Infos",
-     "img": "cd9398ed05edf251.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_fab20bff0a",
-     "title": "Tanz in Frankfurt",
-     "when": "Fr 11.12.",
-     "time": "22:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
-     "label": "Tickets & Infos",
-     "img": "8c65028fd7515e48.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_5696710b06",
-     "title": "HYPERTRANCE – The End",
-     "when": "Fr 11.12.",
-     "time": "23:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 15 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/hypertrance-6/251364",
-     "label": "Tickets & Infos",
-     "img": "5678759d0aa1708d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a6b5351eea",
-     "title": "Way 2 Sexy – Girls Only Party",
-     "when": "Fr 11.12.",
-     "time": "23:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "nullsechsneun Roofgarden",
-     "price": "",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/way-2-sexy-girls-only-party-tickets-2003916267500",
-     "label": "Tickets & Infos",
-     "img": "1e9ec87c8a8bc452.jpg",
-     "multi": false
-    },
     {
      "id": "ext_348c9569c5",
      "title": "Flohmarkt am Museumsufer",
@@ -603,12 +369,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Fr–Fr",
+     "when": "Sa–Sa",
      "time": "10:40",
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "span": [
-      "2026-12-11",
-      "2026-12-11"
+      "2026-12-12",
+      "2026-12-12"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -622,136 +388,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-11",
+    "2026-12-12",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "ext_924675df16",
-     "title": "Kinky Boots – The Musical",
-     "when": "Fr 11.12.",
-     "time": "19:30",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 56,35 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
-     "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_aeea52500e",
-     "title": "GOLDSTANDARD",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 12,90 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
-     "label": "Tickets & Infos",
-     "img": "cd9398ed05edf251.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_fab20bff0a",
-     "title": "Tanz in Frankfurt",
-     "when": "Fr 11.12.",
-     "time": "22:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
-     "label": "Tickets & Infos",
-     "img": "8c65028fd7515e48.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_5696710b06",
-     "title": "HYPERTRANCE – The End",
-     "when": "Fr 11.12.",
-     "time": "23:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 15 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/hypertrance-6/251364",
-     "label": "Tickets & Infos",
-     "img": "5678759d0aa1708d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a6b5351eea",
-     "title": "Way 2 Sexy – Girls Only Party",
-     "when": "Fr 11.12.",
-     "time": "23:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "nullsechsneun Roofgarden",
-     "price": "",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/way-2-sexy-girls-only-party-tickets-2003916267500",
-     "label": "Tickets & Infos",
-     "img": "1e9ec87c8a8bc452.jpg",
-     "multi": false
-    },
     {
      "id": "ext_348c9569c5",
      "title": "Flohmarkt am Museumsufer",
@@ -917,12 +557,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Fr–Fr",
+     "when": "Sa–Sa",
      "time": "10:40",
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "span": [
-      "2026-12-11",
-      "2026-12-11"
+      "2026-12-12",
+      "2026-12-12"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -936,136 +576,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-11",
+    "2026-12-12",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "ext_924675df16",
-     "title": "Kinky Boots – The Musical",
-     "when": "Fr 11.12.",
-     "time": "19:30",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "The English Theatre",
-     "price": "ab 56,35 €",
-     "kind": "Musical",
-     "url": "https://english-theatre.de/kinky-boots/",
-     "label": "Tickets & Infos",
-     "img": "1429a0f8aed6c0e8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s8b2eoi4le",
-     "title": "CITY OF THE SUN",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 28,50 €",
-     "kind": "Alternative & Indie Rock",
-     "url": "https://louco.app/events/city-of-the-sun-evnt_s8b2eoi4le",
-     "label": "Tickets & Infos",
-     "img": "d7f56dbbfc97e83f.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_aeea52500e",
-     "title": "GOLDSTANDARD",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 12,90 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/goldstandard-der-deutsche-stand-up-comedy-showcase-im-kulturhaus-ffm-tickets-1981934966838",
-     "label": "Tickets & Infos",
-     "img": "cd9398ed05edf251.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkpha7i9b6",
-     "title": "Four Imaginary Boys",
-     "when": "Fr 11.12.",
-     "time": "20:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "DAS BETT",
-     "price": "ab 26,30 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/four-imaginary-boys-the-cure-tribute-evnt_mkpha7i9b6",
-     "label": "Tickets & Infos",
-     "img": "ec1febc6847c7cff.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_fab20bff0a",
-     "title": "Tanz in Frankfurt",
-     "when": "Fr 11.12.",
-     "time": "22:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/tanz-in-frankfurt-5/248488",
-     "label": "Tickets & Infos",
-     "img": "8c65028fd7515e48.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_5696710b06",
-     "title": "HYPERTRANCE – The End",
-     "when": "Fr 11.12.",
-     "time": "23:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 15 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/hypertrance-6/251364",
-     "label": "Tickets & Infos",
-     "img": "5678759d0aa1708d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a6b5351eea",
-     "title": "Way 2 Sexy – Girls Only Party",
-     "when": "Fr 11.12.",
-     "time": "23:00",
-     "date": "2026-12-11",
-     "span": [
-      "2026-12-11",
-      "2026-12-11"
-     ],
-     "venue": "nullsechsneun Roofgarden",
-     "price": "",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/way-2-sexy-girls-only-party-tickets-2003916267500",
-     "label": "Tickets & Infos",
-     "img": "1e9ec87c8a8bc452.jpg",
-     "multi": false
-    },
     {
      "id": "ext_348c9569c5",
      "title": "Flohmarkt am Museumsufer",
@@ -1231,12 +745,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Fr–Fr",
+     "when": "Sa–Sa",
      "time": "10:40",
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "span": [
-      "2026-12-11",
-      "2026-12-11"
+      "2026-12-12",
+      "2026-12-12"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
