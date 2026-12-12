@@ -161,6 +161,24 @@
      "multi": false
     },
     {
+     "id": "ext_da189a5920",
+     "title": "Un ballo in maschera",
+     "when": "So 13.12.",
+     "time": "18:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Oper Frankfurt",
+     "price": "ab 22,75 €",
+     "kind": "Oper",
+     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
+     "label": "Tickets & Infos",
+     "img": "b29d3ca18ee97b70.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_758d7c4ac8",
      "title": "De Ding & de Anner",
      "when": "So 13.12.",
@@ -194,6 +212,24 @@
      "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
      "label": "Tickets & Infos",
      "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_268a44fe0b",
+     "title": "Händel: Der Messias",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 32 €",
+     "kind": "Konzert",
+     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
+     "label": "Tickets & Infos",
+     "img": "037134b3fc5fc59c.jpg",
      "multi": false
     }
    ]
@@ -331,6 +367,24 @@
      "multi": false
     },
     {
+     "id": "ext_da189a5920",
+     "title": "Un ballo in maschera",
+     "when": "So 13.12.",
+     "time": "18:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Oper Frankfurt",
+     "price": "ab 22,75 €",
+     "kind": "Oper",
+     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
+     "label": "Tickets & Infos",
+     "img": "b29d3ca18ee97b70.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_758d7c4ac8",
      "title": "De Ding & de Anner",
      "when": "So 13.12.",
@@ -364,6 +418,24 @@
      "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
      "label": "Tickets & Infos",
      "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_268a44fe0b",
+     "title": "Händel: Der Messias",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 32 €",
+     "kind": "Konzert",
+     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
+     "label": "Tickets & Infos",
+     "img": "037134b3fc5fc59c.jpg",
      "multi": false
     },
     {
@@ -519,6 +591,24 @@
      "multi": false
     },
     {
+     "id": "ext_da189a5920",
+     "title": "Un ballo in maschera",
+     "when": "So 13.12.",
+     "time": "18:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Oper Frankfurt",
+     "price": "ab 22,75 €",
+     "kind": "Oper",
+     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
+     "label": "Tickets & Infos",
+     "img": "b29d3ca18ee97b70.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_758d7c4ac8",
      "title": "De Ding & de Anner",
      "when": "So 13.12.",
@@ -552,6 +642,24 @@
      "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
      "label": "Tickets & Infos",
      "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_268a44fe0b",
+     "title": "Händel: Der Messias",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 32 €",
+     "kind": "Konzert",
+     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
+     "label": "Tickets & Infos",
+     "img": "037134b3fc5fc59c.jpg",
      "multi": false
     },
     {
@@ -707,6 +815,24 @@
      "multi": false
     },
     {
+     "id": "ext_da189a5920",
+     "title": "Un ballo in maschera",
+     "when": "So 13.12.",
+     "time": "18:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Oper Frankfurt",
+     "price": "ab 22,75 €",
+     "kind": "Oper",
+     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
+     "label": "Tickets & Infos",
+     "img": "b29d3ca18ee97b70.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_758d7c4ac8",
      "title": "De Ding & de Anner",
      "when": "So 13.12.",
@@ -740,6 +866,24 @@
      "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
      "label": "Tickets & Infos",
      "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_268a44fe0b",
+     "title": "Händel: Der Messias",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 32 €",
+     "kind": "Konzert",
+     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
+     "label": "Tickets & Infos",
+     "img": "037134b3fc5fc59c.jpg",
      "multi": false
     },
     {

@@ -197,6 +197,60 @@
    ],
    "items": [
     {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_sl0ijpy2gb",
+     "title": "Zauberdufft und Wonnegraus",
+     "when": "So 13.12.",
+     "time": "17:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl0ijpy2gb",
+     "label": "Tickets & Infos",
+     "img": "7f28f060354258cd.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgadfif7s5",
+     "title": "2026 - Schwanensee - SCHWANENSEE",
+     "when": "So 13.12.",
+     "time": "18:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 50,45 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/2026-schwanensee-schwanensee-evnt_mgadfif7s5",
+     "label": "Tickets & Infos",
+     "img": "bb6806377785cd04.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_b8qkxx6fct",
      "title": "Szenenritter - Impro-Theater",
      "when": "So 13.12.",
@@ -212,6 +266,42 @@
      "url": "https://louco.app/events/szenenritter-impro-theater-evnt_b8qkxx6fct",
      "label": "Tickets & Infos",
      "img": "25600d68fad7fa92.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_l9tq5ulwfw",
+     "title": "AVATAR",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 56,05 €",
+     "kind": "Tanz",
+     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
+     "label": "Tickets & Infos",
+     "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_4m2b3oqbcl",
+     "title": "Das Mixtape",
+     "when": "So 13.12.",
+     "time": "20:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 29 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/das-mixtape-evnt_4m2b3oqbcl",
+     "label": "Tickets & Infos",
+     "img": "606fc8757d71705a.jpg",
      "multi": false
     }
    ]
@@ -385,6 +475,60 @@
      "multi": false
     },
     {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_sl0ijpy2gb",
+     "title": "Zauberdufft und Wonnegraus",
+     "when": "So 13.12.",
+     "time": "17:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl0ijpy2gb",
+     "label": "Tickets & Infos",
+     "img": "7f28f060354258cd.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgadfif7s5",
+     "title": "2026 - Schwanensee - SCHWANENSEE",
+     "when": "So 13.12.",
+     "time": "18:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 50,45 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/2026-schwanensee-schwanensee-evnt_mgadfif7s5",
+     "label": "Tickets & Infos",
+     "img": "bb6806377785cd04.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_b8qkxx6fct",
      "title": "Szenenritter - Impro-Theater",
      "when": "So 13.12.",
@@ -400,6 +544,42 @@
      "url": "https://louco.app/events/szenenritter-impro-theater-evnt_b8qkxx6fct",
      "label": "Tickets & Infos",
      "img": "25600d68fad7fa92.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_l9tq5ulwfw",
+     "title": "AVATAR",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 56,05 €",
+     "kind": "Tanz",
+     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
+     "label": "Tickets & Infos",
+     "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_4m2b3oqbcl",
+     "title": "Das Mixtape",
+     "when": "So 13.12.",
+     "time": "20:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 29 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/das-mixtape-evnt_4m2b3oqbcl",
+     "label": "Tickets & Infos",
+     "img": "606fc8757d71705a.jpg",
      "multi": false
     },
     {
@@ -591,6 +771,60 @@
      "multi": false
     },
     {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_sl0ijpy2gb",
+     "title": "Zauberdufft und Wonnegraus",
+     "when": "So 13.12.",
+     "time": "17:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl0ijpy2gb",
+     "label": "Tickets & Infos",
+     "img": "7f28f060354258cd.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgadfif7s5",
+     "title": "2026 - Schwanensee - SCHWANENSEE",
+     "when": "So 13.12.",
+     "time": "18:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 50,45 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/2026-schwanensee-schwanensee-evnt_mgadfif7s5",
+     "label": "Tickets & Infos",
+     "img": "bb6806377785cd04.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_b8qkxx6fct",
      "title": "Szenenritter - Impro-Theater",
      "when": "So 13.12.",
@@ -606,6 +840,42 @@
      "url": "https://louco.app/events/szenenritter-impro-theater-evnt_b8qkxx6fct",
      "label": "Tickets & Infos",
      "img": "25600d68fad7fa92.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_l9tq5ulwfw",
+     "title": "AVATAR",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 56,05 €",
+     "kind": "Tanz",
+     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
+     "label": "Tickets & Infos",
+     "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_4m2b3oqbcl",
+     "title": "Das Mixtape",
+     "when": "So 13.12.",
+     "time": "20:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 29 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/das-mixtape-evnt_4m2b3oqbcl",
+     "label": "Tickets & Infos",
+     "img": "606fc8757d71705a.jpg",
      "multi": false
     },
     {
@@ -797,6 +1067,60 @@
      "multi": false
     },
     {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_sl0ijpy2gb",
+     "title": "Zauberdufft und Wonnegraus",
+     "when": "So 13.12.",
+     "time": "17:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl0ijpy2gb",
+     "label": "Tickets & Infos",
+     "img": "7f28f060354258cd.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgadfif7s5",
+     "title": "2026 - Schwanensee - SCHWANENSEE",
+     "when": "So 13.12.",
+     "time": "18:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 50,45 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/2026-schwanensee-schwanensee-evnt_mgadfif7s5",
+     "label": "Tickets & Infos",
+     "img": "bb6806377785cd04.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_b8qkxx6fct",
      "title": "Szenenritter - Impro-Theater",
      "when": "So 13.12.",
@@ -812,6 +1136,42 @@
      "url": "https://louco.app/events/szenenritter-impro-theater-evnt_b8qkxx6fct",
      "label": "Tickets & Infos",
      "img": "25600d68fad7fa92.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_l9tq5ulwfw",
+     "title": "AVATAR",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 56,05 €",
+     "kind": "Tanz",
+     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
+     "label": "Tickets & Infos",
+     "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_4m2b3oqbcl",
+     "title": "Das Mixtape",
+     "when": "So 13.12.",
+     "time": "20:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 29 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/das-mixtape-evnt_4m2b3oqbcl",
+     "label": "Tickets & Infos",
+     "img": "606fc8757d71705a.jpg",
      "multi": false
     },
     {

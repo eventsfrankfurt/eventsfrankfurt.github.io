@@ -143,6 +143,42 @@
    ],
    "items": [
     {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_da189a5920",
+     "title": "Un ballo in maschera",
+     "when": "So 13.12.",
+     "time": "18:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Oper Frankfurt",
+     "price": "ab 22,75 €",
+     "kind": "Oper",
+     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
+     "label": "Tickets & Infos",
+     "img": "b29d3ca18ee97b70.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_758d7c4ac8",
      "title": "De Ding & de Anner",
      "when": "So 13.12.",
@@ -153,11 +189,47 @@
       "2026-12-13"
      ],
      "venue": "Batschkapp",
-     "price": "",
+     "price": "ab 39,90 €",
      "kind": "Comedy",
-     "url": "https://www.batschkapp.net/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
+     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
      "label": "Tickets & Infos",
-     "img": "12337b51b147c062.jpg",
+     "img": "4fa15a528f2fd6b3.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_l9tq5ulwfw",
+     "title": "AVATAR",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 56,05 €",
+     "kind": "Tanz",
+     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
+     "label": "Tickets & Infos",
+     "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_268a44fe0b",
+     "title": "Händel: Der Messias",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 32 €",
+     "kind": "Konzert",
+     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
+     "label": "Tickets & Infos",
+     "img": "037134b3fc5fc59c.jpg",
      "multi": false
     }
    ]
@@ -277,6 +349,42 @@
      "multi": false
     },
     {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_da189a5920",
+     "title": "Un ballo in maschera",
+     "when": "So 13.12.",
+     "time": "18:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Oper Frankfurt",
+     "price": "ab 22,75 €",
+     "kind": "Oper",
+     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
+     "label": "Tickets & Infos",
+     "img": "b29d3ca18ee97b70.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_758d7c4ac8",
      "title": "De Ding & de Anner",
      "when": "So 13.12.",
@@ -287,11 +395,47 @@
       "2026-12-13"
      ],
      "venue": "Batschkapp",
-     "price": "",
+     "price": "ab 39,90 €",
      "kind": "Comedy",
-     "url": "https://www.batschkapp.net/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
+     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
      "label": "Tickets & Infos",
-     "img": "12337b51b147c062.jpg",
+     "img": "4fa15a528f2fd6b3.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_l9tq5ulwfw",
+     "title": "AVATAR",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 56,05 €",
+     "kind": "Tanz",
+     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
+     "label": "Tickets & Infos",
+     "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_268a44fe0b",
+     "title": "Händel: Der Messias",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 32 €",
+     "kind": "Konzert",
+     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
+     "label": "Tickets & Infos",
+     "img": "037134b3fc5fc59c.jpg",
      "multi": false
     },
     {
@@ -429,6 +573,42 @@
      "multi": false
     },
     {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_da189a5920",
+     "title": "Un ballo in maschera",
+     "when": "So 13.12.",
+     "time": "18:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Oper Frankfurt",
+     "price": "ab 22,75 €",
+     "kind": "Oper",
+     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
+     "label": "Tickets & Infos",
+     "img": "b29d3ca18ee97b70.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_758d7c4ac8",
      "title": "De Ding & de Anner",
      "when": "So 13.12.",
@@ -439,11 +619,47 @@
       "2026-12-13"
      ],
      "venue": "Batschkapp",
-     "price": "",
+     "price": "ab 39,90 €",
      "kind": "Comedy",
-     "url": "https://www.batschkapp.net/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
+     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
      "label": "Tickets & Infos",
-     "img": "12337b51b147c062.jpg",
+     "img": "4fa15a528f2fd6b3.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_l9tq5ulwfw",
+     "title": "AVATAR",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 56,05 €",
+     "kind": "Tanz",
+     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
+     "label": "Tickets & Infos",
+     "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_268a44fe0b",
+     "title": "Händel: Der Messias",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 32 €",
+     "kind": "Konzert",
+     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
+     "label": "Tickets & Infos",
+     "img": "037134b3fc5fc59c.jpg",
      "multi": false
     },
     {
@@ -581,6 +797,42 @@
      "multi": false
     },
     {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_da189a5920",
+     "title": "Un ballo in maschera",
+     "when": "So 13.12.",
+     "time": "18:00",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Oper Frankfurt",
+     "price": "ab 22,75 €",
+     "kind": "Oper",
+     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
+     "label": "Tickets & Infos",
+     "img": "b29d3ca18ee97b70.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_758d7c4ac8",
      "title": "De Ding & de Anner",
      "when": "So 13.12.",
@@ -591,11 +843,47 @@
       "2026-12-13"
      ],
      "venue": "Batschkapp",
-     "price": "",
+     "price": "ab 39,90 €",
      "kind": "Comedy",
-     "url": "https://www.batschkapp.net/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
+     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
      "label": "Tickets & Infos",
-     "img": "12337b51b147c062.jpg",
+     "img": "4fa15a528f2fd6b3.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_l9tq5ulwfw",
+     "title": "AVATAR",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 56,05 €",
+     "kind": "Tanz",
+     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
+     "label": "Tickets & Infos",
+     "img": "005ee85a9e6df279.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_268a44fe0b",
+     "title": "Händel: Der Messias",
+     "when": "So 13.12.",
+     "time": "19:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 32 €",
+     "kind": "Konzert",
+     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
+     "label": "Tickets & Infos",
+     "img": "037134b3fc5fc59c.jpg",
      "multi": false
     },
     {

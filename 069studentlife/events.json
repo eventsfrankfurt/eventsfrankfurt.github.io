@@ -143,6 +143,24 @@
    ],
    "items": [
     {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_b8qkxx6fct",
      "title": "Szenenritter - Impro-Theater",
      "when": "So 13.12.",
@@ -274,6 +292,24 @@
      "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
      "label": "Tickets & Infos",
      "img": "6e30491462b73b6b.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
      "multi": false
     },
     {
@@ -429,6 +465,24 @@
      "multi": false
     },
     {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_b8qkxx6fct",
      "title": "Szenenritter - Impro-Theater",
      "when": "So 13.12.",
@@ -578,6 +632,24 @@
      "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
      "label": "Tickets & Infos",
      "img": "6e30491462b73b6b.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apjmbcbg4k",
+     "title": "Löwen Frankfurt vs. EHC Red Bull München",
+     "when": "So 13.12.",
+     "time": "16:30",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
+     "label": "Tickets & Infos",
+     "img": "8af6dda85c862bc5.jpg",
      "multi": false
     },
     {
