@@ -141,7 +141,98 @@
     "2026-12-14",
     "2026-12-14"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_m0elvfdccs",
+     "title": "Sirka Elspaß & Alexander Schnickmann",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 6 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/sirka-elspass-alexander-schnickmann-paulus-bohmer-entdecken-evnt_m0elvfdccs",
+     "label": "Tickets & Infos",
+     "img": "91ec0c5ecaf966db.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7b948af0e1",
+     "title": "Frankfurter Rudelsingen",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 15 €",
+     "kind": "Konzert",
+     "url": "https://www.batschkapp.de/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "label": "Tickets & Infos",
+     "img": "48a31b2e413308e1.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s8gbtp65n2",
+     "title": "Das Fest",
+     "when": "Mo 14.12.",
+     "time": "20:00",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/das-fest-evnt_s8gbtp65n2",
+     "label": "Tickets & Infos",
+     "img": "90a826da341e3d0d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkuks432ov",
+     "title": "Magic Monday Show",
+     "when": "Mo 14.12.",
+     "time": "20:00",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Kabarett Die Käs",
+     "price": "ab 28,30 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
+     "label": "Tickets & Infos",
+     "img": "acb766844fb2bd48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_ff420628ed",
+     "title": "Candlelight: Ed Sheeran & Coldplay",
+     "when": "Mo 14.12.",
+     "time": "20:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 43,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/151734",
+     "label": "Tickets & Infos",
+     "img": "1d81377fe2f75227.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
@@ -523,6 +614,96 @@
      "url": "https://louco.app/events/das-mixtape-evnt_4m2b3oqbcl",
      "label": "Tickets & Infos",
      "img": "606fc8757d71705a.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_m0elvfdccs",
+     "title": "Sirka Elspaß & Alexander Schnickmann",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 6 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/sirka-elspass-alexander-schnickmann-paulus-bohmer-entdecken-evnt_m0elvfdccs",
+     "label": "Tickets & Infos",
+     "img": "91ec0c5ecaf966db.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7b948af0e1",
+     "title": "Frankfurter Rudelsingen",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 15 €",
+     "kind": "Konzert",
+     "url": "https://www.batschkapp.de/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "label": "Tickets & Infos",
+     "img": "48a31b2e413308e1.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s8gbtp65n2",
+     "title": "Das Fest",
+     "when": "Mo 14.12.",
+     "time": "20:00",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/das-fest-evnt_s8gbtp65n2",
+     "label": "Tickets & Infos",
+     "img": "90a826da341e3d0d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkuks432ov",
+     "title": "Magic Monday Show",
+     "when": "Mo 14.12.",
+     "time": "20:00",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Kabarett Die Käs",
+     "price": "ab 28,30 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
+     "label": "Tickets & Infos",
+     "img": "acb766844fb2bd48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_ff420628ed",
+     "title": "Candlelight: Ed Sheeran & Coldplay",
+     "when": "Mo 14.12.",
+     "time": "20:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 43,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/151734",
+     "label": "Tickets & Infos",
+     "img": "1d81377fe2f75227.jpg",
      "multi": false
     },
     {

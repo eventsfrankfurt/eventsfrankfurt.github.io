@@ -69,7 +69,44 @@
     "2026-12-14",
     "2026-12-14"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_m0elvfdccs",
+     "title": "Sirka Elspaß & Alexander Schnickmann",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 6 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/sirka-elspass-alexander-schnickmann-paulus-bohmer-entdecken-evnt_m0elvfdccs",
+     "label": "Tickets & Infos",
+     "img": "91ec0c5ecaf966db.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7b948af0e1",
+     "title": "Frankfurter Rudelsingen",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 15 €",
+     "kind": "Konzert",
+     "url": "https://www.batschkapp.de/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "label": "Tickets & Infos",
+     "img": "48a31b2e413308e1.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
@@ -235,6 +272,42 @@
      "url": "https://louco.app/events/szenenritter-impro-theater-evnt_b8qkxx6fct",
      "label": "Tickets & Infos",
      "img": "25600d68fad7fa92.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_m0elvfdccs",
+     "title": "Sirka Elspaß & Alexander Schnickmann",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 6 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/sirka-elspass-alexander-schnickmann-paulus-bohmer-entdecken-evnt_m0elvfdccs",
+     "label": "Tickets & Infos",
+     "img": "91ec0c5ecaf966db.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7b948af0e1",
+     "title": "Frankfurter Rudelsingen",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 15 €",
+     "kind": "Konzert",
+     "url": "https://www.batschkapp.de/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "label": "Tickets & Infos",
+     "img": "48a31b2e413308e1.jpg",
      "multi": false
     },
     {
