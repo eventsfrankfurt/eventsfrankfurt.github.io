@@ -1,196 +1,8 @@
 {
  "handle": "frankfurtforgirls",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-12",
-    "2026-12-12"
-   ],
-   "items": [
-    {
-     "id": "ext_348c9569c5",
-     "title": "Flohmarkt am Museumsufer",
-     "when": "Sa 12.12.",
-     "time": "09:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Schaumainkai",
-     "price": "Eintritt frei",
-     "kind": "Vintage-Flohmarkt",
-     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
-     "label": "Tickets & Infos",
-     "img": "5cac169029b098ad.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_e6cd411250",
-     "title": "AFROCROWD – Christmas Wonderland",
-     "when": "Sa 12.12.",
-     "time": "16:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Ocean Club Gateway Gardens",
-     "price": "ab 19,30 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/afrocrowd-frankfurt-christmas-wonderland-tickets-2004126511345",
-     "label": "Tickets & Infos",
-     "img": "43000813e0e7824d.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkro7gd1xt",
-     "title": "Bis dass Dein Tod uns scheidet",
-     "when": "Sa 12.12.",
-     "time": "19:30",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Theater Alte Brücke",
-     "price": "ab 21,80 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/bis-dass-dein-tod-uns-scheidet-eine-rabenschwarze-komodie-von-lars-lienen-evnt_mkro7gd1xt",
-     "label": "Tickets & Infos",
-     "img": "e52a6d853c4f172a.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_qx8k8urc8j",
-     "title": "DepecheBoot",
-     "when": "Sa 12.12.",
-     "time": "19:45",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Primus-Linie",
-     "price": "ab 37,85 €",
-     "kind": "Party",
-     "url": "https://louco.app/events/depecheboot-das-weihnachtsdepecheboot-2026-ab-frankfurt-am-main-evnt_qx8k8urc8j",
-     "label": "Tickets & Infos",
-     "img": "230f8cb863d1da04.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_go9e3aq36z",
-     "title": "Cool Aid - X-mas Konzert",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Romanfabrik",
-     "price": "ab 6 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/cool-aid-x-mas-konzert-evnt_go9e3aq36z",
-     "label": "Tickets & Infos",
-     "img": "27b20612cf1d803b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_1qfrfbxzrk",
-     "title": "Live 2026 - EBI",
-     "when": "Sa 12.12.",
-     "time": "21:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 80,15 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
-     "label": "Tickets & Infos",
-     "img": "50434121b05e0c85.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_4cc09247e1",
-     "title": "Bratty Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "",
-     "kind": "Party",
-     "url": "https://zoomfrankfurt.com/programm/bratty-party-2026-12",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_903c250dea",
-     "title": "bratty – Charli-xcx-Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Kantine",
-     "price": "ab 11 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/bratty-w-charli-xcx-other-brat-coded-artists-frankfurt-tickets-1987409517366",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_1a8e7c0ba5",
-     "title": "COLOURS mit WOODKIN live",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 19 €",
-     "kind": "Party",
-     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
-     "label": "Tickets & Infos",
-     "img": "6e30491462b73b6b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Sa–Sa",
-     "time": "10:40",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-13",
     "2026-12-13"
@@ -303,177 +115,40 @@
      "label": "Tickets & Infos",
      "img": "606fc8757d71705a.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "So–So",
+     "time": "10:40",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
+  "morgen": {
+   "range": [
+    "2026-12-14",
+    "2026-12-14"
+   ],
+   "items": []
+  },
   "wochenende": {
    "range": [
-    "2026-12-12",
+    "2026-12-13",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "ext_348c9569c5",
-     "title": "Flohmarkt am Museumsufer",
-     "when": "Sa 12.12.",
-     "time": "09:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Schaumainkai",
-     "price": "Eintritt frei",
-     "kind": "Vintage-Flohmarkt",
-     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
-     "label": "Tickets & Infos",
-     "img": "5cac169029b098ad.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_e6cd411250",
-     "title": "AFROCROWD – Christmas Wonderland",
-     "when": "Sa 12.12.",
-     "time": "16:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Ocean Club Gateway Gardens",
-     "price": "ab 19,30 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/afrocrowd-frankfurt-christmas-wonderland-tickets-2004126511345",
-     "label": "Tickets & Infos",
-     "img": "43000813e0e7824d.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkro7gd1xt",
-     "title": "Bis dass Dein Tod uns scheidet",
-     "when": "Sa 12.12.",
-     "time": "19:30",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Theater Alte Brücke",
-     "price": "ab 21,80 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/bis-dass-dein-tod-uns-scheidet-eine-rabenschwarze-komodie-von-lars-lienen-evnt_mkro7gd1xt",
-     "label": "Tickets & Infos",
-     "img": "e52a6d853c4f172a.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_qx8k8urc8j",
-     "title": "DepecheBoot",
-     "when": "Sa 12.12.",
-     "time": "19:45",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Primus-Linie",
-     "price": "ab 37,85 €",
-     "kind": "Party",
-     "url": "https://louco.app/events/depecheboot-das-weihnachtsdepecheboot-2026-ab-frankfurt-am-main-evnt_qx8k8urc8j",
-     "label": "Tickets & Infos",
-     "img": "230f8cb863d1da04.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_go9e3aq36z",
-     "title": "Cool Aid - X-mas Konzert",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Romanfabrik",
-     "price": "ab 6 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/cool-aid-x-mas-konzert-evnt_go9e3aq36z",
-     "label": "Tickets & Infos",
-     "img": "27b20612cf1d803b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_1qfrfbxzrk",
-     "title": "Live 2026 - EBI",
-     "when": "Sa 12.12.",
-     "time": "21:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 80,15 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
-     "label": "Tickets & Infos",
-     "img": "50434121b05e0c85.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_4cc09247e1",
-     "title": "Bratty Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "",
-     "kind": "Party",
-     "url": "https://zoomfrankfurt.com/programm/bratty-party-2026-12",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_903c250dea",
-     "title": "bratty – Charli-xcx-Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Kantine",
-     "price": "ab 11 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/bratty-w-charli-xcx-other-brat-coded-artists-frankfurt-tickets-1987409517366",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_1a8e7c0ba5",
-     "title": "COLOURS mit WOODKIN live",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 19 €",
-     "kind": "Party",
-     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
-     "label": "Tickets & Infos",
-     "img": "6e30491462b73b6b.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_apjmbcbg4k",
      "title": "Löwen Frankfurt vs. EHC Red Bull München",
@@ -585,12 +260,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Sa–Sa",
+     "when": "So–So",
      "time": "10:40",
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "span": [
-      "2026-12-12",
-      "2026-12-12"
+      "2026-12-13",
+      "2026-12-13"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -604,172 +279,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-12",
+    "2026-12-13",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "ext_348c9569c5",
-     "title": "Flohmarkt am Museumsufer",
-     "when": "Sa 12.12.",
-     "time": "09:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Schaumainkai",
-     "price": "Eintritt frei",
-     "kind": "Vintage-Flohmarkt",
-     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
-     "label": "Tickets & Infos",
-     "img": "5cac169029b098ad.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_e6cd411250",
-     "title": "AFROCROWD – Christmas Wonderland",
-     "when": "Sa 12.12.",
-     "time": "16:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Ocean Club Gateway Gardens",
-     "price": "ab 19,30 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/afrocrowd-frankfurt-christmas-wonderland-tickets-2004126511345",
-     "label": "Tickets & Infos",
-     "img": "43000813e0e7824d.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkro7gd1xt",
-     "title": "Bis dass Dein Tod uns scheidet",
-     "when": "Sa 12.12.",
-     "time": "19:30",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Theater Alte Brücke",
-     "price": "ab 21,80 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/bis-dass-dein-tod-uns-scheidet-eine-rabenschwarze-komodie-von-lars-lienen-evnt_mkro7gd1xt",
-     "label": "Tickets & Infos",
-     "img": "e52a6d853c4f172a.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_qx8k8urc8j",
-     "title": "DepecheBoot",
-     "when": "Sa 12.12.",
-     "time": "19:45",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Primus-Linie",
-     "price": "ab 37,85 €",
-     "kind": "Party",
-     "url": "https://louco.app/events/depecheboot-das-weihnachtsdepecheboot-2026-ab-frankfurt-am-main-evnt_qx8k8urc8j",
-     "label": "Tickets & Infos",
-     "img": "230f8cb863d1da04.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_go9e3aq36z",
-     "title": "Cool Aid - X-mas Konzert",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Romanfabrik",
-     "price": "ab 6 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/cool-aid-x-mas-konzert-evnt_go9e3aq36z",
-     "label": "Tickets & Infos",
-     "img": "27b20612cf1d803b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_1qfrfbxzrk",
-     "title": "Live 2026 - EBI",
-     "when": "Sa 12.12.",
-     "time": "21:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 80,15 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
-     "label": "Tickets & Infos",
-     "img": "50434121b05e0c85.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_4cc09247e1",
-     "title": "Bratty Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "",
-     "kind": "Party",
-     "url": "https://zoomfrankfurt.com/programm/bratty-party-2026-12",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_903c250dea",
-     "title": "bratty – Charli-xcx-Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Kantine",
-     "price": "ab 11 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/bratty-w-charli-xcx-other-brat-coded-artists-frankfurt-tickets-1987409517366",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_1a8e7c0ba5",
-     "title": "COLOURS mit WOODKIN live",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 19 €",
-     "kind": "Party",
-     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
-     "label": "Tickets & Infos",
-     "img": "6e30491462b73b6b.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_apjmbcbg4k",
      "title": "Löwen Frankfurt vs. EHC Red Bull München",
@@ -881,12 +394,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Sa–Sa",
+     "when": "So–So",
      "time": "10:40",
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "span": [
-      "2026-12-12",
-      "2026-12-12"
+      "2026-12-13",
+      "2026-12-13"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -900,172 +413,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-12",
+    "2026-12-13",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "ext_348c9569c5",
-     "title": "Flohmarkt am Museumsufer",
-     "when": "Sa 12.12.",
-     "time": "09:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Schaumainkai",
-     "price": "Eintritt frei",
-     "kind": "Vintage-Flohmarkt",
-     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
-     "label": "Tickets & Infos",
-     "img": "5cac169029b098ad.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_e6cd411250",
-     "title": "AFROCROWD – Christmas Wonderland",
-     "when": "Sa 12.12.",
-     "time": "16:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Ocean Club Gateway Gardens",
-     "price": "ab 19,30 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/afrocrowd-frankfurt-christmas-wonderland-tickets-2004126511345",
-     "label": "Tickets & Infos",
-     "img": "43000813e0e7824d.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkro7gd1xt",
-     "title": "Bis dass Dein Tod uns scheidet",
-     "when": "Sa 12.12.",
-     "time": "19:30",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Theater Alte Brücke",
-     "price": "ab 21,80 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/bis-dass-dein-tod-uns-scheidet-eine-rabenschwarze-komodie-von-lars-lienen-evnt_mkro7gd1xt",
-     "label": "Tickets & Infos",
-     "img": "e52a6d853c4f172a.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_qx8k8urc8j",
-     "title": "DepecheBoot",
-     "when": "Sa 12.12.",
-     "time": "19:45",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Primus-Linie",
-     "price": "ab 37,85 €",
-     "kind": "Party",
-     "url": "https://louco.app/events/depecheboot-das-weihnachtsdepecheboot-2026-ab-frankfurt-am-main-evnt_qx8k8urc8j",
-     "label": "Tickets & Infos",
-     "img": "230f8cb863d1da04.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_go9e3aq36z",
-     "title": "Cool Aid - X-mas Konzert",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Romanfabrik",
-     "price": "ab 6 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/cool-aid-x-mas-konzert-evnt_go9e3aq36z",
-     "label": "Tickets & Infos",
-     "img": "27b20612cf1d803b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_1qfrfbxzrk",
-     "title": "Live 2026 - EBI",
-     "when": "Sa 12.12.",
-     "time": "21:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 80,15 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/live-2026-ebi-evnt_1qfrfbxzrk",
-     "label": "Tickets & Infos",
-     "img": "50434121b05e0c85.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_4cc09247e1",
-     "title": "Bratty Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "",
-     "kind": "Party",
-     "url": "https://zoomfrankfurt.com/programm/bratty-party-2026-12",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_903c250dea",
-     "title": "bratty – Charli-xcx-Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Kantine",
-     "price": "ab 11 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/bratty-w-charli-xcx-other-brat-coded-artists-frankfurt-tickets-1987409517366",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_1a8e7c0ba5",
-     "title": "COLOURS mit WOODKIN live",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 19 €",
-     "kind": "Party",
-     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
-     "label": "Tickets & Infos",
-     "img": "6e30491462b73b6b.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_apjmbcbg4k",
      "title": "Löwen Frankfurt vs. EHC Red Bull München",
@@ -1177,12 +528,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Sa–Sa",
+     "when": "So–So",
      "time": "10:40",
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "span": [
-      "2026-12-12",
-      "2026-12-12"
+      "2026-12-13",
+      "2026-12-13"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",

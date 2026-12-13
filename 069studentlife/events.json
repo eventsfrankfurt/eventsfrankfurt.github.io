@@ -1,142 +1,8 @@
 {
  "handle": "069studentlife",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-12",
-    "2026-12-12"
-   ],
-   "items": [
-    {
-     "id": "ext_348c9569c5",
-     "title": "Flohmarkt am Museumsufer",
-     "when": "Sa 12.12.",
-     "time": "09:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Schaumainkai",
-     "price": "Eintritt frei",
-     "kind": "Flohmarkt",
-     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
-     "label": "Tickets & Infos",
-     "img": "5cac169029b098ad.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_go9e3aq36z",
-     "title": "Cool Aid - X-mas Konzert",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Romanfabrik",
-     "price": "ab 6 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/cool-aid-x-mas-konzert-evnt_go9e3aq36z",
-     "label": "Tickets & Infos",
-     "img": "27b20612cf1d803b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b5rhjknr82",
-     "title": "hart aber fake 2.0",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjknr82",
-     "label": "Tickets & Infos",
-     "img": "af1e790e6c95d98b.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_7fe5fdaec1",
-     "title": "COMEDY KITCHEN – Comedy Open Mic",
-     "when": "Sa 12.12.",
-     "time": "20:30",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Francis",
-     "price": "ab 11,83 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885057639",
-     "label": "Tickets & Infos",
-     "img": "60f8dceeab79b596.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_903c250dea",
-     "title": "bratty – Charli-xcx-Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Kantine",
-     "price": "ab 11 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/bratty-w-charli-xcx-other-brat-coded-artists-frankfurt-tickets-1987409517366",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_1a8e7c0ba5",
-     "title": "COLOURS mit WOODKIN live",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 19 €",
-     "kind": "Party",
-     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
-     "label": "Tickets & Infos",
-     "img": "6e30491462b73b6b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Sa–Sa",
-     "time": "10:40",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-13",
     "2026-12-13"
@@ -177,123 +43,40 @@
      "label": "Tickets & Infos",
      "img": "25600d68fad7fa92.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "So–So",
+     "time": "10:40",
+     "date": "2026-12-13",
+     "span": [
+      "2026-12-13",
+      "2026-12-13"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
+  "morgen": {
+   "range": [
+    "2026-12-14",
+    "2026-12-14"
+   ],
+   "items": []
+  },
   "wochenende": {
    "range": [
-    "2026-12-12",
+    "2026-12-13",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "ext_348c9569c5",
-     "title": "Flohmarkt am Museumsufer",
-     "when": "Sa 12.12.",
-     "time": "09:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Schaumainkai",
-     "price": "Eintritt frei",
-     "kind": "Flohmarkt",
-     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
-     "label": "Tickets & Infos",
-     "img": "5cac169029b098ad.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_go9e3aq36z",
-     "title": "Cool Aid - X-mas Konzert",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Romanfabrik",
-     "price": "ab 6 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/cool-aid-x-mas-konzert-evnt_go9e3aq36z",
-     "label": "Tickets & Infos",
-     "img": "27b20612cf1d803b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b5rhjknr82",
-     "title": "hart aber fake 2.0",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjknr82",
-     "label": "Tickets & Infos",
-     "img": "af1e790e6c95d98b.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_7fe5fdaec1",
-     "title": "COMEDY KITCHEN – Comedy Open Mic",
-     "when": "Sa 12.12.",
-     "time": "20:30",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Francis",
-     "price": "ab 11,83 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885057639",
-     "label": "Tickets & Infos",
-     "img": "60f8dceeab79b596.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_903c250dea",
-     "title": "bratty – Charli-xcx-Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Kantine",
-     "price": "ab 11 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/bratty-w-charli-xcx-other-brat-coded-artists-frankfurt-tickets-1987409517366",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_1a8e7c0ba5",
-     "title": "COLOURS mit WOODKIN live",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 19 €",
-     "kind": "Party",
-     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
-     "label": "Tickets & Infos",
-     "img": "6e30491462b73b6b.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_apjmbcbg4k",
      "title": "Löwen Frankfurt vs. EHC Red Bull München",
@@ -333,12 +116,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Sa–Sa",
+     "when": "So–So",
      "time": "10:40",
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "span": [
-      "2026-12-12",
-      "2026-12-12"
+      "2026-12-13",
+      "2026-12-13"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -352,118 +135,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-12",
+    "2026-12-13",
     "2026-12-13"
    ],
    "items": [
-    {
-     "id": "ext_348c9569c5",
-     "title": "Flohmarkt am Museumsufer",
-     "when": "Sa 12.12.",
-     "time": "09:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Schaumainkai",
-     "price": "Eintritt frei",
-     "kind": "Flohmarkt",
-     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
-     "label": "Tickets & Infos",
-     "img": "5cac169029b098ad.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_go9e3aq36z",
-     "title": "Cool Aid - X-mas Konzert",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Romanfabrik",
-     "price": "ab 6 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/cool-aid-x-mas-konzert-evnt_go9e3aq36z",
-     "label": "Tickets & Infos",
-     "img": "27b20612cf1d803b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b5rhjknr82",
-     "title": "hart aber fake 2.0",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjknr82",
-     "label": "Tickets & Infos",
-     "img": "af1e790e6c95d98b.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_7fe5fdaec1",
-     "title": "COMEDY KITCHEN – Comedy Open Mic",
-     "when": "Sa 12.12.",
-     "time": "20:30",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Francis",
-     "price": "ab 11,83 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885057639",
-     "label": "Tickets & Infos",
-     "img": "60f8dceeab79b596.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_903c250dea",
-     "title": "bratty – Charli-xcx-Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Kantine",
-     "price": "ab 11 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/bratty-w-charli-xcx-other-brat-coded-artists-frankfurt-tickets-1987409517366",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_1a8e7c0ba5",
-     "title": "COLOURS mit WOODKIN live",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 19 €",
-     "kind": "Party",
-     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
-     "label": "Tickets & Infos",
-     "img": "6e30491462b73b6b.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_apjmbcbg4k",
      "title": "Löwen Frankfurt vs. EHC Red Bull München",
@@ -503,12 +178,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Sa–Sa",
+     "when": "So–So",
      "time": "10:40",
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "span": [
-      "2026-12-12",
-      "2026-12-12"
+      "2026-12-13",
+      "2026-12-13"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -522,118 +197,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-12",
+    "2026-12-13",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "ext_348c9569c5",
-     "title": "Flohmarkt am Museumsufer",
-     "when": "Sa 12.12.",
-     "time": "09:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Schaumainkai",
-     "price": "Eintritt frei",
-     "kind": "Flohmarkt",
-     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
-     "label": "Tickets & Infos",
-     "img": "5cac169029b098ad.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_go9e3aq36z",
-     "title": "Cool Aid - X-mas Konzert",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Romanfabrik",
-     "price": "ab 6 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/cool-aid-x-mas-konzert-evnt_go9e3aq36z",
-     "label": "Tickets & Infos",
-     "img": "27b20612cf1d803b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b5rhjknr82",
-     "title": "hart aber fake 2.0",
-     "when": "Sa 12.12.",
-     "time": "20:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjknr82",
-     "label": "Tickets & Infos",
-     "img": "af1e790e6c95d98b.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_7fe5fdaec1",
-     "title": "COMEDY KITCHEN – Comedy Open Mic",
-     "when": "Sa 12.12.",
-     "time": "20:30",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Francis",
-     "price": "ab 11,83 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885057639",
-     "label": "Tickets & Infos",
-     "img": "60f8dceeab79b596.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_903c250dea",
-     "title": "bratty – Charli-xcx-Party",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "ZOOM Kantine",
-     "price": "ab 11 €",
-     "kind": "Party",
-     "url": "https://www.eventbrite.de/e/bratty-w-charli-xcx-other-brat-coded-artists-frankfurt-tickets-1987409517366",
-     "label": "Tickets & Infos",
-     "img": "bd680a3e57ad030c.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_1a8e7c0ba5",
-     "title": "COLOURS mit WOODKIN live",
-     "when": "Sa 12.12.",
-     "time": "23:00",
-     "date": "2026-12-12",
-     "span": [
-      "2026-12-12",
-      "2026-12-12"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 19 €",
-     "kind": "Party",
-     "url": "https://stagedates.com/events/colours-with-woodkin-live-ozzy-riot-rachel-raw-tanzhaus-west-20261212-jOCTV",
-     "label": "Tickets & Infos",
-     "img": "6e30491462b73b6b.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_apjmbcbg4k",
      "title": "Löwen Frankfurt vs. EHC Red Bull München",
@@ -673,12 +240,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Sa–Sa",
+     "when": "So–So",
      "time": "10:40",
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "span": [
-      "2026-12-12",
-      "2026-12-12"
+      "2026-12-13",
+      "2026-12-13"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
