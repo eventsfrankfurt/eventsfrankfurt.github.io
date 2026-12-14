@@ -1,124 +1,8 @@
 {
  "handle": "069millenials",
- "built": "2026-12-13",
+ "built": "2026-12-14",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-13",
-    "2026-12-13"
-   ],
-   "items": [
-    {
-     "id": "evnt_apjmbcbg4k",
-     "title": "Löwen Frankfurt vs. EHC Red Bull München",
-     "when": "So 13.12.",
-     "time": "16:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
-     "label": "Tickets & Infos",
-     "img": "8af6dda85c862bc5.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_da189a5920",
-     "title": "Un ballo in maschera",
-     "when": "So 13.12.",
-     "time": "18:00",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Oper Frankfurt",
-     "price": "ab 22,75 €",
-     "kind": "Oper",
-     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
-     "label": "Tickets & Infos",
-     "img": "b29d3ca18ee97b70.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_758d7c4ac8",
-     "title": "De Ding & de Anner",
-     "when": "So 13.12.",
-     "time": "19:00",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 39,90 €",
-     "kind": "Comedy",
-     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
-     "label": "Tickets & Infos",
-     "img": "4fa15a528f2fd6b3.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_l9tq5ulwfw",
-     "title": "AVATAR",
-     "when": "So 13.12.",
-     "time": "19:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 56,05 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
-     "label": "Tickets & Infos",
-     "img": "005ee85a9e6df279.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_268a44fe0b",
-     "title": "Händel: Der Messias",
-     "when": "So 13.12.",
-     "time": "19:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 32 €",
-     "kind": "Konzert",
-     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
-     "label": "Tickets & Infos",
-     "img": "037134b3fc5fc59c.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "So–So",
-     "time": "10:40",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-14",
     "2026-12-14"
@@ -213,337 +97,47 @@
      "label": "Tickets & Infos",
      "img": "acb766844fb2bd48.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Mo–Mo",
+     "time": "10:40",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-15",
+    "2026-12-15"
+   ],
+   "items": []
   },
   "wochenende": {
    "range": [
-    "2026-12-13",
-    "2026-12-13"
+    "2026-12-18",
+    "2026-12-20"
    ],
-   "items": [
-    {
-     "id": "evnt_apjmbcbg4k",
-     "title": "Löwen Frankfurt vs. EHC Red Bull München",
-     "when": "So 13.12.",
-     "time": "16:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
-     "label": "Tickets & Infos",
-     "img": "8af6dda85c862bc5.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_da189a5920",
-     "title": "Un ballo in maschera",
-     "when": "So 13.12.",
-     "time": "18:00",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Oper Frankfurt",
-     "price": "ab 22,75 €",
-     "kind": "Oper",
-     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
-     "label": "Tickets & Infos",
-     "img": "b29d3ca18ee97b70.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_758d7c4ac8",
-     "title": "De Ding & de Anner",
-     "when": "So 13.12.",
-     "time": "19:00",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 39,90 €",
-     "kind": "Comedy",
-     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
-     "label": "Tickets & Infos",
-     "img": "4fa15a528f2fd6b3.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_l9tq5ulwfw",
-     "title": "AVATAR",
-     "when": "So 13.12.",
-     "time": "19:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 56,05 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
-     "label": "Tickets & Infos",
-     "img": "005ee85a9e6df279.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_268a44fe0b",
-     "title": "Händel: Der Messias",
-     "when": "So 13.12.",
-     "time": "19:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 32 €",
-     "kind": "Konzert",
-     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
-     "label": "Tickets & Infos",
-     "img": "037134b3fc5fc59c.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "So–So",
-     "time": "10:40",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
+   "items": []
   },
   "woche": {
    "range": [
-    "2026-12-13",
-    "2026-12-13"
+    "2026-12-14",
+    "2026-12-20"
    ],
    "items": [
-    {
-     "id": "evnt_apjmbcbg4k",
-     "title": "Löwen Frankfurt vs. EHC Red Bull München",
-     "when": "So 13.12.",
-     "time": "16:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
-     "label": "Tickets & Infos",
-     "img": "8af6dda85c862bc5.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_da189a5920",
-     "title": "Un ballo in maschera",
-     "when": "So 13.12.",
-     "time": "18:00",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Oper Frankfurt",
-     "price": "ab 22,75 €",
-     "kind": "Oper",
-     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
-     "label": "Tickets & Infos",
-     "img": "b29d3ca18ee97b70.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_758d7c4ac8",
-     "title": "De Ding & de Anner",
-     "when": "So 13.12.",
-     "time": "19:00",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 39,90 €",
-     "kind": "Comedy",
-     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
-     "label": "Tickets & Infos",
-     "img": "4fa15a528f2fd6b3.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_l9tq5ulwfw",
-     "title": "AVATAR",
-     "when": "So 13.12.",
-     "time": "19:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 56,05 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
-     "label": "Tickets & Infos",
-     "img": "005ee85a9e6df279.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_268a44fe0b",
-     "title": "Händel: Der Messias",
-     "when": "So 13.12.",
-     "time": "19:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 32 €",
-     "kind": "Konzert",
-     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
-     "label": "Tickets & Infos",
-     "img": "037134b3fc5fc59c.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "So–So",
-     "time": "10:40",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "monat": {
-   "range": [
-    "2026-12-13",
-    "2026-12-31"
-   ],
-   "items": [
-    {
-     "id": "evnt_apjmbcbg4k",
-     "title": "Löwen Frankfurt vs. EHC Red Bull München",
-     "when": "So 13.12.",
-     "time": "16:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Eissporthalle Frankfurt",
-     "price": "ab 9 €",
-     "kind": "Eishockey",
-     "url": "https://louco.app/events/lowen-frankfurt-ehc-red-bull-munchen-evnt_apjmbcbg4k",
-     "label": "Tickets & Infos",
-     "img": "8af6dda85c862bc5.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_da189a5920",
-     "title": "Un ballo in maschera",
-     "when": "So 13.12.",
-     "time": "18:00",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Oper Frankfurt",
-     "price": "ab 22,75 €",
-     "kind": "Oper",
-     "url": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/",
-     "label": "Tickets & Infos",
-     "img": "b29d3ca18ee97b70.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_758d7c4ac8",
-     "title": "De Ding & de Anner",
-     "when": "So 13.12.",
-     "time": "19:00",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 39,90 €",
-     "kind": "Comedy",
-     "url": "https://www.batschkapp.de/events/de-ding-und-de-anner-frankfurt-batschkapp-2026-12-13-190000",
-     "label": "Tickets & Infos",
-     "img": "4fa15a528f2fd6b3.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_l9tq5ulwfw",
-     "title": "AVATAR",
-     "when": "So 13.12.",
-     "time": "19:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 56,05 €",
-     "kind": "Tanz",
-     "url": "https://louco.app/events/avatar-dont-go-in-the-forest-26-evnt_l9tq5ulwfw",
-     "label": "Tickets & Infos",
-     "img": "005ee85a9e6df279.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_268a44fe0b",
-     "title": "Händel: Der Messias",
-     "when": "So 13.12.",
-     "time": "19:30",
-     "date": "2026-12-13",
-     "span": [
-      "2026-12-13",
-      "2026-12-13"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 32 €",
-     "kind": "Konzert",
-     "url": "https://www.alteoper.de/de/programm/weihnachtschorkonzert/19020",
-     "label": "Tickets & Infos",
-     "img": "037134b3fc5fc59c.jpg",
-     "multi": false
-    },
     {
      "id": "ext_5fd9cf72b9",
      "title": "Candlelight: Tribut an Hans Zimmer",
@@ -637,12 +231,128 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "So–So",
+     "when": "Mo–Mo",
      "time": "10:40",
-     "date": "2026-12-13",
+     "date": "2026-12-14",
      "span": [
-      "2026-12-13",
-      "2026-12-13"
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
+    }
+   ]
+  },
+  "monat": {
+   "range": [
+    "2026-12-14",
+    "2026-12-31"
+   ],
+   "items": [
+    {
+     "id": "ext_5fd9cf72b9",
+     "title": "Candlelight: Tribut an Hans Zimmer",
+     "when": "Mo 14.12.",
+     "time": "18:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 43 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/118953",
+     "label": "Tickets & Infos",
+     "img": "78f15d400174f379.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_m0elvfdccs",
+     "title": "Sirka Elspaß & Alexander Schnickmann",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 6 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/sirka-elspass-alexander-schnickmann-paulus-bohmer-entdecken-evnt_m0elvfdccs",
+     "label": "Tickets & Infos",
+     "img": "91ec0c5ecaf966db.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7b948af0e1",
+     "title": "Frankfurter Rudelsingen",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 15 €",
+     "kind": "Konzert",
+     "url": "https://www.batschkapp.de/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "label": "Tickets & Infos",
+     "img": "48a31b2e413308e1.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s8gbtp65n2",
+     "title": "Das Fest",
+     "when": "Mo 14.12.",
+     "time": "20:00",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/das-fest-evnt_s8gbtp65n2",
+     "label": "Tickets & Infos",
+     "img": "90a826da341e3d0d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkuks432ov",
+     "title": "Magic Monday Show",
+     "when": "Mo 14.12.",
+     "time": "20:00",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Kabarett Die Käs",
+     "price": "ab 28,30 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
+     "label": "Tickets & Infos",
+     "img": "acb766844fb2bd48.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Mo–Mo",
+     "time": "10:40",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
