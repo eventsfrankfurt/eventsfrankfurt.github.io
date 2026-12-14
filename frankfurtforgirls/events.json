@@ -123,14 +123,88 @@
     "2026-12-15",
     "2026-12-15"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_mgadfhv425",
+     "title": "Fast Life Forever  - AZET",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 55 €",
+     "kind": "Hip-Hop & R&B",
+     "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
+     "label": "Tickets & Infos",
+     "img": "b7209f22595467c9.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
     "2026-12-18",
     "2026-12-20"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "ext_4878ed4fa9",
+     "title": "CIRCLE",
+     "when": "Fr 18.12.",
+     "time": "23:59",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/circle-45/253318",
+     "label": "Tickets & Infos",
+     "img": "81f89f98f768f036.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cac0b3a92c",
+     "title": "Flohmarkt am Osthafen",
+     "when": "Sa 19.12.",
+     "time": "09:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Lindleystraße",
+     "price": "Eintritt frei",
+     "kind": "Vintage-Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_04f4057ed8",
+     "title": "Settka's Tanzclub",
+     "when": "Sa 19.12.",
+     "time": "21:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 10 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
+     "label": "Tickets & Infos",
+     "img": "2edf12201dadf39b.jpg",
+     "multi": false
+    }
+   ]
   },
   "woche": {
    "range": [
@@ -226,6 +300,96 @@
      "url": "https://feverup.com/m/151734",
      "label": "Tickets & Infos",
      "img": "1d81377fe2f75227.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgadfhv425",
+     "title": "Fast Life Forever  - AZET",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 55 €",
+     "kind": "Hip-Hop & R&B",
+     "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
+     "label": "Tickets & Infos",
+     "img": "b7209f22595467c9.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkx1khjwqh",
+     "title": "SLAM IN DER BROTFABRIK",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 12 €",
+     "kind": "Slam",
+     "url": "https://louco.app/events/slam-in-der-brotfabrik-evnt_mkx1khjwqh",
+     "label": "Tickets & Infos",
+     "img": "42fd6247b4343e18.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4878ed4fa9",
+     "title": "CIRCLE",
+     "when": "Fr 18.12.",
+     "time": "23:59",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/circle-45/253318",
+     "label": "Tickets & Infos",
+     "img": "81f89f98f768f036.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cac0b3a92c",
+     "title": "Flohmarkt am Osthafen",
+     "when": "Sa 19.12.",
+     "time": "09:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Lindleystraße",
+     "price": "Eintritt frei",
+     "kind": "Vintage-Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_04f4057ed8",
+     "title": "Settka's Tanzclub",
+     "when": "Sa 19.12.",
+     "time": "21:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 10 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
+     "label": "Tickets & Infos",
+     "img": "2edf12201dadf39b.jpg",
      "multi": false
     },
     {
@@ -342,6 +506,96 @@
      "url": "https://feverup.com/m/151734",
      "label": "Tickets & Infos",
      "img": "1d81377fe2f75227.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgadfhv425",
+     "title": "Fast Life Forever  - AZET",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 55 €",
+     "kind": "Hip-Hop & R&B",
+     "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
+     "label": "Tickets & Infos",
+     "img": "b7209f22595467c9.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkx1khjwqh",
+     "title": "SLAM IN DER BROTFABRIK",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 12 €",
+     "kind": "Slam",
+     "url": "https://louco.app/events/slam-in-der-brotfabrik-evnt_mkx1khjwqh",
+     "label": "Tickets & Infos",
+     "img": "42fd6247b4343e18.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4878ed4fa9",
+     "title": "CIRCLE",
+     "when": "Fr 18.12.",
+     "time": "23:59",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/circle-45/253318",
+     "label": "Tickets & Infos",
+     "img": "81f89f98f768f036.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cac0b3a92c",
+     "title": "Flohmarkt am Osthafen",
+     "when": "Sa 19.12.",
+     "time": "09:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Lindleystraße",
+     "price": "Eintritt frei",
+     "kind": "Vintage-Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_04f4057ed8",
+     "title": "Settka's Tanzclub",
+     "when": "Sa 19.12.",
+     "time": "21:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 10 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
+     "label": "Tickets & Infos",
+     "img": "2edf12201dadf39b.jpg",
      "multi": false
     },
     {
