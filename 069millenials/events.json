@@ -143,6 +143,42 @@
    ],
    "items": [
     {
+     "id": "ext_007ea50944",
+     "title": "SHOWTIME! Deutscher Comedy Cocktail",
+     "when": "Di 15.12.",
+     "time": "19:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "French Bento Bar",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/showtime-deutscher-comedy-cocktail-in-der-french-bento-bar-tickets-1978798154548",
+     "label": "Tickets & Infos",
+     "img": "d0d67063583c13ca.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s1oxsahom4",
+     "title": "SKYLINERS vs. London Lions",
+     "when": "Di 15.12.",
+     "time": "19:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "ARENA",
+     "price": "ab 12,90 €",
+     "kind": "Basketball",
+     "url": "https://louco.app/events/skyliners-london-lions-evnt_s1oxsahom4",
+     "label": "Tickets & Infos",
+     "img": "b949f656354e4e31.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mgadfhv425",
      "title": "Fast Life Forever  - AZET",
      "when": "Di 15.12.",
@@ -157,7 +193,7 @@
      "kind": "Hip-Hop & R&B",
      "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
      "label": "Tickets & Infos",
-     "img": "b7209f22595467c9.jpg",
+     "img": null,
      "multi": false
     },
     {
@@ -176,6 +212,24 @@
      "url": "https://louco.app/events/10-jahre-welthits-auf-hessisch-jubilaumsshow-mit-gasten-evnt_mkv8gi28cy",
      "label": "Tickets & Infos",
      "img": "e66fc1c2762b7339.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_449a30a6d2",
+     "title": "Candlelight: Tribut an Metallica",
+     "when": "Di 15.12.",
+     "time": "20:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 25,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/458366",
+     "label": "Tickets & Infos",
+     "img": "8c7434430a35a0c6.jpg",
      "multi": false
     }
    ]
@@ -375,6 +429,42 @@
      "multi": false
     },
     {
+     "id": "ext_007ea50944",
+     "title": "SHOWTIME! Deutscher Comedy Cocktail",
+     "when": "Di 15.12.",
+     "time": "19:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "French Bento Bar",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/showtime-deutscher-comedy-cocktail-in-der-french-bento-bar-tickets-1978798154548",
+     "label": "Tickets & Infos",
+     "img": "d0d67063583c13ca.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s1oxsahom4",
+     "title": "SKYLINERS vs. London Lions",
+     "when": "Di 15.12.",
+     "time": "19:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "ARENA",
+     "price": "ab 12,90 €",
+     "kind": "Basketball",
+     "url": "https://louco.app/events/skyliners-london-lions-evnt_s1oxsahom4",
+     "label": "Tickets & Infos",
+     "img": "b949f656354e4e31.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mgadfhv425",
      "title": "Fast Life Forever  - AZET",
      "when": "Di 15.12.",
@@ -389,7 +479,7 @@
      "kind": "Hip-Hop & R&B",
      "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
      "label": "Tickets & Infos",
-     "img": "b7209f22595467c9.jpg",
+     "img": null,
      "multi": false
     },
     {
@@ -408,6 +498,24 @@
      "url": "https://louco.app/events/10-jahre-welthits-auf-hessisch-jubilaumsshow-mit-gasten-evnt_mkv8gi28cy",
      "label": "Tickets & Infos",
      "img": "e66fc1c2762b7339.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_449a30a6d2",
+     "title": "Candlelight: Tribut an Metallica",
+     "when": "Di 15.12.",
+     "time": "20:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 25,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/458366",
+     "label": "Tickets & Infos",
+     "img": "8c7434430a35a0c6.jpg",
      "multi": false
     },
     {
@@ -689,6 +797,42 @@
      "multi": false
     },
     {
+     "id": "ext_007ea50944",
+     "title": "SHOWTIME! Deutscher Comedy Cocktail",
+     "when": "Di 15.12.",
+     "time": "19:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "French Bento Bar",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/showtime-deutscher-comedy-cocktail-in-der-french-bento-bar-tickets-1978798154548",
+     "label": "Tickets & Infos",
+     "img": "d0d67063583c13ca.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s1oxsahom4",
+     "title": "SKYLINERS vs. London Lions",
+     "when": "Di 15.12.",
+     "time": "19:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "ARENA",
+     "price": "ab 12,90 €",
+     "kind": "Basketball",
+     "url": "https://louco.app/events/skyliners-london-lions-evnt_s1oxsahom4",
+     "label": "Tickets & Infos",
+     "img": "b949f656354e4e31.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mgadfhv425",
      "title": "Fast Life Forever  - AZET",
      "when": "Di 15.12.",
@@ -703,7 +847,7 @@
      "kind": "Hip-Hop & R&B",
      "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
      "label": "Tickets & Infos",
-     "img": "b7209f22595467c9.jpg",
+     "img": null,
      "multi": false
     },
     {
@@ -722,6 +866,24 @@
      "url": "https://louco.app/events/10-jahre-welthits-auf-hessisch-jubilaumsshow-mit-gasten-evnt_mkv8gi28cy",
      "label": "Tickets & Infos",
      "img": "e66fc1c2762b7339.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_449a30a6d2",
+     "title": "Candlelight: Tribut an Metallica",
+     "when": "Di 15.12.",
+     "time": "20:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 25,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/458366",
+     "label": "Tickets & Infos",
+     "img": "8c7434430a35a0c6.jpg",
      "multi": false
     },
     {

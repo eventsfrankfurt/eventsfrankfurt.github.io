@@ -125,6 +125,42 @@
    ],
    "items": [
     {
+     "id": "ext_007ea50944",
+     "title": "SHOWTIME! Deutscher Comedy Cocktail",
+     "when": "Di 15.12.",
+     "time": "19:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "French Bento Bar",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/showtime-deutscher-comedy-cocktail-in-der-french-bento-bar-tickets-1978798154548",
+     "label": "Tickets & Infos",
+     "img": "d0d67063583c13ca.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_503c6ad95c",
+     "title": "Jamin – Roadrunner",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Das Bett",
+     "price": "ab 30 €",
+     "kind": "Konzert",
+     "url": "https://bett-frankfurt.de/event/jamin-2/",
+     "label": "Tickets & Infos",
+     "img": "8b9e3dad96afa86d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mgadfhv425",
      "title": "AZET – Fast Life Forever",
      "when": "Di 15.12.",
@@ -318,6 +354,42 @@
      "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
      "label": "Tickets & Infos",
      "img": "acb766844fb2bd48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_007ea50944",
+     "title": "SHOWTIME! Deutscher Comedy Cocktail",
+     "when": "Di 15.12.",
+     "time": "19:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "French Bento Bar",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/showtime-deutscher-comedy-cocktail-in-der-french-bento-bar-tickets-1978798154548",
+     "label": "Tickets & Infos",
+     "img": "d0d67063583c13ca.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_503c6ad95c",
+     "title": "Jamin – Roadrunner",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Das Bett",
+     "price": "ab 30 €",
+     "kind": "Konzert",
+     "url": "https://bett-frankfurt.de/event/jamin-2/",
+     "label": "Tickets & Infos",
+     "img": "8b9e3dad96afa86d.jpg",
      "multi": false
     },
     {
@@ -560,6 +632,42 @@
      "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
      "label": "Tickets & Infos",
      "img": "acb766844fb2bd48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_007ea50944",
+     "title": "SHOWTIME! Deutscher Comedy Cocktail",
+     "when": "Di 15.12.",
+     "time": "19:30",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "French Bento Bar",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/showtime-deutscher-comedy-cocktail-in-der-french-bento-bar-tickets-1978798154548",
+     "label": "Tickets & Infos",
+     "img": "d0d67063583c13ca.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_503c6ad95c",
+     "title": "Jamin – Roadrunner",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Das Bett",
+     "price": "ab 30 €",
+     "kind": "Konzert",
+     "url": "https://bett-frankfurt.de/event/jamin-2/",
+     "label": "Tickets & Infos",
+     "img": "8b9e3dad96afa86d.jpg",
      "multi": false
     },
     {
