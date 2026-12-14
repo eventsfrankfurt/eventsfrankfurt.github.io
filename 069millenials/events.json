@@ -27,6 +27,24 @@
      "multi": false
     },
     {
+     "id": "ext_52a211f547",
+     "title": "29. Frankfurter Rudelsingen",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Batschkapp",
+     "price": "",
+     "kind": "Mitsing-Konzert",
+     "url": "https://www.batschkapp.net/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "label": "Tickets & Infos",
+     "img": "0c674a21cf094ea7.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_m0elvfdccs",
      "title": "Sirka Elspaß & Alexander Schnickmann",
      "when": "Mo 14.12.",
@@ -63,21 +81,21 @@
      "multi": false
     },
     {
-     "id": "ext_52a211f547",
-     "title": "29. Frankfurter Rudelsingen",
+     "id": "evnt_mkuks432ov",
+     "title": "Magic Monday Show",
      "when": "Mo 14.12.",
-     "time": "19:30",
+     "time": "20:00",
      "date": "2026-12-14",
      "span": [
       "2026-12-14",
       "2026-12-14"
      ],
-     "venue": "Batschkapp",
-     "price": "",
-     "kind": "Mitsing-Konzert",
-     "url": "https://www.batschkapp.net/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "venue": "Kabarett Die Käs",
+     "price": "ab 28,30 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
      "label": "Tickets & Infos",
-     "img": "0c674a21cf094ea7.jpg",
+     "img": "acb766844fb2bd48.jpg",
      "multi": false
     },
     {
@@ -96,24 +114,6 @@
      "url": "https://louco.app/events/das-fest-evnt_s8gbtp65n2",
      "label": "Tickets & Infos",
      "img": "90a826da341e3d0d.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkuks432ov",
-     "title": "Magic Monday Show",
-     "when": "Mo 14.12.",
-     "time": "20:00",
-     "date": "2026-12-14",
-     "span": [
-      "2026-12-14",
-      "2026-12-14"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 28,30 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
-     "label": "Tickets & Infos",
-     "img": "acb766844fb2bd48.jpg",
      "multi": false
     },
     {
@@ -142,6 +142,24 @@
     "2026-12-15"
    ],
    "items": [
+    {
+     "id": "evnt_mgadfhv425",
+     "title": "Fast Life Forever  - AZET",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 55 €",
+     "kind": "Hip-Hop & R&B",
+     "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
+     "label": "Tickets & Infos",
+     "img": "b7209f22595467c9.jpg",
+     "multi": false
+    },
     {
      "id": "evnt_mkv8gi28cy",
      "title": "10 JAHRE WELTHITS AUF HESSISCH",
@@ -267,6 +285,24 @@
      "multi": false
     },
     {
+     "id": "ext_52a211f547",
+     "title": "29. Frankfurter Rudelsingen",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Batschkapp",
+     "price": "",
+     "kind": "Mitsing-Konzert",
+     "url": "https://www.batschkapp.net/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "label": "Tickets & Infos",
+     "img": "0c674a21cf094ea7.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_m0elvfdccs",
      "title": "Sirka Elspaß & Alexander Schnickmann",
      "when": "Mo 14.12.",
@@ -303,21 +339,21 @@
      "multi": false
     },
     {
-     "id": "ext_52a211f547",
-     "title": "29. Frankfurter Rudelsingen",
+     "id": "evnt_mkuks432ov",
+     "title": "Magic Monday Show",
      "when": "Mo 14.12.",
-     "time": "19:30",
+     "time": "20:00",
      "date": "2026-12-14",
      "span": [
       "2026-12-14",
       "2026-12-14"
      ],
-     "venue": "Batschkapp",
-     "price": "",
-     "kind": "Mitsing-Konzert",
-     "url": "https://www.batschkapp.net/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "venue": "Kabarett Die Käs",
+     "price": "ab 28,30 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
      "label": "Tickets & Infos",
-     "img": "0c674a21cf094ea7.jpg",
+     "img": "acb766844fb2bd48.jpg",
      "multi": false
     },
     {
@@ -339,21 +375,21 @@
      "multi": false
     },
     {
-     "id": "evnt_mkuks432ov",
-     "title": "Magic Monday Show",
-     "when": "Mo 14.12.",
+     "id": "evnt_mgadfhv425",
+     "title": "Fast Life Forever  - AZET",
+     "when": "Di 15.12.",
      "time": "20:00",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "span": [
-      "2026-12-14",
-      "2026-12-14"
+      "2026-12-15",
+      "2026-12-15"
      ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 28,30 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 55 €",
+     "kind": "Hip-Hop & R&B",
+     "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
      "label": "Tickets & Infos",
-     "img": "acb766844fb2bd48.jpg",
+     "img": "b7209f22595467c9.jpg",
      "multi": false
     },
     {
@@ -375,6 +411,24 @@
      "multi": false
     },
     {
+     "id": "evnt_tfu240cjny",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu240cjny",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_c3bmohuf0a",
      "title": "Forced Entertainment",
      "when": "Mi 16.12.",
@@ -390,6 +444,24 @@
      "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
      "label": "Tickets & Infos",
      "img": "5b934c39efa8c1b6.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ws0po3a7is",
+     "title": "Ella & Louis Jazz Club im…",
+     "when": "Do 17.12.",
+     "time": "19:30",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Holzhausenschlößchen",
+     "price": "ab 15 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/ella-louis-jazz-club-im-holzhausenschlosschen-thomas-siffling-christmas-time-is-here-evnt_ws0po3a7is",
+     "label": "Tickets & Infos",
+     "img": "a11632d0bdb2016e.jpg",
      "multi": false
     },
     {
@@ -527,6 +599,24 @@
      "multi": false
     },
     {
+     "id": "ext_52a211f547",
+     "title": "29. Frankfurter Rudelsingen",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Batschkapp",
+     "price": "",
+     "kind": "Mitsing-Konzert",
+     "url": "https://www.batschkapp.net/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "label": "Tickets & Infos",
+     "img": "0c674a21cf094ea7.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_m0elvfdccs",
      "title": "Sirka Elspaß & Alexander Schnickmann",
      "when": "Mo 14.12.",
@@ -563,21 +653,21 @@
      "multi": false
     },
     {
-     "id": "ext_52a211f547",
-     "title": "29. Frankfurter Rudelsingen",
+     "id": "evnt_mkuks432ov",
+     "title": "Magic Monday Show",
      "when": "Mo 14.12.",
-     "time": "19:30",
+     "time": "20:00",
      "date": "2026-12-14",
      "span": [
       "2026-12-14",
       "2026-12-14"
      ],
-     "venue": "Batschkapp",
-     "price": "",
-     "kind": "Mitsing-Konzert",
-     "url": "https://www.batschkapp.net/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "venue": "Kabarett Die Käs",
+     "price": "ab 28,30 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
      "label": "Tickets & Infos",
-     "img": "0c674a21cf094ea7.jpg",
+     "img": "acb766844fb2bd48.jpg",
      "multi": false
     },
     {
@@ -599,21 +689,21 @@
      "multi": false
     },
     {
-     "id": "evnt_mkuks432ov",
-     "title": "Magic Monday Show",
-     "when": "Mo 14.12.",
+     "id": "evnt_mgadfhv425",
+     "title": "Fast Life Forever  - AZET",
+     "when": "Di 15.12.",
      "time": "20:00",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "span": [
-      "2026-12-14",
-      "2026-12-14"
+      "2026-12-15",
+      "2026-12-15"
      ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 28,30 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 55 €",
+     "kind": "Hip-Hop & R&B",
+     "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
      "label": "Tickets & Infos",
-     "img": "acb766844fb2bd48.jpg",
+     "img": "b7209f22595467c9.jpg",
      "multi": false
     },
     {
@@ -635,6 +725,24 @@
      "multi": false
     },
     {
+     "id": "evnt_tfu240cjny",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu240cjny",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_c3bmohuf0a",
      "title": "Forced Entertainment",
      "when": "Mi 16.12.",
@@ -650,6 +758,24 @@
      "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
      "label": "Tickets & Infos",
      "img": "5b934c39efa8c1b6.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ws0po3a7is",
+     "title": "Ella & Louis Jazz Club im…",
+     "when": "Do 17.12.",
+     "time": "19:30",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Holzhausenschlößchen",
+     "price": "ab 15 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/ella-louis-jazz-club-im-holzhausenschlosschen-thomas-siffling-christmas-time-is-here-evnt_ws0po3a7is",
+     "label": "Tickets & Infos",
+     "img": "a11632d0bdb2016e.jpg",
      "multi": false
     },
     {
