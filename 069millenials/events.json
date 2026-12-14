@@ -63,6 +63,24 @@
      "multi": false
     },
     {
+     "id": "ext_52a211f547",
+     "title": "29. Frankfurter Rudelsingen",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Batschkapp",
+     "price": "",
+     "kind": "Mitsing-Konzert",
+     "url": "https://www.batschkapp.net/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "label": "Tickets & Infos",
+     "img": "0c674a21cf094ea7.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_s8gbtp65n2",
      "title": "Das Fest",
      "when": "Mo 14.12.",
@@ -123,14 +141,106 @@
     "2026-12-15",
     "2026-12-15"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_mkv8gi28cy",
+     "title": "10 JAHRE WELTHITS AUF HESSISCH",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 29,50 €",
+     "kind": "",
+     "url": "https://louco.app/events/10-jahre-welthits-auf-hessisch-jubilaumsshow-mit-gasten-evnt_mkv8gi28cy",
+     "label": "Tickets & Infos",
+     "img": "e66fc1c2762b7339.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
     "2026-12-18",
     "2026-12-20"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "ext_4878ed4fa9",
+     "title": "CIRCLE",
+     "when": "Fr 18.12.",
+     "time": "23:59",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/circle-45/253318",
+     "label": "Tickets & Infos",
+     "img": "81f89f98f768f036.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cac0b3a92c",
+     "title": "Flohmarkt am Osthafen",
+     "when": "Sa 19.12.",
+     "time": "09:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Lindleystraße",
+     "price": "Eintritt frei",
+     "kind": "Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_04f4057ed8",
+     "title": "Settka's Tanzclub",
+     "when": "Sa 19.12.",
+     "time": "21:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 10 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
+     "label": "Tickets & Infos",
+     "img": "2edf12201dadf39b.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgadfi4g91",
+     "title": "The Christmas Show - Hans Sigl",
+     "when": "So 20.12.",
+     "time": "19:30",
+     "date": "2026-12-20",
+     "span": [
+      "2026-12-20",
+      "2026-12-20"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 70,90 €",
+     "kind": "Talks, Lesungen & Podcasts",
+     "url": "https://louco.app/events/the-christmas-show-hans-sigl-evnt_mgadfi4g91",
+     "label": "Tickets & Infos",
+     "img": "52c8c5661ef1cd4a.jpg",
+     "multi": false
+    }
+   ]
   },
   "woche": {
    "range": [
@@ -193,6 +303,24 @@
      "multi": false
     },
     {
+     "id": "ext_52a211f547",
+     "title": "29. Frankfurter Rudelsingen",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Batschkapp",
+     "price": "",
+     "kind": "Mitsing-Konzert",
+     "url": "https://www.batschkapp.net/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "label": "Tickets & Infos",
+     "img": "0c674a21cf094ea7.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_s8gbtp65n2",
      "title": "Das Fest",
      "when": "Mo 14.12.",
@@ -226,6 +354,132 @@
      "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
      "label": "Tickets & Infos",
      "img": "acb766844fb2bd48.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkv8gi28cy",
+     "title": "10 JAHRE WELTHITS AUF HESSISCH",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 29,50 €",
+     "kind": "",
+     "url": "https://louco.app/events/10-jahre-welthits-auf-hessisch-jubilaumsshow-mit-gasten-evnt_mkv8gi28cy",
+     "label": "Tickets & Infos",
+     "img": "e66fc1c2762b7339.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_c3bmohuf0a",
+     "title": "Forced Entertainment",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 8 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
+     "label": "Tickets & Infos",
+     "img": "5b934c39efa8c1b6.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkx1khjwqh",
+     "title": "SLAM IN DER BROTFABRIK",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 12 €",
+     "kind": "Slam",
+     "url": "https://louco.app/events/slam-in-der-brotfabrik-evnt_mkx1khjwqh",
+     "label": "Tickets & Infos",
+     "img": "42fd6247b4343e18.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4878ed4fa9",
+     "title": "CIRCLE",
+     "when": "Fr 18.12.",
+     "time": "23:59",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/circle-45/253318",
+     "label": "Tickets & Infos",
+     "img": "81f89f98f768f036.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cac0b3a92c",
+     "title": "Flohmarkt am Osthafen",
+     "when": "Sa 19.12.",
+     "time": "09:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Lindleystraße",
+     "price": "Eintritt frei",
+     "kind": "Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_04f4057ed8",
+     "title": "Settka's Tanzclub",
+     "when": "Sa 19.12.",
+     "time": "21:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 10 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
+     "label": "Tickets & Infos",
+     "img": "2edf12201dadf39b.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgadfi4g91",
+     "title": "The Christmas Show - Hans Sigl",
+     "when": "So 20.12.",
+     "time": "19:30",
+     "date": "2026-12-20",
+     "span": [
+      "2026-12-20",
+      "2026-12-20"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 70,90 €",
+     "kind": "Talks, Lesungen & Podcasts",
+     "url": "https://louco.app/events/the-christmas-show-hans-sigl-evnt_mgadfi4g91",
+     "label": "Tickets & Infos",
+     "img": "52c8c5661ef1cd4a.jpg",
      "multi": false
     },
     {
@@ -309,6 +563,24 @@
      "multi": false
     },
     {
+     "id": "ext_52a211f547",
+     "title": "29. Frankfurter Rudelsingen",
+     "when": "Mo 14.12.",
+     "time": "19:30",
+     "date": "2026-12-14",
+     "span": [
+      "2026-12-14",
+      "2026-12-14"
+     ],
+     "venue": "Batschkapp",
+     "price": "",
+     "kind": "Mitsing-Konzert",
+     "url": "https://www.batschkapp.net/events/29-vorweihnachtliche-frankfurter-rudelsingen-frankfurt-batschkapp-2026-12-14-193000",
+     "label": "Tickets & Infos",
+     "img": "0c674a21cf094ea7.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_s8gbtp65n2",
      "title": "Das Fest",
      "when": "Mo 14.12.",
@@ -342,6 +614,132 @@
      "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
      "label": "Tickets & Infos",
      "img": "acb766844fb2bd48.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkv8gi28cy",
+     "title": "10 JAHRE WELTHITS AUF HESSISCH",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 29,50 €",
+     "kind": "",
+     "url": "https://louco.app/events/10-jahre-welthits-auf-hessisch-jubilaumsshow-mit-gasten-evnt_mkv8gi28cy",
+     "label": "Tickets & Infos",
+     "img": "e66fc1c2762b7339.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_c3bmohuf0a",
+     "title": "Forced Entertainment",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 8 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
+     "label": "Tickets & Infos",
+     "img": "5b934c39efa8c1b6.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkx1khjwqh",
+     "title": "SLAM IN DER BROTFABRIK",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 12 €",
+     "kind": "Slam",
+     "url": "https://louco.app/events/slam-in-der-brotfabrik-evnt_mkx1khjwqh",
+     "label": "Tickets & Infos",
+     "img": "42fd6247b4343e18.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4878ed4fa9",
+     "title": "CIRCLE",
+     "when": "Fr 18.12.",
+     "time": "23:59",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/circle-45/253318",
+     "label": "Tickets & Infos",
+     "img": "81f89f98f768f036.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_cac0b3a92c",
+     "title": "Flohmarkt am Osthafen",
+     "when": "Sa 19.12.",
+     "time": "09:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Lindleystraße",
+     "price": "Eintritt frei",
+     "kind": "Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_04f4057ed8",
+     "title": "Settka's Tanzclub",
+     "when": "Sa 19.12.",
+     "time": "21:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 10 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
+     "label": "Tickets & Infos",
+     "img": "2edf12201dadf39b.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgadfi4g91",
+     "title": "The Christmas Show - Hans Sigl",
+     "when": "So 20.12.",
+     "time": "19:30",
+     "date": "2026-12-20",
+     "span": [
+      "2026-12-20",
+      "2026-12-20"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 70,90 €",
+     "kind": "Talks, Lesungen & Podcasts",
+     "url": "https://louco.app/events/the-christmas-show-hans-sigl-evnt_mgadfi4g91",
+     "label": "Tickets & Infos",
+     "img": "52c8c5661ef1cd4a.jpg",
      "multi": false
     },
     {
