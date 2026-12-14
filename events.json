@@ -123,14 +123,106 @@
     "2026-12-15",
     "2026-12-15"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_mgadfhv425",
+     "title": "AZET – Fast Life Forever",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 55 €",
+     "kind": "Hip-Hop & R&B",
+     "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
     "2026-12-18",
     "2026-12-20"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "ext_52add5d129",
+     "title": "Candlelight: Weihnachtsfilm-Musik",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 34 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkycx9rk94",
+     "title": "Alex im Westerland – 17 Jahre",
+     "when": "Fr 18.12.",
+     "time": "19:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 29,85 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/alex-im-westerland-17-jahre-alex-im-westerland-special-guests-fries-against-tribute-to-rise-against-roach-resort-tribute-to-papa-roach-evnt_mkycx9rk94",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_1d45d9a02b",
+     "title": "David Puentez – We Are Together",
+     "when": "Sa 19.12.",
+     "time": "20:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 36,70 €",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/david-puentez-2026",
+     "label": "Tickets & Infos",
+     "img": "8a63b53a7ba08a95.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_721ab7e58c",
+     "title": "Festhallen-Reitturnier",
+     "when": "So 20.12.",
+     "time": "13:15",
+     "date": "2026-12-20",
+     "span": [
+      "2026-12-20",
+      "2026-12-20"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "ab 22 €",
+     "kind": "Sport",
+     "url": "https://festhallenreitturnier-frankfurt.reservix.de/tickets-sonntag-nachmittagsveranstaltung-2026-in-frankfurt-am-main-festhalle-frankfurt-am-20-12-2026/e2461550",
+     "label": "Tickets & Infos",
+     "img": "f1df50b7f494d222.jpg",
+     "multi": false
+    }
+   ]
   },
   "woche": {
    "range": [
@@ -226,6 +318,132 @@
      "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
      "label": "Tickets & Infos",
      "img": "acb766844fb2bd48.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgadfhv425",
+     "title": "AZET – Fast Life Forever",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 55 €",
+     "kind": "Hip-Hop & R&B",
+     "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "evnt_mkw4100ywl",
+     "title": "Fussball 2000 live",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 33,15 €",
+     "kind": "Party",
+     "url": "https://louco.app/events/fussball-2000-live-weihnachtsstimmung-jahresruckblick-2026-live-in-der-batschkapp-evnt_mkw4100ywl",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "evnt_mg1duf8f2e",
+     "title": "Rea Garvey – Christmas Calling",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 52 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/rea-garveys-christmas-calling-evnt_mg1duf8f2e",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_52add5d129",
+     "title": "Candlelight: Weihnachtsfilm-Musik",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 34 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkycx9rk94",
+     "title": "Alex im Westerland – 17 Jahre",
+     "when": "Fr 18.12.",
+     "time": "19:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 29,85 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/alex-im-westerland-17-jahre-alex-im-westerland-special-guests-fries-against-tribute-to-rise-against-roach-resort-tribute-to-papa-roach-evnt_mkycx9rk94",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_1d45d9a02b",
+     "title": "David Puentez – We Are Together",
+     "when": "Sa 19.12.",
+     "time": "20:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 36,70 €",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/david-puentez-2026",
+     "label": "Tickets & Infos",
+     "img": "8a63b53a7ba08a95.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_721ab7e58c",
+     "title": "Festhallen-Reitturnier",
+     "when": "So 20.12.",
+     "time": "13:15",
+     "date": "2026-12-20",
+     "span": [
+      "2026-12-20",
+      "2026-12-20"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "ab 22 €",
+     "kind": "Sport",
+     "url": "https://festhallenreitturnier-frankfurt.reservix.de/tickets-sonntag-nachmittagsveranstaltung-2026-in-frankfurt-am-main-festhalle-frankfurt-am-20-12-2026/e2461550",
+     "label": "Tickets & Infos",
+     "img": "f1df50b7f494d222.jpg",
      "multi": false
     },
     {
@@ -342,6 +560,132 @@
      "url": "https://louco.app/events/magic-monday-show-wunder-witze-weltniveau-evnt_mkuks432ov",
      "label": "Tickets & Infos",
      "img": "acb766844fb2bd48.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgadfhv425",
+     "title": "AZET – Fast Life Forever",
+     "when": "Di 15.12.",
+     "time": "20:00",
+     "date": "2026-12-15",
+     "span": [
+      "2026-12-15",
+      "2026-12-15"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 55 €",
+     "kind": "Hip-Hop & R&B",
+     "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "evnt_mkw4100ywl",
+     "title": "Fussball 2000 live",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 33,15 €",
+     "kind": "Party",
+     "url": "https://louco.app/events/fussball-2000-live-weihnachtsstimmung-jahresruckblick-2026-live-in-der-batschkapp-evnt_mkw4100ywl",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "evnt_mg1duf8f2e",
+     "title": "Rea Garvey – Christmas Calling",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 52 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/rea-garveys-christmas-calling-evnt_mg1duf8f2e",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_52add5d129",
+     "title": "Candlelight: Weihnachtsfilm-Musik",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 34 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkycx9rk94",
+     "title": "Alex im Westerland – 17 Jahre",
+     "when": "Fr 18.12.",
+     "time": "19:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 29,85 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/alex-im-westerland-17-jahre-alex-im-westerland-special-guests-fries-against-tribute-to-rise-against-roach-resort-tribute-to-papa-roach-evnt_mkycx9rk94",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_1d45d9a02b",
+     "title": "David Puentez – We Are Together",
+     "when": "Sa 19.12.",
+     "time": "20:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 36,70 €",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/david-puentez-2026",
+     "label": "Tickets & Infos",
+     "img": "8a63b53a7ba08a95.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_721ab7e58c",
+     "title": "Festhallen-Reitturnier",
+     "when": "So 20.12.",
+     "time": "13:15",
+     "date": "2026-12-20",
+     "span": [
+      "2026-12-20",
+      "2026-12-20"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "ab 22 €",
+     "kind": "Sport",
+     "url": "https://festhallenreitturnier-frankfurt.reservix.de/tickets-sonntag-nachmittagsveranstaltung-2026-in-frankfurt-am-main-festhalle-frankfurt-am-20-12-2026/e2461550",
+     "label": "Tickets & Infos",
+     "img": "f1df50b7f494d222.jpg",
      "multi": false
     },
     {
