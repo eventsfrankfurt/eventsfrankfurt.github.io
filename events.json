@@ -89,6 +89,42 @@
    ],
    "items": [
     {
+     "id": "evnt_mkvgclbmqm",
+     "title": "Mittwochabend",
+     "when": "Mi 16.12.",
+     "time": "19:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Festhalle Messe Frankfurt",
+     "price": "ab 29,50 €",
+     "kind": "",
+     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
+     "label": "Tickets & Infos",
+     "img": "49195aa43c7285fb.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a889115d06",
+     "title": "INNA – Echoes",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 199,90 €",
+     "kind": "Konzert",
+     "url": "https://zoomfrankfurt.com/programm/inna-26-12",
+     "label": "Tickets & Infos",
+     "img": "e5e7ef6b6537f4b4.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mkw4100ywl",
      "title": "Fussball 2000 live",
      "when": "Mi 16.12.",
@@ -246,6 +282,42 @@
      "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
      "label": "Tickets & Infos",
      "img": null,
+     "multi": false
+    },
+    {
+     "id": "evnt_mkvgclbmqm",
+     "title": "Mittwochabend",
+     "when": "Mi 16.12.",
+     "time": "19:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Festhalle Messe Frankfurt",
+     "price": "ab 29,50 €",
+     "kind": "",
+     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
+     "label": "Tickets & Infos",
+     "img": "49195aa43c7285fb.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a889115d06",
+     "title": "INNA – Echoes",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 199,90 €",
+     "kind": "Konzert",
+     "url": "https://zoomfrankfurt.com/programm/inna-26-12",
+     "label": "Tickets & Infos",
+     "img": "e5e7ef6b6537f4b4.jpg",
      "multi": false
     },
     {
@@ -434,6 +506,42 @@
      "url": "https://louco.app/events/fast-life-forever-tour-2026-azet-evnt_mgadfhv425",
      "label": "Tickets & Infos",
      "img": null,
+     "multi": false
+    },
+    {
+     "id": "evnt_mkvgclbmqm",
+     "title": "Mittwochabend",
+     "when": "Mi 16.12.",
+     "time": "19:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Festhalle Messe Frankfurt",
+     "price": "ab 29,50 €",
+     "kind": "",
+     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
+     "label": "Tickets & Infos",
+     "img": "49195aa43c7285fb.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a889115d06",
+     "title": "INNA – Echoes",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 199,90 €",
+     "kind": "Konzert",
+     "url": "https://zoomfrankfurt.com/programm/inna-26-12",
+     "label": "Tickets & Infos",
+     "img": "e5e7ef6b6537f4b4.jpg",
      "multi": false
     },
     {

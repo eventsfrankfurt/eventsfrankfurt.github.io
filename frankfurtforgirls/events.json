@@ -123,7 +123,80 @@
     "2026-12-16",
     "2026-12-16"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_mkvgclbmqm",
+     "title": "Mittwochabend",
+     "when": "Mi 16.12.",
+     "time": "19:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Festhalle Messe Frankfurt",
+     "price": "ab 29,50 €",
+     "kind": "",
+     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
+     "label": "Tickets & Infos",
+     "img": "49195aa43c7285fb.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_tfu240cjny",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu240cjny",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_c3bmohuf0a",
+     "title": "Forced Entertainment",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 8 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
+     "label": "Tickets & Infos",
+     "img": "5b934c39efa8c1b6.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkvu5sgud7",
+     "title": "Jo van Nelsen",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Kabarett Die Käs",
+     "price": "ab 26,10 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/jo-van-nelsen-hesselbach-lesung-weihnachten-mit-den-hesselbachs-evnt_mkvu5sgud7",
+     "label": "Tickets & Infos",
+     "img": "b6e86d3988ae97c8.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
@@ -281,6 +354,78 @@
      "url": "https://louco.app/events/10-jahre-welthits-auf-hessisch-jubilaumsshow-mit-gasten-evnt_mkv8gi28cy",
      "label": "Tickets & Infos",
      "img": "e66fc1c2762b7339.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkvgclbmqm",
+     "title": "Mittwochabend",
+     "when": "Mi 16.12.",
+     "time": "19:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Festhalle Messe Frankfurt",
+     "price": "ab 29,50 €",
+     "kind": "",
+     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
+     "label": "Tickets & Infos",
+     "img": "49195aa43c7285fb.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_tfu240cjny",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu240cjny",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_c3bmohuf0a",
+     "title": "Forced Entertainment",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 8 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
+     "label": "Tickets & Infos",
+     "img": "5b934c39efa8c1b6.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkvu5sgud7",
+     "title": "Jo van Nelsen",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Kabarett Die Käs",
+     "price": "ab 26,10 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/jo-van-nelsen-hesselbach-lesung-weihnachten-mit-den-hesselbachs-evnt_mkvu5sgud7",
+     "label": "Tickets & Infos",
+     "img": "b6e86d3988ae97c8.jpg",
      "multi": false
     },
     {
@@ -469,6 +614,78 @@
      "url": "https://louco.app/events/10-jahre-welthits-auf-hessisch-jubilaumsshow-mit-gasten-evnt_mkv8gi28cy",
      "label": "Tickets & Infos",
      "img": "e66fc1c2762b7339.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkvgclbmqm",
+     "title": "Mittwochabend",
+     "when": "Mi 16.12.",
+     "time": "19:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Festhalle Messe Frankfurt",
+     "price": "ab 29,50 €",
+     "kind": "",
+     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
+     "label": "Tickets & Infos",
+     "img": "49195aa43c7285fb.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_tfu240cjny",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu240cjny",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_c3bmohuf0a",
+     "title": "Forced Entertainment",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 8 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
+     "label": "Tickets & Infos",
+     "img": "5b934c39efa8c1b6.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkvu5sgud7",
+     "title": "Jo van Nelsen",
+     "when": "Mi 16.12.",
+     "time": "20:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Kabarett Die Käs",
+     "price": "ab 26,10 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/jo-van-nelsen-hesselbach-lesung-weihnachten-mit-den-hesselbachs-evnt_mkvu5sgud7",
+     "label": "Tickets & Infos",
+     "img": "b6e86d3988ae97c8.jpg",
      "multi": false
     },
     {
