@@ -7,7 +7,62 @@
     "2026-12-16",
     "2026-12-16"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_c3biqffcx1",
+     "title": "Tim Etchells",
+     "when": "Mi 16.12.",
+     "time": "18:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 8 €",
+     "kind": "",
+     "url": "https://louco.app/events/tim-etchells-frankfurt-photodump-evnt_c3biqffcx1",
+     "label": "Tickets & Infos",
+     "img": "dd660931b80bb723.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ws0dtvqj0r",
+     "title": "Ella & Louis Jazz Club im…",
+     "when": "Mi 16.12.",
+     "time": "19:30",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Holzhausenschlößchen",
+     "price": "ab 15 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/ella-louis-jazz-club-im-holzhausenschlosschen-thomas-siffling-christmas-time-is-here-evnt_ws0dtvqj0r",
+     "label": "Tickets & Infos",
+     "img": "3d9d40f55bd94754.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Mi–Mi",
+     "time": "10:40",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
+    }
+   ]
   },
   "morgen": {
    "range": [
@@ -122,6 +177,42 @@
    ],
    "items": [
     {
+     "id": "evnt_c3biqffcx1",
+     "title": "Tim Etchells",
+     "when": "Mi 16.12.",
+     "time": "18:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 8 €",
+     "kind": "",
+     "url": "https://louco.app/events/tim-etchells-frankfurt-photodump-evnt_c3biqffcx1",
+     "label": "Tickets & Infos",
+     "img": "dd660931b80bb723.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ws0dtvqj0r",
+     "title": "Ella & Louis Jazz Club im…",
+     "when": "Mi 16.12.",
+     "time": "19:30",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Holzhausenschlößchen",
+     "price": "ab 15 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/ella-louis-jazz-club-im-holzhausenschlosschen-thomas-siffling-christmas-time-is-here-evnt_ws0dtvqj0r",
+     "label": "Tickets & Infos",
+     "img": "3d9d40f55bd94754.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mkx1khjwqh",
      "title": "SLAM IN DER BROTFABRIK",
      "when": "Do 17.12.",
@@ -210,6 +301,24 @@
      "label": "Tickets & Infos",
      "img": "122f89afd7ce8e46.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Mi–Mi",
+     "time": "10:40",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
@@ -220,6 +329,42 @@
    ],
    "items": [
     {
+     "id": "evnt_c3biqffcx1",
+     "title": "Tim Etchells",
+     "when": "Mi 16.12.",
+     "time": "18:00",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Künstler*innenhaus Mousonturm",
+     "price": "ab 8 €",
+     "kind": "",
+     "url": "https://louco.app/events/tim-etchells-frankfurt-photodump-evnt_c3biqffcx1",
+     "label": "Tickets & Infos",
+     "img": "dd660931b80bb723.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ws0dtvqj0r",
+     "title": "Ella & Louis Jazz Club im…",
+     "when": "Mi 16.12.",
+     "time": "19:30",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Holzhausenschlößchen",
+     "price": "ab 15 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/ella-louis-jazz-club-im-holzhausenschlosschen-thomas-siffling-christmas-time-is-here-evnt_ws0dtvqj0r",
+     "label": "Tickets & Infos",
+     "img": "3d9d40f55bd94754.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mkx1khjwqh",
      "title": "SLAM IN DER BROTFABRIK",
      "when": "Do 17.12.",
@@ -308,6 +453,24 @@
      "label": "Tickets & Infos",
      "img": "122f89afd7ce8e46.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Mi–Mi",
+     "time": "10:40",
+     "date": "2026-12-16",
+     "span": [
+      "2026-12-16",
+      "2026-12-16"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   }
