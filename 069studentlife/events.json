@@ -1,93 +1,39 @@
 {
  "handle": "069studentlife",
- "built": "2026-12-15",
+ "built": "2026-12-16",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-15",
-    "2026-12-15"
-   ],
-   "items": [
-    {
-     "id": "evnt_c3bgrd5n03",
-     "title": "Tim Etchells",
-     "when": "Di 15.12.",
-     "time": "18:00",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "ab 8 €",
-     "kind": "",
-     "url": "https://louco.app/events/tim-etchells-frankfurt-photodump-evnt_c3bgrd5n03",
-     "label": "Tickets & Infos",
-     "img": "dd660931b80bb723.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s1oxsahom4",
-     "title": "SKYLINERS vs. London Lions",
-     "when": "Di 15.12.",
-     "time": "19:30",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "ARENA",
-     "price": "ab 12,90 €",
-     "kind": "Basketball",
-     "url": "https://louco.app/events/skyliners-london-lions-evnt_s1oxsahom4",
-     "label": "Tickets & Infos",
-     "img": "b949f656354e4e31.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_007ea50944",
-     "title": "SHOWTIME! Deutscher Comedy Cocktail",
-     "when": "Di 15.12.",
-     "time": "19:30",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "French Bento Bar",
-     "price": "ab 11,83 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/showtime-deutscher-comedy-cocktail-in-der-french-bento-bar-tickets-1978798154548",
-     "label": "Tickets & Infos",
-     "img": "d0d67063583c13ca.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Di–Di",
-     "time": "10:40",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-16",
     "2026-12-16"
    ],
    "items": []
+  },
+  "morgen": {
+   "range": [
+    "2026-12-17",
+    "2026-12-17"
+   ],
+   "items": [
+    {
+     "id": "evnt_mkx1khjwqh",
+     "title": "SLAM IN DER BROTFABRIK",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 12 €",
+     "kind": "Slam",
+     "url": "https://louco.app/events/slam-in-der-brotfabrik-evnt_mkx1khjwqh",
+     "label": "Tickets & Infos",
+     "img": "42fd6247b4343e18.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
@@ -171,64 +117,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-15",
+    "2026-12-16",
     "2026-12-20"
    ],
    "items": [
-    {
-     "id": "evnt_c3bgrd5n03",
-     "title": "Tim Etchells",
-     "when": "Di 15.12.",
-     "time": "18:00",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "ab 8 €",
-     "kind": "",
-     "url": "https://louco.app/events/tim-etchells-frankfurt-photodump-evnt_c3bgrd5n03",
-     "label": "Tickets & Infos",
-     "img": "dd660931b80bb723.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s1oxsahom4",
-     "title": "SKYLINERS vs. London Lions",
-     "when": "Di 15.12.",
-     "time": "19:30",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "ARENA",
-     "price": "ab 12,90 €",
-     "kind": "Basketball",
-     "url": "https://louco.app/events/skyliners-london-lions-evnt_s1oxsahom4",
-     "label": "Tickets & Infos",
-     "img": "b949f656354e4e31.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_007ea50944",
-     "title": "SHOWTIME! Deutscher Comedy Cocktail",
-     "when": "Di 15.12.",
-     "time": "19:30",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "French Bento Bar",
-     "price": "ab 11,83 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/showtime-deutscher-comedy-cocktail-in-der-french-bento-bar-tickets-1978798154548",
-     "label": "Tickets & Infos",
-     "img": "d0d67063583c13ca.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_mkx1khjwqh",
      "title": "SLAM IN DER BROTFABRIK",
@@ -318,87 +210,15 @@
      "label": "Tickets & Infos",
      "img": "122f89afd7ce8e46.jpg",
      "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Di–Di",
-     "time": "10:40",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
     }
    ]
   },
   "monat": {
    "range": [
-    "2026-12-15",
+    "2026-12-16",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_c3bgrd5n03",
-     "title": "Tim Etchells",
-     "when": "Di 15.12.",
-     "time": "18:00",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "ab 8 €",
-     "kind": "",
-     "url": "https://louco.app/events/tim-etchells-frankfurt-photodump-evnt_c3bgrd5n03",
-     "label": "Tickets & Infos",
-     "img": "dd660931b80bb723.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s1oxsahom4",
-     "title": "SKYLINERS vs. London Lions",
-     "when": "Di 15.12.",
-     "time": "19:30",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "ARENA",
-     "price": "ab 12,90 €",
-     "kind": "Basketball",
-     "url": "https://louco.app/events/skyliners-london-lions-evnt_s1oxsahom4",
-     "label": "Tickets & Infos",
-     "img": "b949f656354e4e31.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_007ea50944",
-     "title": "SHOWTIME! Deutscher Comedy Cocktail",
-     "when": "Di 15.12.",
-     "time": "19:30",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "French Bento Bar",
-     "price": "ab 11,83 €",
-     "kind": "Comedy",
-     "url": "https://www.eventbrite.de/e/showtime-deutscher-comedy-cocktail-in-der-french-bento-bar-tickets-1978798154548",
-     "label": "Tickets & Infos",
-     "img": "d0d67063583c13ca.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_mkx1khjwqh",
      "title": "SLAM IN DER BROTFABRIK",
@@ -488,24 +308,6 @@
      "label": "Tickets & Infos",
      "img": "122f89afd7ce8e46.jpg",
      "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Di–Di",
-     "time": "10:40",
-     "date": "2026-12-15",
-     "span": [
-      "2026-12-15",
-      "2026-12-15"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
     }
    ]
   }
