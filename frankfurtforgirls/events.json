@@ -161,6 +161,42 @@
      "multi": false
     },
     {
+     "id": "evnt_mg1duf8f2e",
+     "title": "Rea Garvey’s Christmas Calling",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 52 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/rea-garveys-christmas-calling-evnt_mg1duf8f2e",
+     "label": "Tickets & Infos",
+     "img": "0422989eac249030.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8ozq1fg1p",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8ozq1fg1p",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4eaaab5798",
      "title": "Urban Club Band – Live & DJ",
      "when": "Do 17.12.",
@@ -176,6 +212,42 @@
      "url": "https://gibson-club.de/events/urban-club-band-5/",
      "label": "Tickets & Infos",
      "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a486884af6",
+     "title": "Urban Club Band",
+     "when": "Do 17.12.",
+     "time": "21:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-5/",
+     "label": "Tickets & Infos",
+     "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_69d663f47f",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 17.12.",
+     "time": "22:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://www.elferclub.de/events/a3316b8e-2b7e-412c-8063-710efad6b92e",
+     "label": "Tickets & Infos",
+     "img": "6e3a56facdcc77e3.jpg",
      "multi": false
     }
    ]
@@ -429,6 +501,42 @@
      "multi": false
     },
     {
+     "id": "evnt_mg1duf8f2e",
+     "title": "Rea Garvey’s Christmas Calling",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 52 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/rea-garveys-christmas-calling-evnt_mg1duf8f2e",
+     "label": "Tickets & Infos",
+     "img": "0422989eac249030.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8ozq1fg1p",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8ozq1fg1p",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4eaaab5798",
      "title": "Urban Club Band – Live & DJ",
      "when": "Do 17.12.",
@@ -444,6 +552,42 @@
      "url": "https://gibson-club.de/events/urban-club-band-5/",
      "label": "Tickets & Infos",
      "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a486884af6",
+     "title": "Urban Club Band",
+     "when": "Do 17.12.",
+     "time": "21:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-5/",
+     "label": "Tickets & Infos",
+     "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_69d663f47f",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 17.12.",
+     "time": "22:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://www.elferclub.de/events/a3316b8e-2b7e-412c-8063-710efad6b92e",
+     "label": "Tickets & Infos",
+     "img": "6e3a56facdcc77e3.jpg",
      "multi": false
     },
     {
@@ -707,6 +851,42 @@
      "multi": false
     },
     {
+     "id": "evnt_mg1duf8f2e",
+     "title": "Rea Garvey’s Christmas Calling",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 52 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/rea-garveys-christmas-calling-evnt_mg1duf8f2e",
+     "label": "Tickets & Infos",
+     "img": "0422989eac249030.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8ozq1fg1p",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8ozq1fg1p",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4eaaab5798",
      "title": "Urban Club Band – Live & DJ",
      "when": "Do 17.12.",
@@ -722,6 +902,42 @@
      "url": "https://gibson-club.de/events/urban-club-band-5/",
      "label": "Tickets & Infos",
      "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a486884af6",
+     "title": "Urban Club Band",
+     "when": "Do 17.12.",
+     "time": "21:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-5/",
+     "label": "Tickets & Infos",
+     "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_69d663f47f",
+     "title": "OOPS NIGHT – Karaoke",
+     "when": "Do 17.12.",
+     "time": "22:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Elferclub",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://www.elferclub.de/events/a3316b8e-2b7e-412c-8063-710efad6b92e",
+     "label": "Tickets & Infos",
+     "img": "6e3a56facdcc77e3.jpg",
      "multi": false
     },
     {
