@@ -9,6 +9,24 @@
    ],
    "items": [
     {
+     "id": "ext_3267afcb1b",
+     "title": "Candlelight: Das Beste der 80er",
+     "when": "Do 17.12.",
+     "time": "17:45",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 32 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/384842",
+     "label": "Tickets & Infos",
+     "img": "e9eb58010375332d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_ws0po3a7is",
      "title": "Ella & Louis Jazz Club im…",
      "when": "Do 17.12.",
@@ -43,6 +61,78 @@
      "label": "Tickets & Infos",
      "img": "42fd6247b4343e18.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_mg1duf8f2e",
+     "title": "Rea Garvey’s Christmas Calling",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 52 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/rea-garveys-christmas-calling-evnt_mg1duf8f2e",
+     "label": "Tickets & Infos",
+     "img": "0422989eac249030.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8ozq1fg1p",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8ozq1fg1p",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a486884af6",
+     "title": "Urban Club Band",
+     "when": "Do 17.12.",
+     "time": "21:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-5/",
+     "label": "Tickets & Infos",
+     "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Do–Do",
+     "time": "10:40",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
@@ -111,7 +201,7 @@
      "kind": "Flohmarkt",
      "url": "https://www.hfm-frankfurt.de/flohmaerkte",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "5cac169029b098ad.jpg",
      "multi": false
     },
     {
@@ -159,6 +249,24 @@
    ],
    "items": [
     {
+     "id": "ext_3267afcb1b",
+     "title": "Candlelight: Das Beste der 80er",
+     "when": "Do 17.12.",
+     "time": "17:45",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 32 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/384842",
+     "label": "Tickets & Infos",
+     "img": "e9eb58010375332d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_ws0po3a7is",
      "title": "Ella & Louis Jazz Club im…",
      "when": "Do 17.12.",
@@ -195,6 +303,60 @@
      "multi": false
     },
     {
+     "id": "evnt_mg1duf8f2e",
+     "title": "Rea Garvey’s Christmas Calling",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 52 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/rea-garveys-christmas-calling-evnt_mg1duf8f2e",
+     "label": "Tickets & Infos",
+     "img": "0422989eac249030.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8ozq1fg1p",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8ozq1fg1p",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a486884af6",
+     "title": "Urban Club Band",
+     "when": "Do 17.12.",
+     "time": "21:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-5/",
+     "label": "Tickets & Infos",
+     "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4878ed4fa9",
      "title": "CIRCLE",
      "when": "Fr 18.12.",
@@ -227,7 +389,7 @@
      "kind": "Flohmarkt",
      "url": "https://www.hfm-frankfurt.de/flohmaerkte",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "5cac169029b098ad.jpg",
      "multi": false
     },
     {
@@ -265,6 +427,24 @@
      "label": "Tickets & Infos",
      "img": "52c8c5661ef1cd4a.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Do–Do",
+     "time": "10:40",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
@@ -275,6 +455,24 @@
    ],
    "items": [
     {
+     "id": "ext_3267afcb1b",
+     "title": "Candlelight: Das Beste der 80er",
+     "when": "Do 17.12.",
+     "time": "17:45",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 32 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/384842",
+     "label": "Tickets & Infos",
+     "img": "e9eb58010375332d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_ws0po3a7is",
      "title": "Ella & Louis Jazz Club im…",
      "when": "Do 17.12.",
@@ -311,6 +509,60 @@
      "multi": false
     },
     {
+     "id": "evnt_mg1duf8f2e",
+     "title": "Rea Garvey’s Christmas Calling",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 52 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/rea-garveys-christmas-calling-evnt_mg1duf8f2e",
+     "label": "Tickets & Infos",
+     "img": "0422989eac249030.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8ozq1fg1p",
+     "title": "Wennnichtjetztwanndann Best-of",
+     "when": "Do 17.12.",
+     "time": "20:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8ozq1fg1p",
+     "label": "Tickets & Infos",
+     "img": "ce7d96bdc4775d05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a486884af6",
+     "title": "Urban Club Band",
+     "when": "Do 17.12.",
+     "time": "21:00",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "GIBSON Club",
+     "price": "Eintritt frei",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/urban-club-band-5/",
+     "label": "Tickets & Infos",
+     "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4878ed4fa9",
      "title": "CIRCLE",
      "when": "Fr 18.12.",
@@ -343,7 +595,7 @@
      "kind": "Flohmarkt",
      "url": "https://www.hfm-frankfurt.de/flohmaerkte",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "5cac169029b098ad.jpg",
      "multi": false
     },
     {
@@ -381,6 +633,24 @@
      "label": "Tickets & Infos",
      "img": "52c8c5661ef1cd4a.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Do–Do",
+     "time": "10:40",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   }
