@@ -107,6 +107,42 @@
    ],
    "items": [
     {
+     "id": "evnt_gqyy6b4md4",
+     "title": "The Horst Sessions #89",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Romanfabrik",
+     "price": "ab 6 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/the-horst-sessions-89-feat-lorenzo-leone-gabriel-schwarz-evnt_gqyy6b4md4",
+     "label": "Tickets & Infos",
+     "img": "578369652b607292.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_xnxgsk5fku",
+     "title": "SOIL",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Sankt Bonifatius Frankfurt",
+     "price": "ab 17,50 €",
+     "kind": "Jazz",
+     "url": "https://louco.app/events/soil-neuer-boden-fur-den-neosoul-presented-by-ni-ka-jona-heckmann-the-music-of-robert-glasper-evnt_xnxgsk5fku",
+     "label": "Tickets & Infos",
+     "img": "9a903194a86f8a81.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4878ed4fa9",
      "title": "CIRCLE",
      "when": "Fr 18.12.",
@@ -132,6 +168,42 @@
     "2026-12-20"
    ],
    "items": [
+    {
+     "id": "evnt_gqyy6b4md4",
+     "title": "The Horst Sessions #89",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Romanfabrik",
+     "price": "ab 6 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/the-horst-sessions-89-feat-lorenzo-leone-gabriel-schwarz-evnt_gqyy6b4md4",
+     "label": "Tickets & Infos",
+     "img": "578369652b607292.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_xnxgsk5fku",
+     "title": "SOIL",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Sankt Bonifatius Frankfurt",
+     "price": "ab 17,50 €",
+     "kind": "Jazz",
+     "url": "https://louco.app/events/soil-neuer-boden-fur-den-neosoul-presented-by-ni-ka-jona-heckmann-the-music-of-robert-glasper-evnt_xnxgsk5fku",
+     "label": "Tickets & Infos",
+     "img": "9a903194a86f8a81.jpg",
+     "multi": false
+    },
     {
      "id": "ext_4878ed4fa9",
      "title": "CIRCLE",
@@ -165,7 +237,7 @@
      "kind": "Flohmarkt",
      "url": "https://www.hfm-frankfurt.de/flohmaerkte",
      "label": "Tickets & Infos",
-     "img": "5cac169029b098ad.jpg",
+     "img": null,
      "multi": false
     },
     {
@@ -184,6 +256,24 @@
      "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
      "label": "Tickets & Infos",
      "img": "dbe2fc18d2b07657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_c4570643ca",
+     "title": "SLPFNK x Tokonoma",
+     "when": "Sa 19.12.",
+     "time": "23:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 15 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/slpfnk-x-tokonoma/250370",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
      "multi": false
     },
     {
@@ -285,6 +375,42 @@
      "multi": false
     },
     {
+     "id": "evnt_gqyy6b4md4",
+     "title": "The Horst Sessions #89",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Romanfabrik",
+     "price": "ab 6 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/the-horst-sessions-89-feat-lorenzo-leone-gabriel-schwarz-evnt_gqyy6b4md4",
+     "label": "Tickets & Infos",
+     "img": "578369652b607292.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_xnxgsk5fku",
+     "title": "SOIL",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Sankt Bonifatius Frankfurt",
+     "price": "ab 17,50 €",
+     "kind": "Jazz",
+     "url": "https://louco.app/events/soil-neuer-boden-fur-den-neosoul-presented-by-ni-ka-jona-heckmann-the-music-of-robert-glasper-evnt_xnxgsk5fku",
+     "label": "Tickets & Infos",
+     "img": "9a903194a86f8a81.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4878ed4fa9",
      "title": "CIRCLE",
      "when": "Fr 18.12.",
@@ -317,7 +443,7 @@
      "kind": "Flohmarkt",
      "url": "https://www.hfm-frankfurt.de/flohmaerkte",
      "label": "Tickets & Infos",
-     "img": "5cac169029b098ad.jpg",
+     "img": null,
      "multi": false
     },
     {
@@ -336,6 +462,24 @@
      "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
      "label": "Tickets & Infos",
      "img": "dbe2fc18d2b07657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_c4570643ca",
+     "title": "SLPFNK x Tokonoma",
+     "when": "Sa 19.12.",
+     "time": "23:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 15 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/slpfnk-x-tokonoma/250370",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
      "multi": false
     },
     {
@@ -455,6 +599,42 @@
      "multi": false
     },
     {
+     "id": "evnt_gqyy6b4md4",
+     "title": "The Horst Sessions #89",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Romanfabrik",
+     "price": "ab 6 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/the-horst-sessions-89-feat-lorenzo-leone-gabriel-schwarz-evnt_gqyy6b4md4",
+     "label": "Tickets & Infos",
+     "img": "578369652b607292.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_xnxgsk5fku",
+     "title": "SOIL",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Sankt Bonifatius Frankfurt",
+     "price": "ab 17,50 €",
+     "kind": "Jazz",
+     "url": "https://louco.app/events/soil-neuer-boden-fur-den-neosoul-presented-by-ni-ka-jona-heckmann-the-music-of-robert-glasper-evnt_xnxgsk5fku",
+     "label": "Tickets & Infos",
+     "img": "9a903194a86f8a81.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_4878ed4fa9",
      "title": "CIRCLE",
      "when": "Fr 18.12.",
@@ -487,7 +667,7 @@
      "kind": "Flohmarkt",
      "url": "https://www.hfm-frankfurt.de/flohmaerkte",
      "label": "Tickets & Infos",
-     "img": "5cac169029b098ad.jpg",
+     "img": null,
      "multi": false
     },
     {
@@ -506,6 +686,24 @@
      "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
      "label": "Tickets & Infos",
      "img": "dbe2fc18d2b07657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_c4570643ca",
+     "title": "SLPFNK x Tokonoma",
+     "when": "Sa 19.12.",
+     "time": "23:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 15 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/slpfnk-x-tokonoma/250370",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
      "multi": false
     },
     {
