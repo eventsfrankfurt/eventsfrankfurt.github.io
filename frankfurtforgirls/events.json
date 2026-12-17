@@ -1,124 +1,8 @@
 {
  "handle": "frankfurtforgirls",
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-16",
-    "2026-12-16"
-   ],
-   "items": [
-    {
-     "id": "evnt_mkvgclbmqm",
-     "title": "Mittwochabend",
-     "when": "Mi 16.12.",
-     "time": "19:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Festhalle Messe Frankfurt",
-     "price": "ab 29,50 €",
-     "kind": "",
-     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
-     "label": "Tickets & Infos",
-     "img": "49195aa43c7285fb.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_ws0dtvqj0r",
-     "title": "Ella & Louis Jazz Club im…",
-     "when": "Mi 16.12.",
-     "time": "19:30",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Holzhausenschlößchen",
-     "price": "ab 15 €",
-     "kind": "Jazz & Blues",
-     "url": "https://louco.app/events/ella-louis-jazz-club-im-holzhausenschlosschen-thomas-siffling-christmas-time-is-here-evnt_ws0dtvqj0r",
-     "label": "Tickets & Infos",
-     "img": "3d9d40f55bd94754.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_tfu240cjny",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu240cjny",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkvu5sgud7",
-     "title": "Jo van Nelsen",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 26,10 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/jo-van-nelsen-hesselbach-lesung-weihnachten-mit-den-hesselbachs-evnt_mkvu5sgud7",
-     "label": "Tickets & Infos",
-     "img": "b6e86d3988ae97c8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_c3bmohuf0a",
-     "title": "Forced Entertainment",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "ab 8 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
-     "label": "Tickets & Infos",
-     "img": "5b934c39efa8c1b6.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-17",
     "2026-12-17"
@@ -249,6 +133,86 @@
      "label": "Tickets & Infos",
      "img": "6e3a56facdcc77e3.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Do–Do",
+     "time": "10:40",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-18",
+    "2026-12-18"
+   ],
+   "items": [
+    {
+     "id": "evnt_4m2h0sb00w",
+     "title": "Das Mixtape",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 32 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/das-mixtape-evnt_4m2h0sb00w",
+     "label": "Tickets & Infos",
+     "img": "606fc8757d71705a.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_aum90kbun8",
+     "title": "HGich.T Live + Acid Aftershow",
+     "when": "Fr 18.12.",
+     "time": "21:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "DAS BETT",
+     "price": "ab 31,80 €",
+     "kind": "House & Electronic",
+     "url": "https://louco.app/events/hgicht-live-acid-aftershow-30-jahre-tour-evnt_aum90kbun8",
+     "label": "Tickets & Infos",
+     "img": "a3590c2502133019.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4878ed4fa9",
+     "title": "CIRCLE",
+     "when": "Fr 18.12.",
+     "time": "23:59",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/circle-45/253318",
+     "label": "Tickets & Infos",
+     "img": "81f89f98f768f036.jpg",
+     "multi": false
     }
    ]
   },
@@ -370,100 +334,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-16",
+    "2026-12-17",
     "2026-12-20"
    ],
    "items": [
-    {
-     "id": "evnt_mkvgclbmqm",
-     "title": "Mittwochabend",
-     "when": "Mi 16.12.",
-     "time": "19:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Festhalle Messe Frankfurt",
-     "price": "ab 29,50 €",
-     "kind": "",
-     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
-     "label": "Tickets & Infos",
-     "img": "49195aa43c7285fb.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_ws0dtvqj0r",
-     "title": "Ella & Louis Jazz Club im…",
-     "when": "Mi 16.12.",
-     "time": "19:30",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Holzhausenschlößchen",
-     "price": "ab 15 €",
-     "kind": "Jazz & Blues",
-     "url": "https://louco.app/events/ella-louis-jazz-club-im-holzhausenschlosschen-thomas-siffling-christmas-time-is-here-evnt_ws0dtvqj0r",
-     "label": "Tickets & Infos",
-     "img": "3d9d40f55bd94754.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_tfu240cjny",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu240cjny",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkvu5sgud7",
-     "title": "Jo van Nelsen",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 26,10 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/jo-van-nelsen-hesselbach-lesung-weihnachten-mit-den-hesselbachs-evnt_mkvu5sgud7",
-     "label": "Tickets & Infos",
-     "img": "b6e86d3988ae97c8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_c3bmohuf0a",
-     "title": "Forced Entertainment",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "ab 8 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
-     "label": "Tickets & Infos",
-     "img": "5b934c39efa8c1b6.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_ygygh1hsk3",
      "title": "XO ARMOR",
@@ -701,12 +575,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
+     "when": "Do–Do",
      "time": "10:40",
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "span": [
-      "2026-12-16",
-      "2026-12-16"
+      "2026-12-17",
+      "2026-12-17"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -720,100 +594,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-16",
+    "2026-12-17",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_mkvgclbmqm",
-     "title": "Mittwochabend",
-     "when": "Mi 16.12.",
-     "time": "19:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Festhalle Messe Frankfurt",
-     "price": "ab 29,50 €",
-     "kind": "",
-     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
-     "label": "Tickets & Infos",
-     "img": "49195aa43c7285fb.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_ws0dtvqj0r",
-     "title": "Ella & Louis Jazz Club im…",
-     "when": "Mi 16.12.",
-     "time": "19:30",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Holzhausenschlößchen",
-     "price": "ab 15 €",
-     "kind": "Jazz & Blues",
-     "url": "https://louco.app/events/ella-louis-jazz-club-im-holzhausenschlosschen-thomas-siffling-christmas-time-is-here-evnt_ws0dtvqj0r",
-     "label": "Tickets & Infos",
-     "img": "3d9d40f55bd94754.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_tfu240cjny",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu240cjny",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkvu5sgud7",
-     "title": "Jo van Nelsen",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 26,10 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/jo-van-nelsen-hesselbach-lesung-weihnachten-mit-den-hesselbachs-evnt_mkvu5sgud7",
-     "label": "Tickets & Infos",
-     "img": "b6e86d3988ae97c8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_c3bmohuf0a",
-     "title": "Forced Entertainment",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "ab 8 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
-     "label": "Tickets & Infos",
-     "img": "5b934c39efa8c1b6.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_ygygh1hsk3",
      "title": "XO ARMOR",
@@ -1051,12 +835,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
+     "when": "Do–Do",
      "time": "10:40",
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "span": [
-      "2026-12-16",
-      "2026-12-16"
+      "2026-12-17",
+      "2026-12-17"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",

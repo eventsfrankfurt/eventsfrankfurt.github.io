@@ -1,88 +1,8 @@
 {
  "handle": "events.frankfurt",
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-16",
-    "2026-12-16"
-   ],
-   "items": [
-    {
-     "id": "evnt_mkvgclbmqm",
-     "title": "Mittwochabend",
-     "when": "Mi 16.12.",
-     "time": "19:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Festhalle Messe Frankfurt",
-     "price": "ab 29,50 €",
-     "kind": "",
-     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
-     "label": "Tickets & Infos",
-     "img": "49195aa43c7285fb.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a889115d06",
-     "title": "INNA – Echoes",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 199,90 €",
-     "kind": "Konzert",
-     "url": "https://zoomfrankfurt.com/programm/inna-26-12",
-     "label": "Tickets & Infos",
-     "img": "e5e7ef6b6537f4b4.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkw4100ywl",
-     "title": "Fussball 2000 live",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 33,15 €",
-     "kind": "Party",
-     "url": "https://louco.app/events/fussball-2000-live-weihnachtsstimmung-jahresruckblick-2026-live-in-der-batschkapp-evnt_mkw4100ywl",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-17",
     "2026-12-17"
@@ -177,6 +97,68 @@
      "label": "Tickets & Infos",
      "img": "6e3a56facdcc77e3.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Do–Do",
+     "time": "10:40",
+     "date": "2026-12-17",
+     "span": [
+      "2026-12-17",
+      "2026-12-17"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-18",
+    "2026-12-18"
+   ],
+   "items": [
+    {
+     "id": "ext_52add5d129",
+     "title": "Candlelight: Weihnachtsfilm-Musik",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 34 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mkycx9rk94",
+     "title": "Alex im Westerland – 17 Jahre",
+     "when": "Fr 18.12.",
+     "time": "19:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 29,85 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/alex-im-westerland-17-jahre-alex-im-westerland-special-guests-fries-against-tribute-to-rise-against-roach-resort-tribute-to-papa-roach-evnt_mkycx9rk94",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
     }
    ]
   },
@@ -262,64 +244,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-16",
+    "2026-12-17",
     "2026-12-20"
    ],
    "items": [
-    {
-     "id": "evnt_mkvgclbmqm",
-     "title": "Mittwochabend",
-     "when": "Mi 16.12.",
-     "time": "19:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Festhalle Messe Frankfurt",
-     "price": "ab 29,50 €",
-     "kind": "",
-     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
-     "label": "Tickets & Infos",
-     "img": "49195aa43c7285fb.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a889115d06",
-     "title": "INNA – Echoes",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 199,90 €",
-     "kind": "Konzert",
-     "url": "https://zoomfrankfurt.com/programm/inna-26-12",
-     "label": "Tickets & Infos",
-     "img": "e5e7ef6b6537f4b4.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkw4100ywl",
-     "title": "Fussball 2000 live",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 33,15 €",
-     "kind": "Party",
-     "url": "https://louco.app/events/fussball-2000-live-weihnachtsstimmung-jahresruckblick-2026-live-in-der-batschkapp-evnt_mkw4100ywl",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
     {
      "id": "ext_3267afcb1b",
      "title": "Candlelight: Das Beste der 80er",
@@ -485,12 +413,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
+     "when": "Do–Do",
      "time": "10:40",
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "span": [
-      "2026-12-16",
-      "2026-12-16"
+      "2026-12-17",
+      "2026-12-17"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -504,64 +432,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-16",
+    "2026-12-17",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_mkvgclbmqm",
-     "title": "Mittwochabend",
-     "when": "Mi 16.12.",
-     "time": "19:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Festhalle Messe Frankfurt",
-     "price": "ab 29,50 €",
-     "kind": "",
-     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
-     "label": "Tickets & Infos",
-     "img": "49195aa43c7285fb.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a889115d06",
-     "title": "INNA – Echoes",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 199,90 €",
-     "kind": "Konzert",
-     "url": "https://zoomfrankfurt.com/programm/inna-26-12",
-     "label": "Tickets & Infos",
-     "img": "e5e7ef6b6537f4b4.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkw4100ywl",
-     "title": "Fussball 2000 live",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 33,15 €",
-     "kind": "Party",
-     "url": "https://louco.app/events/fussball-2000-live-weihnachtsstimmung-jahresruckblick-2026-live-in-der-batschkapp-evnt_mkw4100ywl",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
     {
      "id": "ext_3267afcb1b",
      "title": "Candlelight: Das Beste der 80er",
@@ -727,12 +601,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
+     "when": "Do–Do",
      "time": "10:40",
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "span": [
-      "2026-12-16",
-      "2026-12-16"
+      "2026-12-17",
+      "2026-12-17"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",

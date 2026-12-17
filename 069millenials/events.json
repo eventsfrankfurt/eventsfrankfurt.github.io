@@ -1,124 +1,8 @@
 {
  "handle": "069millenials",
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-16",
-    "2026-12-16"
-   ],
-   "items": [
-    {
-     "id": "evnt_mkvgclbmqm",
-     "title": "Mittwochabend",
-     "when": "Mi 16.12.",
-     "time": "19:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Festhalle Messe Frankfurt",
-     "price": "ab 29,50 €",
-     "kind": "",
-     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
-     "label": "Tickets & Infos",
-     "img": "49195aa43c7285fb.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_tfu240cjny",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu240cjny",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a889115d06",
-     "title": "INNA – Echoes",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 199,90 €",
-     "kind": "Konzert",
-     "url": "https://zoomfrankfurt.com/programm/inna-26-12",
-     "label": "Tickets & Infos",
-     "img": "e5e7ef6b6537f4b4.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_c3bmohuf0a",
-     "title": "Forced Entertainment",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "ab 8 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
-     "label": "Tickets & Infos",
-     "img": "5b934c39efa8c1b6.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkvu5sgud7",
-     "title": "Jo van Nelsen",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 26,10 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/jo-van-nelsen-hesselbach-lesung-weihnachten-mit-den-hesselbachs-evnt_mkvu5sgud7",
-     "label": "Tickets & Infos",
-     "img": "b6e86d3988ae97c8.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-17",
     "2026-12-17"
@@ -158,6 +42,32 @@
      "url": "https://louco.app/events/slam-in-der-brotfabrik-evnt_mkx1khjwqh",
      "label": "Tickets & Infos",
      "img": "42fd6247b4343e18.jpg",
+     "multi": false
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-18",
+    "2026-12-18"
+   ],
+   "items": [
+    {
+     "id": "ext_4878ed4fa9",
+     "title": "CIRCLE",
+     "when": "Fr 18.12.",
+     "time": "23:59",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/circle-45/253318",
+     "label": "Tickets & Infos",
+     "img": "81f89f98f768f036.jpg",
      "multi": false
     }
    ]
@@ -244,100 +154,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-16",
+    "2026-12-17",
     "2026-12-20"
    ],
    "items": [
-    {
-     "id": "evnt_mkvgclbmqm",
-     "title": "Mittwochabend",
-     "when": "Mi 16.12.",
-     "time": "19:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Festhalle Messe Frankfurt",
-     "price": "ab 29,50 €",
-     "kind": "",
-     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
-     "label": "Tickets & Infos",
-     "img": "49195aa43c7285fb.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_tfu240cjny",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu240cjny",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a889115d06",
-     "title": "INNA – Echoes",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 199,90 €",
-     "kind": "Konzert",
-     "url": "https://zoomfrankfurt.com/programm/inna-26-12",
-     "label": "Tickets & Infos",
-     "img": "e5e7ef6b6537f4b4.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_c3bmohuf0a",
-     "title": "Forced Entertainment",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "ab 8 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
-     "label": "Tickets & Infos",
-     "img": "5b934c39efa8c1b6.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkvu5sgud7",
-     "title": "Jo van Nelsen",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 26,10 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/jo-van-nelsen-hesselbach-lesung-weihnachten-mit-den-hesselbachs-evnt_mkvu5sgud7",
-     "label": "Tickets & Infos",
-     "img": "b6e86d3988ae97c8.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_ws0po3a7is",
      "title": "Ella & Louis Jazz Club im…",
@@ -445,123 +265,15 @@
      "label": "Tickets & Infos",
      "img": "52c8c5661ef1cd4a.jpg",
      "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
     }
    ]
   },
   "monat": {
    "range": [
-    "2026-12-16",
+    "2026-12-17",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_mkvgclbmqm",
-     "title": "Mittwochabend",
-     "when": "Mi 16.12.",
-     "time": "19:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Festhalle Messe Frankfurt",
-     "price": "ab 29,50 €",
-     "kind": "",
-     "url": "https://louco.app/events/mittwochabend-der-grosse-festhallen-show-abend-prasentiert-von-dreamede-evnt_mkvgclbmqm",
-     "label": "Tickets & Infos",
-     "img": "49195aa43c7285fb.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_tfu240cjny",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu240cjny",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a889115d06",
-     "title": "INNA – Echoes",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 199,90 €",
-     "kind": "Konzert",
-     "url": "https://zoomfrankfurt.com/programm/inna-26-12",
-     "label": "Tickets & Infos",
-     "img": "e5e7ef6b6537f4b4.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_c3bmohuf0a",
-     "title": "Forced Entertainment",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "ab 8 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/forced-entertainment-everything-must-go-evnt_c3bmohuf0a",
-     "label": "Tickets & Infos",
-     "img": "5b934c39efa8c1b6.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mkvu5sgud7",
-     "title": "Jo van Nelsen",
-     "when": "Mi 16.12.",
-     "time": "20:00",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Kabarett Die Käs",
-     "price": "ab 26,10 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/jo-van-nelsen-hesselbach-lesung-weihnachten-mit-den-hesselbachs-evnt_mkvu5sgud7",
-     "label": "Tickets & Infos",
-     "img": "b6e86d3988ae97c8.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_ws0po3a7is",
      "title": "Ella & Louis Jazz Club im…",
@@ -669,24 +381,6 @@
      "label": "Tickets & Infos",
      "img": "52c8c5661ef1cd4a.jpg",
      "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-16",
-     "span": [
-      "2026-12-16",
-      "2026-12-16"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
     }
    ]
   }
