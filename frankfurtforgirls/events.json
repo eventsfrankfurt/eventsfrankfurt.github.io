@@ -161,6 +161,24 @@
    ],
    "items": [
     {
+     "id": "evnt_sl1nzfhz9a",
+     "title": "Zauberdufft und Wonnegraus",
+     "when": "Fr 18.12.",
+     "time": "19:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl1nzfhz9a",
+     "label": "Tickets & Infos",
+     "img": "7f28f060354258cd.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_4m2h0sb00w",
      "title": "Das Mixtape",
      "when": "Fr 18.12.",
@@ -176,6 +194,24 @@
      "url": "https://louco.app/events/das-mixtape-evnt_4m2h0sb00w",
      "label": "Tickets & Infos",
      "img": "606fc8757d71705a.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_vl0txivvtx",
+     "title": "Die Acht Frauen",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 25,40 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/die-acht-frauen-eine-musikalische-kriminalkomodie-evnt_vl0txivvtx",
+     "label": "Tickets & Infos",
+     "img": "35ac9a14fdb4e902.jpg",
      "multi": false
     },
     {
@@ -223,6 +259,24 @@
    ],
    "items": [
     {
+     "id": "evnt_sl1nzfhz9a",
+     "title": "Zauberdufft und Wonnegraus",
+     "when": "Fr 18.12.",
+     "time": "19:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl1nzfhz9a",
+     "label": "Tickets & Infos",
+     "img": "7f28f060354258cd.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_4m2h0sb00w",
      "title": "Das Mixtape",
      "when": "Fr 18.12.",
@@ -238,6 +292,24 @@
      "url": "https://louco.app/events/das-mixtape-evnt_4m2h0sb00w",
      "label": "Tickets & Infos",
      "img": "606fc8757d71705a.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_vl0txivvtx",
+     "title": "Die Acht Frauen",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 25,40 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/die-acht-frauen-eine-musikalische-kriminalkomodie-evnt_vl0txivvtx",
+     "label": "Tickets & Infos",
+     "img": "35ac9a14fdb4e902.jpg",
      "multi": false
     },
     {
@@ -328,6 +400,42 @@
      "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
      "label": "Tickets & Infos",
      "img": "2edf12201dadf39b.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_c4570643ca",
+     "title": "SLPFNK x Tokonoma",
+     "when": "Sa 19.12.",
+     "time": "23:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 15 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/slpfnk-x-tokonoma/250370",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ml2ivlyshc",
+     "title": "ERDMÖBEL - Weihnachtstour 2026",
+     "when": "So 20.12.",
+     "time": "20:00",
+     "date": "2026-12-20",
+     "span": [
+      "2026-12-20",
+      "2026-12-20"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 34,40 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/erdmobel-weihnachtstour-2026-evnt_ml2ivlyshc",
+     "label": "Tickets & Infos",
+     "img": "5a7f06eb78ed0bd9.jpg",
      "multi": false
     }
    ]
@@ -465,6 +573,24 @@
      "multi": false
     },
     {
+     "id": "evnt_sl1nzfhz9a",
+     "title": "Zauberdufft und Wonnegraus",
+     "when": "Fr 18.12.",
+     "time": "19:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl1nzfhz9a",
+     "label": "Tickets & Infos",
+     "img": "7f28f060354258cd.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_4m2h0sb00w",
      "title": "Das Mixtape",
      "when": "Fr 18.12.",
@@ -480,6 +606,24 @@
      "url": "https://louco.app/events/das-mixtape-evnt_4m2h0sb00w",
      "label": "Tickets & Infos",
      "img": "606fc8757d71705a.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_vl0txivvtx",
+     "title": "Die Acht Frauen",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 25,40 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/die-acht-frauen-eine-musikalische-kriminalkomodie-evnt_vl0txivvtx",
+     "label": "Tickets & Infos",
+     "img": "35ac9a14fdb4e902.jpg",
      "multi": false
     },
     {
@@ -570,6 +714,42 @@
      "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
      "label": "Tickets & Infos",
      "img": "2edf12201dadf39b.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_c4570643ca",
+     "title": "SLPFNK x Tokonoma",
+     "when": "Sa 19.12.",
+     "time": "23:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 15 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/slpfnk-x-tokonoma/250370",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ml2ivlyshc",
+     "title": "ERDMÖBEL - Weihnachtstour 2026",
+     "when": "So 20.12.",
+     "time": "20:00",
+     "date": "2026-12-20",
+     "span": [
+      "2026-12-20",
+      "2026-12-20"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 34,40 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/erdmobel-weihnachtstour-2026-evnt_ml2ivlyshc",
+     "label": "Tickets & Infos",
+     "img": "5a7f06eb78ed0bd9.jpg",
      "multi": false
     },
     {
@@ -725,6 +905,24 @@
      "multi": false
     },
     {
+     "id": "evnt_sl1nzfhz9a",
+     "title": "Zauberdufft und Wonnegraus",
+     "when": "Fr 18.12.",
+     "time": "19:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl1nzfhz9a",
+     "label": "Tickets & Infos",
+     "img": "7f28f060354258cd.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_4m2h0sb00w",
      "title": "Das Mixtape",
      "when": "Fr 18.12.",
@@ -740,6 +938,24 @@
      "url": "https://louco.app/events/das-mixtape-evnt_4m2h0sb00w",
      "label": "Tickets & Infos",
      "img": "606fc8757d71705a.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_vl0txivvtx",
+     "title": "Die Acht Frauen",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 25,40 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/die-acht-frauen-eine-musikalische-kriminalkomodie-evnt_vl0txivvtx",
+     "label": "Tickets & Infos",
+     "img": "35ac9a14fdb4e902.jpg",
      "multi": false
     },
     {
@@ -830,6 +1046,42 @@
      "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
      "label": "Tickets & Infos",
      "img": "2edf12201dadf39b.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_c4570643ca",
+     "title": "SLPFNK x Tokonoma",
+     "when": "Sa 19.12.",
+     "time": "23:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 15 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/slpfnk-x-tokonoma/250370",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ml2ivlyshc",
+     "title": "ERDMÖBEL - Weihnachtstour 2026",
+     "when": "So 20.12.",
+     "time": "20:00",
+     "date": "2026-12-20",
+     "span": [
+      "2026-12-20",
+      "2026-12-20"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 34,40 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/erdmobel-weihnachtstour-2026-evnt_ml2ivlyshc",
+     "label": "Tickets & Infos",
+     "img": "5a7f06eb78ed0bd9.jpg",
      "multi": false
     },
     {
