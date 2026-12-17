@@ -107,6 +107,24 @@
    ],
    "items": [
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_gqyy6b4md4",
      "title": "The Horst Sessions #89",
      "when": "Fr 18.12.",
@@ -140,6 +158,60 @@
      "url": "https://louco.app/events/soil-neuer-boden-fur-den-neosoul-presented-by-ni-ka-jona-heckmann-the-music-of-robert-glasper-evnt_xnxgsk5fku",
      "label": "Tickets & Infos",
      "img": "9a903194a86f8a81.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4462ffe6d7",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885063657",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_9be4bd27ce",
+     "title": "ICY – Hip-Hop & Trap im Gibson",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "GIBSON Club",
+     "price": "ab 15 €",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/icy-1/",
+     "label": "Tickets & Infos",
+     "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7733787b85",
+     "title": "Das Electro Swing Ding",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Ponyhof Club",
+     "price": "ab 12 €",
+     "kind": "Party",
+     "url": "https://ponyhof-club.de/events/electroswing/",
+     "label": "Tickets & Infos",
+     "img": "ed888ba41b0e6f32.jpg",
      "multi": false
     },
     {
@@ -169,6 +241,24 @@
    ],
    "items": [
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_gqyy6b4md4",
      "title": "The Horst Sessions #89",
      "when": "Fr 18.12.",
@@ -202,6 +292,60 @@
      "url": "https://louco.app/events/soil-neuer-boden-fur-den-neosoul-presented-by-ni-ka-jona-heckmann-the-music-of-robert-glasper-evnt_xnxgsk5fku",
      "label": "Tickets & Infos",
      "img": "9a903194a86f8a81.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4462ffe6d7",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885063657",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_9be4bd27ce",
+     "title": "ICY – Hip-Hop & Trap im Gibson",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "GIBSON Club",
+     "price": "ab 15 €",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/icy-1/",
+     "label": "Tickets & Infos",
+     "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7733787b85",
+     "title": "Das Electro Swing Ding",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Ponyhof Club",
+     "price": "ab 12 €",
+     "kind": "Party",
+     "url": "https://ponyhof-club.de/events/electroswing/",
+     "label": "Tickets & Infos",
+     "img": "ed888ba41b0e6f32.jpg",
      "multi": false
     },
     {
@@ -375,6 +519,24 @@
      "multi": false
     },
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_gqyy6b4md4",
      "title": "The Horst Sessions #89",
      "when": "Fr 18.12.",
@@ -408,6 +570,60 @@
      "url": "https://louco.app/events/soil-neuer-boden-fur-den-neosoul-presented-by-ni-ka-jona-heckmann-the-music-of-robert-glasper-evnt_xnxgsk5fku",
      "label": "Tickets & Infos",
      "img": "9a903194a86f8a81.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4462ffe6d7",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885063657",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_9be4bd27ce",
+     "title": "ICY – Hip-Hop & Trap im Gibson",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "GIBSON Club",
+     "price": "ab 15 €",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/icy-1/",
+     "label": "Tickets & Infos",
+     "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7733787b85",
+     "title": "Das Electro Swing Ding",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Ponyhof Club",
+     "price": "ab 12 €",
+     "kind": "Party",
+     "url": "https://ponyhof-club.de/events/electroswing/",
+     "label": "Tickets & Infos",
+     "img": "ed888ba41b0e6f32.jpg",
      "multi": false
     },
     {
@@ -599,6 +815,24 @@
      "multi": false
     },
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_gqyy6b4md4",
      "title": "The Horst Sessions #89",
      "when": "Fr 18.12.",
@@ -632,6 +866,60 @@
      "url": "https://louco.app/events/soil-neuer-boden-fur-den-neosoul-presented-by-ni-ka-jona-heckmann-the-music-of-robert-glasper-evnt_xnxgsk5fku",
      "label": "Tickets & Infos",
      "img": "9a903194a86f8a81.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4462ffe6d7",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885063657",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_9be4bd27ce",
+     "title": "ICY – Hip-Hop & Trap im Gibson",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "GIBSON Club",
+     "price": "ab 15 €",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/icy-1/",
+     "label": "Tickets & Infos",
+     "img": "1cdaa81aa582ce48.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7733787b85",
+     "title": "Das Electro Swing Ding",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Ponyhof Club",
+     "price": "ab 12 €",
+     "kind": "Party",
+     "url": "https://ponyhof-club.de/events/electroswing/",
+     "label": "Tickets & Infos",
+     "img": "ed888ba41b0e6f32.jpg",
      "multi": false
     },
     {

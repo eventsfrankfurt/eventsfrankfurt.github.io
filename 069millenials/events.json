@@ -143,6 +143,24 @@
    ],
    "items": [
     {
+     "id": "ext_52add5d129",
+     "title": "Candlelight",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 39,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mkycx9rk94",
      "title": "ALEX IM WESTERLAND",
      "when": "Fr 18.12.",
@@ -179,6 +197,24 @@
      "multi": false
     },
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_aum90kbun8",
      "title": "HGich.T Live + Acid Aftershow",
      "when": "Fr 18.12.",
@@ -194,6 +230,24 @@
      "url": "https://louco.app/events/hgicht-live-acid-aftershow-30-jahre-tour-evnt_aum90kbun8",
      "label": "Tickets & Infos",
      "img": "a3590c2502133019.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7733787b85",
+     "title": "Das Electro Swing Ding",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Ponyhof Club",
+     "price": "ab 12 €",
+     "kind": "Party",
+     "url": "https://ponyhof-club.de/events/electroswing/",
+     "label": "Tickets & Infos",
+     "img": "ed888ba41b0e6f32.jpg",
      "multi": false
     },
     {
@@ -223,6 +277,24 @@
    ],
    "items": [
     {
+     "id": "ext_52add5d129",
+     "title": "Candlelight",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 39,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mkycx9rk94",
      "title": "ALEX IM WESTERLAND",
      "when": "Fr 18.12.",
@@ -259,6 +331,24 @@
      "multi": false
     },
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_aum90kbun8",
      "title": "HGich.T Live + Acid Aftershow",
      "when": "Fr 18.12.",
@@ -274,6 +364,24 @@
      "url": "https://louco.app/events/hgicht-live-acid-aftershow-30-jahre-tour-evnt_aum90kbun8",
      "label": "Tickets & Infos",
      "img": "a3590c2502133019.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7733787b85",
+     "title": "Das Electro Swing Ding",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Ponyhof Club",
+     "price": "ab 12 €",
+     "kind": "Party",
+     "url": "https://ponyhof-club.de/events/electroswing/",
+     "label": "Tickets & Infos",
+     "img": "ed888ba41b0e6f32.jpg",
      "multi": false
     },
     {
@@ -501,6 +609,24 @@
      "multi": false
     },
     {
+     "id": "ext_52add5d129",
+     "title": "Candlelight",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 39,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mkycx9rk94",
      "title": "ALEX IM WESTERLAND",
      "when": "Fr 18.12.",
@@ -537,6 +663,24 @@
      "multi": false
     },
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_aum90kbun8",
      "title": "HGich.T Live + Acid Aftershow",
      "when": "Fr 18.12.",
@@ -552,6 +696,24 @@
      "url": "https://louco.app/events/hgicht-live-acid-aftershow-30-jahre-tour-evnt_aum90kbun8",
      "label": "Tickets & Infos",
      "img": "a3590c2502133019.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7733787b85",
+     "title": "Das Electro Swing Ding",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Ponyhof Club",
+     "price": "ab 12 €",
+     "kind": "Party",
+     "url": "https://ponyhof-club.de/events/electroswing/",
+     "label": "Tickets & Infos",
+     "img": "ed888ba41b0e6f32.jpg",
      "multi": false
     },
     {
@@ -797,6 +959,24 @@
      "multi": false
     },
     {
+     "id": "ext_52add5d129",
+     "title": "Candlelight",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 39,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mkycx9rk94",
      "title": "ALEX IM WESTERLAND",
      "when": "Fr 18.12.",
@@ -833,6 +1013,24 @@
      "multi": false
     },
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_aum90kbun8",
      "title": "HGich.T Live + Acid Aftershow",
      "when": "Fr 18.12.",
@@ -848,6 +1046,24 @@
      "url": "https://louco.app/events/hgicht-live-acid-aftershow-30-jahre-tour-evnt_aum90kbun8",
      "label": "Tickets & Infos",
      "img": "a3590c2502133019.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7733787b85",
+     "title": "Das Electro Swing Ding",
+     "when": "Fr 18.12.",
+     "time": "23:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Ponyhof Club",
+     "price": "ab 12 €",
+     "kind": "Party",
+     "url": "https://ponyhof-club.de/events/electroswing/",
+     "label": "Tickets & Infos",
+     "img": "ed888ba41b0e6f32.jpg",
      "multi": false
     },
     {

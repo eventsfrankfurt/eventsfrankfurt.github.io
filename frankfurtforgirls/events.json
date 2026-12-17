@@ -161,6 +161,24 @@
    ],
    "items": [
     {
+     "id": "ext_52add5d129",
+     "title": "Candlelight",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 39,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_sl1nzfhz9a",
      "title": "Zauberdufft und Wonnegraus",
      "when": "Fr 18.12.",
@@ -197,6 +215,24 @@
      "multi": false
     },
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_vl0txivvtx",
      "title": "Die Acht Frauen",
      "when": "Fr 18.12.",
@@ -212,6 +248,24 @@
      "url": "https://louco.app/events/die-acht-frauen-eine-musikalische-kriminalkomodie-evnt_vl0txivvtx",
      "label": "Tickets & Infos",
      "img": "35ac9a14fdb4e902.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4462ffe6d7",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885063657",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
      "multi": false
     },
     {
@@ -259,6 +313,24 @@
    ],
    "items": [
     {
+     "id": "ext_52add5d129",
+     "title": "Candlelight",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 39,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_sl1nzfhz9a",
      "title": "Zauberdufft und Wonnegraus",
      "when": "Fr 18.12.",
@@ -295,6 +367,24 @@
      "multi": false
     },
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_vl0txivvtx",
      "title": "Die Acht Frauen",
      "when": "Fr 18.12.",
@@ -310,6 +400,24 @@
      "url": "https://louco.app/events/die-acht-frauen-eine-musikalische-kriminalkomodie-evnt_vl0txivvtx",
      "label": "Tickets & Infos",
      "img": "35ac9a14fdb4e902.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4462ffe6d7",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885063657",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
      "multi": false
     },
     {
@@ -573,6 +681,24 @@
      "multi": false
     },
     {
+     "id": "ext_52add5d129",
+     "title": "Candlelight",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 39,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_sl1nzfhz9a",
      "title": "Zauberdufft und Wonnegraus",
      "when": "Fr 18.12.",
@@ -609,6 +735,24 @@
      "multi": false
     },
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_vl0txivvtx",
      "title": "Die Acht Frauen",
      "when": "Fr 18.12.",
@@ -624,6 +768,24 @@
      "url": "https://louco.app/events/die-acht-frauen-eine-musikalische-kriminalkomodie-evnt_vl0txivvtx",
      "label": "Tickets & Infos",
      "img": "35ac9a14fdb4e902.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4462ffe6d7",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885063657",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
      "multi": false
     },
     {
@@ -905,6 +1067,24 @@
      "multi": false
     },
     {
+     "id": "ext_52add5d129",
+     "title": "Candlelight",
+     "when": "Fr 18.12.",
+     "time": "17:45",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Literaturhaus Frankfurt",
+     "price": "ab 39,50 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/627887",
+     "label": "Tickets & Infos",
+     "img": "4989691e10790b17.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_sl1nzfhz9a",
      "title": "Zauberdufft und Wonnegraus",
      "when": "Fr 18.12.",
@@ -941,6 +1121,24 @@
      "multi": false
     },
     {
+     "id": "ext_14277f5fd3",
+     "title": "WESTEND COMEDY – English Stand-up",
+     "when": "Fr 18.12.",
+     "time": "20:00",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Adina Westend",
+     "price": "ab 9,99 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/westend-comedy-english-stand-up-comedy-tickets-2002639754415",
+     "label": "Tickets & Infos",
+     "img": "7ce9075a82867029.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_vl0txivvtx",
      "title": "Die Acht Frauen",
      "when": "Fr 18.12.",
@@ -956,6 +1154,24 @@
      "url": "https://louco.app/events/die-acht-frauen-eine-musikalische-kriminalkomodie-evnt_vl0txivvtx",
      "label": "Tickets & Infos",
      "img": "35ac9a14fdb4e902.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_4462ffe6d7",
+     "title": "COMEDY KITCHEN – Comedy Open Mic",
+     "when": "Fr 18.12.",
+     "time": "20:30",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Francis",
+     "price": "ab 11,83 €",
+     "kind": "Comedy",
+     "url": "https://www.eventbrite.de/e/comedy-kitchen-deutsches-comedy-open-mic-im-francis-ffm-tickets-1984885063657",
+     "label": "Tickets & Infos",
+     "img": "60f8dceeab79b596.jpg",
      "multi": false
     },
     {
