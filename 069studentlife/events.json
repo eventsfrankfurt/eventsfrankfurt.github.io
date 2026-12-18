@@ -1,106 +1,8 @@
 {
  "handle": "069studentlife",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-17",
-    "2026-12-17"
-   ],
-   "items": [
-    {
-     "id": "evnt_mkx1khjwqh",
-     "title": "SLAM IN DER BROTFABRIK",
-     "when": "Do 17.12.",
-     "time": "20:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 12 €",
-     "kind": "Slam",
-     "url": "https://louco.app/events/slam-in-der-brotfabrik-evnt_mkx1khjwqh",
-     "label": "Tickets & Infos",
-     "img": "42fd6247b4343e18.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b8ozq1fg1p",
-     "title": "Wennnichtjetztwanndann Best-of",
-     "when": "Do 17.12.",
-     "time": "20:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8ozq1fg1p",
-     "label": "Tickets & Infos",
-     "img": "ce7d96bdc4775d05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a486884af6",
-     "title": "Urban Club Band",
-     "when": "Do 17.12.",
-     "time": "21:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "GIBSON Club",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://gibson-club.de/events/urban-club-band-5/",
-     "label": "Tickets & Infos",
-     "img": "1cdaa81aa582ce48.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_69d663f47f",
-     "title": "OOPS NIGHT – Karaoke",
-     "when": "Do 17.12.",
-     "time": "22:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "Elferclub",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://www.elferclub.de/events/a3316b8e-2b7e-412c-8063-710efad6b92e",
-     "label": "Tickets & Infos",
-     "img": "6e3a56facdcc77e3.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Do–Do",
-     "time": "10:40",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-18",
     "2026-12-18"
@@ -230,6 +132,86 @@
      "url": "https://xceed.me/en/frankfurt/event/circle-45/253318",
      "label": "Tickets & Infos",
      "img": "81f89f98f768f036.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Fr–Fr",
+     "time": "10:40",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-19",
+    "2026-12-19"
+   ],
+   "items": [
+    {
+     "id": "ext_cac0b3a92c",
+     "title": "Flohmarkt am Osthafen",
+     "when": "Sa 19.12.",
+     "time": "09:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Lindleystraße",
+     "price": "Eintritt frei",
+     "kind": "Flohmarkt",
+     "url": "https://www.hfm-frankfurt.de/flohmaerkte",
+     "label": "Tickets & Infos",
+     "img": "5cac169029b098ad.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_04f4057ed8",
+     "title": "Settka's Tanzclub",
+     "when": "Sa 19.12.",
+     "time": "21:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 10 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/settkas-tanzclub-frankfurt-nachtleben-2026-12-19-210000",
+     "label": "Tickets & Infos",
+     "img": "dbe2fc18d2b07657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_c4570643ca",
+     "title": "SLPFNK x Tokonoma",
+     "when": "Sa 19.12.",
+     "time": "23:00",
+     "date": "2026-12-19",
+     "span": [
+      "2026-12-19",
+      "2026-12-19"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 15 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/slpfnk-x-tokonoma/250370",
+     "label": "Tickets & Infos",
+     "img": "8c65028fd7515e48.jpg",
      "multi": false
     }
    ]
@@ -381,7 +363,7 @@
      "kind": "Flohmarkt",
      "url": "https://www.hfm-frankfurt.de/flohmaerkte",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "5cac169029b098ad.jpg",
      "multi": false
     },
     {
@@ -437,87 +419,33 @@
      "label": "Tickets & Infos",
      "img": "122f89afd7ce8e46.jpg",
      "multi": false
+    },
+    {
+     "id": "evnt_nuyw984bxo",
+     "title": "CityAlm Rooftop-Weihnachtsmarkt",
+     "when": "Fr–Fr",
+     "time": "10:40",
+     "date": "2026-12-18",
+     "span": [
+      "2026-12-18",
+      "2026-12-18"
+     ],
+     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
+     "price": "Eintritt frei",
+     "kind": "Weihnachtsmarkt",
+     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
+     "label": "Tickets & Infos",
+     "img": "54330839633b1e64.jpg",
+     "multi": true
     }
    ]
   },
   "woche": {
    "range": [
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-20"
    ],
    "items": [
-    {
-     "id": "evnt_mkx1khjwqh",
-     "title": "SLAM IN DER BROTFABRIK",
-     "when": "Do 17.12.",
-     "time": "20:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 12 €",
-     "kind": "Slam",
-     "url": "https://louco.app/events/slam-in-der-brotfabrik-evnt_mkx1khjwqh",
-     "label": "Tickets & Infos",
-     "img": "42fd6247b4343e18.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b8ozq1fg1p",
-     "title": "Wennnichtjetztwanndann Best-of",
-     "when": "Do 17.12.",
-     "time": "20:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8ozq1fg1p",
-     "label": "Tickets & Infos",
-     "img": "ce7d96bdc4775d05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a486884af6",
-     "title": "Urban Club Band",
-     "when": "Do 17.12.",
-     "time": "21:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "GIBSON Club",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://gibson-club.de/events/urban-club-band-5/",
-     "label": "Tickets & Infos",
-     "img": "1cdaa81aa582ce48.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_69d663f47f",
-     "title": "OOPS NIGHT – Karaoke",
-     "when": "Do 17.12.",
-     "time": "22:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "Elferclub",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://www.elferclub.de/events/a3316b8e-2b7e-412c-8063-710efad6b92e",
-     "label": "Tickets & Infos",
-     "img": "6e3a56facdcc77e3.jpg",
-     "multi": false
-    },
     {
      "id": "ext_14277f5fd3",
      "title": "WESTEND COMEDY – English Stand-up",
@@ -659,7 +587,7 @@
      "kind": "Flohmarkt",
      "url": "https://www.hfm-frankfurt.de/flohmaerkte",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "5cac169029b098ad.jpg",
      "multi": false
     },
     {
@@ -719,12 +647,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Do–Do",
+     "when": "Fr–Fr",
      "time": "10:40",
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "span": [
-      "2026-12-17",
-      "2026-12-17"
+      "2026-12-18",
+      "2026-12-18"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
@@ -738,82 +666,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_mkx1khjwqh",
-     "title": "SLAM IN DER BROTFABRIK",
-     "when": "Do 17.12.",
-     "time": "20:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 12 €",
-     "kind": "Slam",
-     "url": "https://louco.app/events/slam-in-der-brotfabrik-evnt_mkx1khjwqh",
-     "label": "Tickets & Infos",
-     "img": "42fd6247b4343e18.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b8ozq1fg1p",
-     "title": "Wennnichtjetztwanndann Best-of",
-     "when": "Do 17.12.",
-     "time": "20:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/wennnichtjetztwanndann-best-of-evnt_b8ozq1fg1p",
-     "label": "Tickets & Infos",
-     "img": "ce7d96bdc4775d05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a486884af6",
-     "title": "Urban Club Band",
-     "when": "Do 17.12.",
-     "time": "21:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "GIBSON Club",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://gibson-club.de/events/urban-club-band-5/",
-     "label": "Tickets & Infos",
-     "img": "1cdaa81aa582ce48.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_69d663f47f",
-     "title": "OOPS NIGHT – Karaoke",
-     "when": "Do 17.12.",
-     "time": "22:00",
-     "date": "2026-12-17",
-     "span": [
-      "2026-12-17",
-      "2026-12-17"
-     ],
-     "venue": "Elferclub",
-     "price": "Eintritt frei",
-     "kind": "Party",
-     "url": "https://www.elferclub.de/events/a3316b8e-2b7e-412c-8063-710efad6b92e",
-     "label": "Tickets & Infos",
-     "img": "6e3a56facdcc77e3.jpg",
-     "multi": false
-    },
     {
      "id": "ext_14277f5fd3",
      "title": "WESTEND COMEDY – English Stand-up",
@@ -955,7 +811,7 @@
      "kind": "Flohmarkt",
      "url": "https://www.hfm-frankfurt.de/flohmaerkte",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "5cac169029b098ad.jpg",
      "multi": false
     },
     {
@@ -1015,12 +871,12 @@
     {
      "id": "evnt_nuyw984bxo",
      "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Do–Do",
+     "when": "Fr–Fr",
      "time": "10:40",
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "span": [
-      "2026-12-17",
-      "2026-12-17"
+      "2026-12-18",
+      "2026-12-18"
      ],
      "venue": "Carl-Theodor-Reiffenstein-Platz 5",
      "price": "Eintritt frei",
