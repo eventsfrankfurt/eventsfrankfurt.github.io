@@ -1,34 +1,8 @@
 {
  "handle": "events.frankfurt",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-21",
-    "2026-12-21"
-   ],
-   "items": [
-    {
-     "id": "ext_142484ce3e",
-     "title": "Candlelight: Weihnachten",
-     "when": "Mo 21.12.",
-     "time": "20:30",
-     "date": "2026-12-21",
-     "span": [
-      "2026-12-21",
-      "2026-12-21"
-     ],
-     "venue": "Logenhaus zur Einigkeit",
-     "price": "ab 36 €",
-     "kind": "Konzert",
-     "url": "https://feverup.com/m/712095",
-     "label": "Tickets & Infos",
-     "img": "15ece10799d815ac.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-22",
     "2026-12-22"
@@ -50,6 +24,32 @@
      "url": "https://www.eventbrite.de/e/showtime-deutscher-comedy-cocktail-in-der-french-bento-bar-tickets-1978798157557",
      "label": "Tickets & Infos",
      "img": "57fa9658cc6f2f5c.jpg",
+     "multi": false
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-23",
+    "2026-12-23"
+   ],
+   "items": [
+    {
+     "id": "evnt_kno89vkri9",
+     "title": "Tan Taşçı – Europa Tour",
+     "when": "Mi 23.12.",
+     "time": "20:30",
+     "date": "2026-12-23",
+     "span": [
+      "2026-12-23",
+      "2026-12-23"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 70,25 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/europa-tour-tan-tasci-evnt_kno89vkri9",
+     "label": "Tickets & Infos",
+     "img": null,
      "multi": false
     }
    ]
@@ -136,28 +136,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-21",
+    "2026-12-22",
     "2026-12-27"
    ],
    "items": [
-    {
-     "id": "ext_142484ce3e",
-     "title": "Candlelight: Weihnachten",
-     "when": "Mo 21.12.",
-     "time": "20:30",
-     "date": "2026-12-21",
-     "span": [
-      "2026-12-21",
-      "2026-12-21"
-     ],
-     "venue": "Logenhaus zur Einigkeit",
-     "price": "ab 36 €",
-     "kind": "Konzert",
-     "url": "https://feverup.com/m/712095",
-     "label": "Tickets & Infos",
-     "img": "15ece10799d815ac.jpg",
-     "multi": false
-    },
     {
      "id": "ext_b54b4e423f",
      "title": "SHOWTIME! Deutscher Comedy Cocktail",
@@ -288,28 +270,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-21",
+    "2026-12-22",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "ext_142484ce3e",
-     "title": "Candlelight: Weihnachten",
-     "when": "Mo 21.12.",
-     "time": "20:30",
-     "date": "2026-12-21",
-     "span": [
-      "2026-12-21",
-      "2026-12-21"
-     ],
-     "venue": "Logenhaus zur Einigkeit",
-     "price": "ab 36 €",
-     "kind": "Konzert",
-     "url": "https://feverup.com/m/712095",
-     "label": "Tickets & Infos",
-     "img": "15ece10799d815ac.jpg",
-     "multi": false
-    },
     {
      "id": "ext_b54b4e423f",
      "title": "SHOWTIME! Deutscher Comedy Cocktail",

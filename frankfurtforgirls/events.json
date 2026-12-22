@@ -1,37 +1,18 @@
 {
  "handle": "frankfurtforgirls",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "categories": {
   "heute": {
    "range": [
-    "2026-12-21",
-    "2026-12-21"
+    "2026-12-22",
+    "2026-12-22"
    ],
-   "items": [
-    {
-     "id": "evnt_c3bqmi6b4e",
-     "title": "Wen Hui & Living Dance Studio",
-     "when": "Mo 21.12.",
-     "time": "20:00",
-     "date": "2026-12-21",
-     "span": [
-      "2026-12-21",
-      "2026-12-21"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "",
-     "kind": "Ballett & Tanz",
-     "url": "https://louco.app/events/wen-hui-living-dance-studio-wirus-evnt_c3bqmi6b4e",
-     "label": "Tickets & Infos",
-     "img": "23ce53cefcab19d4.jpg",
-     "multi": false
-    }
-   ]
+   "items": []
   },
   "morgen": {
    "range": [
-    "2026-12-22",
-    "2026-12-22"
+    "2026-12-23",
+    "2026-12-23"
    ],
    "items": []
   },
@@ -117,28 +98,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-21",
+    "2026-12-22",
     "2026-12-27"
    ],
    "items": [
-    {
-     "id": "evnt_c3bqmi6b4e",
-     "title": "Wen Hui & Living Dance Studio",
-     "when": "Mo 21.12.",
-     "time": "20:00",
-     "date": "2026-12-21",
-     "span": [
-      "2026-12-21",
-      "2026-12-21"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "",
-     "kind": "Ballett & Tanz",
-     "url": "https://louco.app/events/wen-hui-living-dance-studio-wirus-evnt_c3bqmi6b4e",
-     "label": "Tickets & Infos",
-     "img": "23ce53cefcab19d4.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_c7aod1b6bh",
      "title": "HOLY BALLROOM",
@@ -233,28 +196,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-21",
+    "2026-12-22",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_c3bqmi6b4e",
-     "title": "Wen Hui & Living Dance Studio",
-     "when": "Mo 21.12.",
-     "time": "20:00",
-     "date": "2026-12-21",
-     "span": [
-      "2026-12-21",
-      "2026-12-21"
-     ],
-     "venue": "Künstler*innenhaus Mousonturm",
-     "price": "",
-     "kind": "Ballett & Tanz",
-     "url": "https://louco.app/events/wen-hui-living-dance-studio-wirus-evnt_c3bqmi6b4e",
-     "label": "Tickets & Infos",
-     "img": "23ce53cefcab19d4.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_c7aod1b6bh",
      "title": "HOLY BALLROOM",
