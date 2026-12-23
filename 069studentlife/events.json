@@ -1,20 +1,39 @@
 {
  "handle": "069studentlife",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-22",
-    "2026-12-22"
-   ],
-   "items": []
-  },
-  "morgen": {
    "range": [
     "2026-12-23",
     "2026-12-23"
    ],
    "items": []
+  },
+  "morgen": {
+   "range": [
+    "2026-12-24",
+    "2026-12-24"
+   ],
+   "items": [
+    {
+     "id": "evnt_c7aod1b6bh",
+     "title": "HOLY BALLROOM",
+     "when": "Do 24.12.",
+     "time": "23:00",
+     "date": "2026-12-24",
+     "span": [
+      "2026-12-24",
+      "2026-12-24"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 18,80 €",
+     "kind": "Party",
+     "url": "https://louco.app/events/holy-ballroom-best-of-party-tunes-different-styles-evnt_c7aod1b6bh",
+     "label": "Tickets & Infos",
+     "img": "be760d63c6be1cf6.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
@@ -116,7 +135,7 @@
   },
   "woche": {
    "range": [
-    "2026-12-22",
+    "2026-12-23",
     "2026-12-27"
    ],
    "items": [
@@ -232,7 +251,7 @@
   },
   "monat": {
    "range": [
-    "2026-12-22",
+    "2026-12-23",
     "2026-12-31"
    ],
    "items": [
