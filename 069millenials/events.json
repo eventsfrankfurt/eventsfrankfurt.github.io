@@ -53,6 +53,42 @@
    ],
    "items": [
     {
+     "id": "evnt_tfu241hpt0",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Fr 25.12.",
+     "time": "20:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_72897dcb1c",
      "title": "BRAVE x Rambazamba",
      "when": "Fr 25.12.",
@@ -96,6 +132,42 @@
     "2026-12-27"
    ],
    "items": [
+    {
+     "id": "evnt_tfu241hpt0",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Fr 25.12.",
+     "time": "20:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
+     "multi": false
+    },
     {
      "id": "ext_72897dcb1c",
      "title": "BRAVE x Rambazamba",
@@ -151,6 +223,24 @@
      "multi": false
     },
     {
+     "id": "evnt_ml5raffr5j",
+     "title": "RODGAU MONOTONES",
+     "when": "Sa 26.12.",
+     "time": "20:00",
+     "date": "2026-12-26",
+     "span": [
+      "2026-12-26",
+      "2026-12-26"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 37,55 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/rodgau-monotones-evnt_ml5raffr5j",
+     "label": "Tickets & Infos",
+     "img": "4d89c158d45324bb.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_f68b02be4d",
      "title": "LAUT mit Karotte",
      "when": "Sa 26.12.",
@@ -184,6 +274,24 @@
      "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfkhr5",
      "label": "Tickets & Infos",
      "img": "2cb6dac70858647d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apju7gfu1i",
+     "title": "Löwen Frankfurt vs. Kölner Haie",
+     "when": "So 27.12.",
+     "time": "19:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-kolner-haie-evnt_apju7gfu1i",
+     "label": "Tickets & Infos",
+     "img": "fb2d07832eb851ca.jpg",
      "multi": false
     },
     {
@@ -249,6 +357,42 @@
      "multi": false
     },
     {
+     "id": "evnt_tfu241hpt0",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Fr 25.12.",
+     "time": "20:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_72897dcb1c",
      "title": "BRAVE x Rambazamba",
      "when": "Fr 25.12.",
@@ -303,6 +447,24 @@
      "multi": false
     },
     {
+     "id": "evnt_ml5raffr5j",
+     "title": "RODGAU MONOTONES",
+     "when": "Sa 26.12.",
+     "time": "20:00",
+     "date": "2026-12-26",
+     "span": [
+      "2026-12-26",
+      "2026-12-26"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 37,55 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/rodgau-monotones-evnt_ml5raffr5j",
+     "label": "Tickets & Infos",
+     "img": "4d89c158d45324bb.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_f68b02be4d",
      "title": "LAUT mit Karotte",
      "when": "Sa 26.12.",
@@ -336,6 +498,24 @@
      "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfkhr5",
      "label": "Tickets & Infos",
      "img": "2cb6dac70858647d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apju7gfu1i",
+     "title": "Löwen Frankfurt vs. Kölner Haie",
+     "when": "So 27.12.",
+     "time": "19:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-kolner-haie-evnt_apju7gfu1i",
+     "label": "Tickets & Infos",
+     "img": "fb2d07832eb851ca.jpg",
      "multi": false
     },
     {
@@ -401,6 +581,42 @@
      "multi": false
     },
     {
+     "id": "evnt_tfu241hpt0",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Fr 25.12.",
+     "time": "20:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_72897dcb1c",
      "title": "BRAVE x Rambazamba",
      "when": "Fr 25.12.",
@@ -455,6 +671,24 @@
      "multi": false
     },
     {
+     "id": "evnt_ml5raffr5j",
+     "title": "RODGAU MONOTONES",
+     "when": "Sa 26.12.",
+     "time": "20:00",
+     "date": "2026-12-26",
+     "span": [
+      "2026-12-26",
+      "2026-12-26"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 37,55 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/rodgau-monotones-evnt_ml5raffr5j",
+     "label": "Tickets & Infos",
+     "img": "4d89c158d45324bb.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_f68b02be4d",
      "title": "LAUT mit Karotte",
      "when": "Sa 26.12.",
@@ -488,6 +722,24 @@
      "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfkhr5",
      "label": "Tickets & Infos",
      "img": "2cb6dac70858647d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apju7gfu1i",
+     "title": "Löwen Frankfurt vs. Kölner Haie",
+     "when": "So 27.12.",
+     "time": "19:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-kolner-haie-evnt_apju7gfu1i",
+     "label": "Tickets & Infos",
+     "img": "fb2d07832eb851ca.jpg",
      "multi": false
     },
     {
