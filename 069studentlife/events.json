@@ -1,15 +1,8 @@
 {
  "handle": "069studentlife",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-23",
-    "2026-12-23"
-   ],
-   "items": []
-  },
-  "morgen": {
    "range": [
     "2026-12-24",
     "2026-12-24"
@@ -31,6 +24,50 @@
      "url": "https://louco.app/events/holy-ballroom-best-of-party-tunes-different-styles-evnt_c7aod1b6bh",
      "label": "Tickets & Infos",
      "img": "be760d63c6be1cf6.jpg",
+     "multi": false
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-25",
+    "2026-12-25"
+   ],
+   "items": [
+    {
+     "id": "ext_72897dcb1c",
+     "title": "BRAVE x Rambazamba",
+     "when": "Fr 25.12.",
+     "time": "23:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "MTW",
+     "price": "ab 16 €",
+     "kind": "Party",
+     "url": "https://xceed.me/en/frankfurt/event/brave-x-rambazamba-weihnachts-special/247539",
+     "label": "Tickets & Infos",
+     "img": "1fa9254107ed2184.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_26d5a3102b",
+     "title": "CIRCLE (Winter Bloom)",
+     "when": "Fr 25.12.",
+     "time": "23:59",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/circle-winter-bloom-1/253317",
+     "label": "Tickets & Infos",
+     "img": "81f89f98f768f036.jpg",
      "multi": false
     }
    ]
@@ -135,7 +172,7 @@
   },
   "woche": {
    "range": [
-    "2026-12-23",
+    "2026-12-24",
     "2026-12-27"
    ],
    "items": [
@@ -251,7 +288,7 @@
   },
   "monat": {
    "range": [
-    "2026-12-23",
+    "2026-12-24",
     "2026-12-31"
    ],
    "items": [

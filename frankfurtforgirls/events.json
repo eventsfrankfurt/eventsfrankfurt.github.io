@@ -1,70 +1,8 @@
 {
  "handle": "frankfurtforgirls",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-23",
-    "2026-12-23"
-   ],
-   "items": [
-    {
-     "id": "evnt_ml4a0kt79s",
-     "title": "Peter and the Test Tube Babies",
-     "when": "Mi 23.12.",
-     "time": "20:00",
-     "date": "2026-12-23",
-     "span": [
-      "2026-12-23",
-      "2026-12-23"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 37,55 €",
-     "kind": "Konzert",
-     "url": "https://louco.app/events/peter-and-the-test-tube-babies-40-years-anniversary-of-soberphobia-tour-2026-evnt_ml4a0kt79s",
-     "label": "Tickets & Infos",
-     "img": "905c0cc574819f2d.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_kno89vkri9",
-     "title": "Europa Tour - TAN TASCI",
-     "when": "Mi 23.12.",
-     "time": "20:30",
-     "date": "2026-12-23",
-     "span": [
-      "2026-12-23",
-      "2026-12-23"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 70,25 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/europa-tour-tan-tasci-evnt_kno89vkri9",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-23",
-     "span": [
-      "2026-12-23",
-      "2026-12-23"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-24",
     "2026-12-24"
@@ -86,6 +24,50 @@
      "url": "https://louco.app/events/holy-ballroom-best-of-party-tunes-different-styles-evnt_c7aod1b6bh",
      "label": "Tickets & Infos",
      "img": "be760d63c6be1cf6.jpg",
+     "multi": false
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2026-12-25",
+    "2026-12-25"
+   ],
+   "items": [
+    {
+     "id": "ext_72897dcb1c",
+     "title": "BRAVE x Rambazamba",
+     "when": "Fr 25.12.",
+     "time": "23:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "MTW",
+     "price": "ab 16 €",
+     "kind": "Party",
+     "url": "https://xceed.me/en/frankfurt/event/brave-x-rambazamba-weihnachts-special/247539",
+     "label": "Tickets & Infos",
+     "img": "1fa9254107ed2184.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_26d5a3102b",
+     "title": "CIRCLE (Winter Bloom)",
+     "when": "Fr 25.12.",
+     "time": "23:59",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tokonoma",
+     "price": "ab 10 €",
+     "kind": "Electronic",
+     "url": "https://xceed.me/en/frankfurt/event/circle-winter-bloom-1/253317",
+     "label": "Tickets & Infos",
+     "img": "81f89f98f768f036.jpg",
      "multi": false
     }
    ]
@@ -172,46 +154,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-23",
+    "2026-12-24",
     "2026-12-27"
    ],
    "items": [
-    {
-     "id": "evnt_ml4a0kt79s",
-     "title": "Peter and the Test Tube Babies",
-     "when": "Mi 23.12.",
-     "time": "20:00",
-     "date": "2026-12-23",
-     "span": [
-      "2026-12-23",
-      "2026-12-23"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 37,55 €",
-     "kind": "Konzert",
-     "url": "https://louco.app/events/peter-and-the-test-tube-babies-40-years-anniversary-of-soberphobia-tour-2026-evnt_ml4a0kt79s",
-     "label": "Tickets & Infos",
-     "img": "905c0cc574819f2d.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_kno89vkri9",
-     "title": "Europa Tour - TAN TASCI",
-     "when": "Mi 23.12.",
-     "time": "20:30",
-     "date": "2026-12-23",
-     "span": [
-      "2026-12-23",
-      "2026-12-23"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 70,25 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/europa-tour-tan-tasci-evnt_kno89vkri9",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
     {
      "id": "evnt_c7aod1b6bh",
      "title": "HOLY BALLROOM",
@@ -301,69 +247,15 @@
      "label": "Tickets & Infos",
      "img": "2cb6dac70858647d.jpg",
      "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-23",
-     "span": [
-      "2026-12-23",
-      "2026-12-23"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
     }
    ]
   },
   "monat": {
    "range": [
-    "2026-12-23",
+    "2026-12-24",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_ml4a0kt79s",
-     "title": "Peter and the Test Tube Babies",
-     "when": "Mi 23.12.",
-     "time": "20:00",
-     "date": "2026-12-23",
-     "span": [
-      "2026-12-23",
-      "2026-12-23"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 37,55 €",
-     "kind": "Konzert",
-     "url": "https://louco.app/events/peter-and-the-test-tube-babies-40-years-anniversary-of-soberphobia-tour-2026-evnt_ml4a0kt79s",
-     "label": "Tickets & Infos",
-     "img": "905c0cc574819f2d.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_kno89vkri9",
-     "title": "Europa Tour - TAN TASCI",
-     "when": "Mi 23.12.",
-     "time": "20:30",
-     "date": "2026-12-23",
-     "span": [
-      "2026-12-23",
-      "2026-12-23"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 70,25 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/europa-tour-tan-tasci-evnt_kno89vkri9",
-     "label": "Tickets & Infos",
-     "img": null,
-     "multi": false
-    },
     {
      "id": "evnt_c7aod1b6bh",
      "title": "HOLY BALLROOM",
@@ -453,24 +345,6 @@
      "label": "Tickets & Infos",
      "img": "2cb6dac70858647d.jpg",
      "multi": false
-    },
-    {
-     "id": "evnt_nuyw984bxo",
-     "title": "CityAlm Rooftop-Weihnachtsmarkt",
-     "when": "Mi–Mi",
-     "time": "10:40",
-     "date": "2026-12-23",
-     "span": [
-      "2026-12-23",
-      "2026-12-23"
-     ],
-     "venue": "Carl-Theodor-Reiffenstein-Platz 5",
-     "price": "Eintritt frei",
-     "kind": "Weihnachtsmarkt",
-     "url": "https://louco.app/events/cityalm-rooftop-weihnachtsmarkt-evnt_nuyw984bxo",
-     "label": "Tickets & Infos",
-     "img": "54330839633b1e64.jpg",
-     "multi": true
     }
    ]
   }
