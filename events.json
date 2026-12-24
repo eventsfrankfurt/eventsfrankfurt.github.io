@@ -33,7 +33,26 @@
     "2026-12-25",
     "2026-12-25"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
@@ -41,6 +60,42 @@
     "2026-12-27"
    ],
    "items": [
+    {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_1qfvdfflwu",
+     "title": "Chris Hopkins' Swinging Christmas",
+     "when": "Sa 26.12.",
+     "time": "16:00",
+     "date": "2026-12-26",
+     "span": [
+      "2026-12-26",
+      "2026-12-26"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 18,13 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/king-georg-on-tour-chris-hopkins-swinging-christmas-evnt_1qfvdfflwu",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
     {
      "id": "evnt_ml5raffr5j",
      "title": "Rodgau Monotones",
@@ -55,6 +110,24 @@
      "price": "ab 37,55 €",
      "kind": "Rock & Pop",
      "url": "https://louco.app/events/rodgau-monotones-evnt_ml5raffr5j",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "evnt_5xb4rz11dr",
+     "title": "Farhad Darya – Europe Tour",
+     "when": "Sa 26.12.",
+     "time": "20:00",
+     "date": "2026-12-26",
+     "span": [
+      "2026-12-26",
+      "2026-12-26"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 69,15 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/europe-tour-2026-farhad-darya-evnt_5xb4rz11dr",
      "label": "Tickets & Infos",
      "img": null,
      "multi": false
@@ -111,6 +184,24 @@
      "url": "https://headlinemusic.de/produkt/the-busters-frankfurt-2026/",
      "label": "Tickets & Infos",
      "img": "2a1e50e80d1999ba.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_w7fpnzqv6q",
+     "title": "Light it up! – Winterjam",
+     "when": "So 27.12.",
+     "time": "20:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 24 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
+     "label": "Tickets & Infos",
+     "img": null,
      "multi": false
     }
    ]
@@ -140,6 +231,42 @@
      "multi": false
     },
     {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_1qfvdfflwu",
+     "title": "Chris Hopkins' Swinging Christmas",
+     "when": "Sa 26.12.",
+     "time": "16:00",
+     "date": "2026-12-26",
+     "span": [
+      "2026-12-26",
+      "2026-12-26"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 18,13 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/king-georg-on-tour-chris-hopkins-swinging-christmas-evnt_1qfvdfflwu",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
      "id": "evnt_ml5raffr5j",
      "title": "Rodgau Monotones",
      "when": "Sa 26.12.",
@@ -153,6 +280,24 @@
      "price": "ab 37,55 €",
      "kind": "Rock & Pop",
      "url": "https://louco.app/events/rodgau-monotones-evnt_ml5raffr5j",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "evnt_5xb4rz11dr",
+     "title": "Farhad Darya – Europe Tour",
+     "when": "Sa 26.12.",
+     "time": "20:00",
+     "date": "2026-12-26",
+     "span": [
+      "2026-12-26",
+      "2026-12-26"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 69,15 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/europe-tour-2026-farhad-darya-evnt_5xb4rz11dr",
      "label": "Tickets & Infos",
      "img": null,
      "multi": false
@@ -209,6 +354,24 @@
      "url": "https://headlinemusic.de/produkt/the-busters-frankfurt-2026/",
      "label": "Tickets & Infos",
      "img": "2a1e50e80d1999ba.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_w7fpnzqv6q",
+     "title": "Light it up! – Winterjam",
+     "when": "So 27.12.",
+     "time": "20:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 24 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
+     "label": "Tickets & Infos",
+     "img": null,
      "multi": false
     }
    ]
@@ -238,6 +401,42 @@
      "multi": false
     },
     {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_1qfvdfflwu",
+     "title": "Chris Hopkins' Swinging Christmas",
+     "when": "Sa 26.12.",
+     "time": "16:00",
+     "date": "2026-12-26",
+     "span": [
+      "2026-12-26",
+      "2026-12-26"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 18,13 €",
+     "kind": "Jazz & Blues",
+     "url": "https://louco.app/events/king-georg-on-tour-chris-hopkins-swinging-christmas-evnt_1qfvdfflwu",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
      "id": "evnt_ml5raffr5j",
      "title": "Rodgau Monotones",
      "when": "Sa 26.12.",
@@ -251,6 +450,24 @@
      "price": "ab 37,55 €",
      "kind": "Rock & Pop",
      "url": "https://louco.app/events/rodgau-monotones-evnt_ml5raffr5j",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "evnt_5xb4rz11dr",
+     "title": "Farhad Darya – Europe Tour",
+     "when": "Sa 26.12.",
+     "time": "20:00",
+     "date": "2026-12-26",
+     "span": [
+      "2026-12-26",
+      "2026-12-26"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 69,15 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/europe-tour-2026-farhad-darya-evnt_5xb4rz11dr",
      "label": "Tickets & Infos",
      "img": null,
      "multi": false
@@ -307,6 +524,24 @@
      "url": "https://headlinemusic.de/produkt/the-busters-frankfurt-2026/",
      "label": "Tickets & Infos",
      "img": "2a1e50e80d1999ba.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_w7fpnzqv6q",
+     "title": "Light it up! – Winterjam",
+     "when": "So 27.12.",
+     "time": "20:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 24 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
+     "label": "Tickets & Infos",
+     "img": null,
      "multi": false
     }
    ]

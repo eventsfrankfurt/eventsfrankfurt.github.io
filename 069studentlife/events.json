@@ -35,6 +35,24 @@
    ],
    "items": [
     {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_72897dcb1c",
      "title": "BRAVE x Rambazamba",
      "when": "Fr 25.12.",
@@ -78,6 +96,24 @@
     "2026-12-27"
    ],
    "items": [
+    {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
+     "multi": false
+    },
     {
      "id": "ext_72897dcb1c",
      "title": "BRAVE x Rambazamba",
@@ -195,6 +231,24 @@
      "multi": false
     },
     {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_72897dcb1c",
      "title": "BRAVE x Rambazamba",
      "when": "Fr 25.12.",
@@ -308,6 +362,24 @@
      "url": "https://louco.app/events/holy-ballroom-best-of-party-tunes-different-styles-evnt_c7aod1b6bh",
      "label": "Tickets & Infos",
      "img": "be760d63c6be1cf6.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_99b49e6848",
+     "title": "MOVE X-Mas Rave",
+     "when": "Fr 25.12.",
+     "time": "22:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tanzhaus West",
+     "price": "ab 17,50 €",
+     "kind": "Party",
+     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "label": "Tickets & Infos",
+     "img": "5090b8590434de9d.jpg",
      "multi": false
     },
     {
