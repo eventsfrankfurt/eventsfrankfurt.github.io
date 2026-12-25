@@ -9,6 +9,60 @@
    ],
    "items": [
     {
+     "id": "ext_7548a129b7",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Fr 25.12.",
+     "time": "14:30",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18793",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a7e29ee443",
+     "title": "Tigerpalast",
+     "when": "Fr 25.12.",
+     "time": "19:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tigerpalast Varieté",
+     "price": "ab 105 €",
+     "kind": "Show",
+     "url": "https://www.tigerpalast.de/tickets-2/",
+     "label": "Tickets & Infos",
+     "img": "914d4dacaa2945dc.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_tfu241hpt0",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Fr 25.12.",
+     "time": "20:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_99b49e6848",
      "title": "MOVE X-Mas Rave",
      "when": "Fr 25.12.",
@@ -96,6 +150,60 @@
     "2026-12-27"
    ],
    "items": [
+    {
+     "id": "ext_7548a129b7",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Fr 25.12.",
+     "time": "14:30",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18793",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a7e29ee443",
+     "title": "Tigerpalast",
+     "when": "Fr 25.12.",
+     "time": "19:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tigerpalast Varieté",
+     "price": "ab 105 €",
+     "kind": "Show",
+     "url": "https://www.tigerpalast.de/tickets-2/",
+     "label": "Tickets & Infos",
+     "img": "914d4dacaa2945dc.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_tfu241hpt0",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Fr 25.12.",
+     "time": "20:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
     {
      "id": "ext_99b49e6848",
      "title": "MOVE X-Mas Rave",
@@ -249,6 +357,60 @@
    ],
    "items": [
     {
+     "id": "ext_7548a129b7",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Fr 25.12.",
+     "time": "14:30",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18793",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a7e29ee443",
+     "title": "Tigerpalast",
+     "when": "Fr 25.12.",
+     "time": "19:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tigerpalast Varieté",
+     "price": "ab 105 €",
+     "kind": "Show",
+     "url": "https://www.tigerpalast.de/tickets-2/",
+     "label": "Tickets & Infos",
+     "img": "914d4dacaa2945dc.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_tfu241hpt0",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Fr 25.12.",
+     "time": "20:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_99b49e6848",
      "title": "MOVE X-Mas Rave",
      "when": "Fr 25.12.",
@@ -400,6 +562,60 @@
     "2026-12-31"
    ],
    "items": [
+    {
+     "id": "ext_7548a129b7",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Fr 25.12.",
+     "time": "14:30",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18793",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a7e29ee443",
+     "title": "Tigerpalast",
+     "when": "Fr 25.12.",
+     "time": "19:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Tigerpalast Varieté",
+     "price": "ab 105 €",
+     "kind": "Show",
+     "url": "https://www.tigerpalast.de/tickets-2/",
+     "label": "Tickets & Infos",
+     "img": "914d4dacaa2945dc.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_tfu241hpt0",
+     "title": "Wer kocht, schießt nicht",
+     "when": "Fr 25.12.",
+     "time": "20:00",
+     "date": "2026-12-25",
+     "span": [
+      "2026-12-25",
+      "2026-12-25"
+     ],
+     "venue": "Stalburg Theater",
+     "price": "ab 26 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
+     "label": "Tickets & Infos",
+     "img": "b655506026b82f05.jpg",
+     "multi": false
+    },
     {
      "id": "ext_99b49e6848",
      "title": "MOVE X-Mas Rave",
