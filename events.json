@@ -143,6 +143,24 @@
    ],
    "items": [
     {
+     "id": "ext_6ad4fee0cd",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "So 27.12.",
+     "time": "14:30",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18796",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_2d421c297a",
      "title": "Ehrlich Brothers – Wonderworld",
      "when": "So 27.12.",
@@ -161,6 +179,24 @@
      "multi": false
     },
     {
+     "id": "evnt_82u7rfkhr5",
+     "title": "Wir haben Fragen - EMMVEE & SERDAR",
+     "when": "So 27.12.",
+     "time": "19:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 43,95 €",
+     "kind": "Comedy-Shows",
+     "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfkhr5",
+     "label": "Tickets & Infos",
+     "img": "2cb6dac70858647d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_apju7gfu1i",
      "title": "Löwen Frankfurt vs. Kölner Haie",
      "when": "So 27.12.",
@@ -175,12 +211,30 @@
      "kind": "Eishockey",
      "url": "https://louco.app/events/lowen-frankfurt-kolner-haie-evnt_apju7gfu1i",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "fb2d07832eb851ca.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_w7fpnzqv6q",
+     "title": "Light it up!",
+     "when": "So 27.12.",
+     "time": "20:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 24 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
+     "label": "Tickets & Infos",
+     "img": "3a357554163c8cdb.jpg",
      "multi": false
     },
     {
      "id": "ext_fa904fe73d",
-     "title": "The Busters – 40 Jahre",
+     "title": "The Busters – Fette Fierzich",
      "when": "So 27.12.",
      "time": "20:00",
      "date": "2026-12-27",
@@ -194,24 +248,6 @@
      "url": "https://headlinemusic.de/produkt/the-busters-frankfurt-2026/",
      "label": "Tickets & Infos",
      "img": "2a1e50e80d1999ba.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_w7fpnzqv6q",
-     "title": "Light it up! – Winterjam",
-     "when": "So 27.12.",
-     "time": "20:00",
-     "date": "2026-12-27",
-     "span": [
-      "2026-12-27",
-      "2026-12-27"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 24 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
-     "label": "Tickets & Infos",
-     "img": null,
      "multi": false
     }
    ]
@@ -349,6 +385,24 @@
      "multi": false
     },
     {
+     "id": "ext_6ad4fee0cd",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "So 27.12.",
+     "time": "14:30",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18796",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_2d421c297a",
      "title": "Ehrlich Brothers – Wonderworld",
      "when": "So 27.12.",
@@ -367,6 +421,24 @@
      "multi": false
     },
     {
+     "id": "evnt_82u7rfkhr5",
+     "title": "Wir haben Fragen - EMMVEE & SERDAR",
+     "when": "So 27.12.",
+     "time": "19:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 43,95 €",
+     "kind": "Comedy-Shows",
+     "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfkhr5",
+     "label": "Tickets & Infos",
+     "img": "2cb6dac70858647d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_apju7gfu1i",
      "title": "Löwen Frankfurt vs. Kölner Haie",
      "when": "So 27.12.",
@@ -381,12 +453,30 @@
      "kind": "Eishockey",
      "url": "https://louco.app/events/lowen-frankfurt-kolner-haie-evnt_apju7gfu1i",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "fb2d07832eb851ca.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_w7fpnzqv6q",
+     "title": "Light it up!",
+     "when": "So 27.12.",
+     "time": "20:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 24 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
+     "label": "Tickets & Infos",
+     "img": "3a357554163c8cdb.jpg",
      "multi": false
     },
     {
      "id": "ext_fa904fe73d",
-     "title": "The Busters – 40 Jahre",
+     "title": "The Busters – Fette Fierzich",
      "when": "So 27.12.",
      "time": "20:00",
      "date": "2026-12-27",
@@ -400,24 +490,6 @@
      "url": "https://headlinemusic.de/produkt/the-busters-frankfurt-2026/",
      "label": "Tickets & Infos",
      "img": "2a1e50e80d1999ba.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_w7fpnzqv6q",
-     "title": "Light it up! – Winterjam",
-     "when": "So 27.12.",
-     "time": "20:00",
-     "date": "2026-12-27",
-     "span": [
-      "2026-12-27",
-      "2026-12-27"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 24 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
-     "label": "Tickets & Infos",
-     "img": null,
      "multi": false
     }
    ]
@@ -555,6 +627,24 @@
      "multi": false
     },
     {
+     "id": "ext_6ad4fee0cd",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "So 27.12.",
+     "time": "14:30",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18796",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_2d421c297a",
      "title": "Ehrlich Brothers – Wonderworld",
      "when": "So 27.12.",
@@ -573,6 +663,24 @@
      "multi": false
     },
     {
+     "id": "evnt_82u7rfkhr5",
+     "title": "Wir haben Fragen - EMMVEE & SERDAR",
+     "when": "So 27.12.",
+     "time": "19:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 43,95 €",
+     "kind": "Comedy-Shows",
+     "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfkhr5",
+     "label": "Tickets & Infos",
+     "img": "2cb6dac70858647d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_apju7gfu1i",
      "title": "Löwen Frankfurt vs. Kölner Haie",
      "when": "So 27.12.",
@@ -587,12 +695,30 @@
      "kind": "Eishockey",
      "url": "https://louco.app/events/lowen-frankfurt-kolner-haie-evnt_apju7gfu1i",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "fb2d07832eb851ca.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_w7fpnzqv6q",
+     "title": "Light it up!",
+     "when": "So 27.12.",
+     "time": "20:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 24 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
+     "label": "Tickets & Infos",
+     "img": "3a357554163c8cdb.jpg",
      "multi": false
     },
     {
      "id": "ext_fa904fe73d",
-     "title": "The Busters – 40 Jahre",
+     "title": "The Busters – Fette Fierzich",
      "when": "So 27.12.",
      "time": "20:00",
      "date": "2026-12-27",
@@ -606,24 +732,6 @@
      "url": "https://headlinemusic.de/produkt/the-busters-frankfurt-2026/",
      "label": "Tickets & Infos",
      "img": "2a1e50e80d1999ba.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_w7fpnzqv6q",
-     "title": "Light it up! – Winterjam",
-     "when": "So 27.12.",
-     "time": "20:00",
-     "date": "2026-12-27",
-     "span": [
-      "2026-12-27",
-      "2026-12-27"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 24 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
-     "label": "Tickets & Infos",
-     "img": null,
      "multi": false
     }
    ]
@@ -761,6 +869,24 @@
      "multi": false
     },
     {
+     "id": "ext_6ad4fee0cd",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "So 27.12.",
+     "time": "14:30",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18796",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_2d421c297a",
      "title": "Ehrlich Brothers – Wonderworld",
      "when": "So 27.12.",
@@ -779,6 +905,24 @@
      "multi": false
     },
     {
+     "id": "evnt_82u7rfkhr5",
+     "title": "Wir haben Fragen - EMMVEE & SERDAR",
+     "when": "So 27.12.",
+     "time": "19:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 43,95 €",
+     "kind": "Comedy-Shows",
+     "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfkhr5",
+     "label": "Tickets & Infos",
+     "img": "2cb6dac70858647d.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_apju7gfu1i",
      "title": "Löwen Frankfurt vs. Kölner Haie",
      "when": "So 27.12.",
@@ -793,12 +937,30 @@
      "kind": "Eishockey",
      "url": "https://louco.app/events/lowen-frankfurt-kolner-haie-evnt_apju7gfu1i",
      "label": "Tickets & Infos",
-     "img": null,
+     "img": "fb2d07832eb851ca.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_w7fpnzqv6q",
+     "title": "Light it up!",
+     "when": "So 27.12.",
+     "time": "20:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 24 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
+     "label": "Tickets & Infos",
+     "img": "3a357554163c8cdb.jpg",
      "multi": false
     },
     {
      "id": "ext_fa904fe73d",
-     "title": "The Busters – 40 Jahre",
+     "title": "The Busters – Fette Fierzich",
      "when": "So 27.12.",
      "time": "20:00",
      "date": "2026-12-27",
@@ -812,24 +974,6 @@
      "url": "https://headlinemusic.de/produkt/the-busters-frankfurt-2026/",
      "label": "Tickets & Infos",
      "img": "2a1e50e80d1999ba.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_w7fpnzqv6q",
-     "title": "Light it up! – Winterjam",
-     "when": "So 27.12.",
-     "time": "20:00",
-     "date": "2026-12-27",
-     "span": [
-      "2026-12-27",
-      "2026-12-27"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "ab 24 €",
-     "kind": "Rock & Pop",
-     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
-     "label": "Tickets & Infos",
-     "img": null,
      "multi": false
     }
    ]
