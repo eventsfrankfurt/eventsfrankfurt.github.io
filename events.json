@@ -1,88 +1,8 @@
 {
  "handle": "events.frankfurt",
- "built": "2026-12-25",
+ "built": "2026-12-26",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-25",
-    "2026-12-25"
-   ],
-   "items": [
-    {
-     "id": "ext_7548a129b7",
-     "title": "Romeo & Julia – Liebe ist alles",
-     "when": "Fr 25.12.",
-     "time": "14:30",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 69,99 €",
-     "kind": "Musical",
-     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18793",
-     "label": "Tickets & Infos",
-     "img": "13bc7edc42d41657.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a7e29ee443",
-     "title": "Tigerpalast",
-     "when": "Fr 25.12.",
-     "time": "19:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tigerpalast Varieté",
-     "price": "ab 105 €",
-     "kind": "Show",
-     "url": "https://www.tigerpalast.de/tickets-2/",
-     "label": "Tickets & Infos",
-     "img": "914d4dacaa2945dc.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_tfu241hpt0",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Fr 25.12.",
-     "time": "20:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
-     "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-26",
     "2026-12-26"
@@ -216,84 +136,92 @@
     }
    ]
   },
-  "wochenende": {
+  "morgen": {
    "range": [
-    "2026-12-25",
+    "2026-12-27",
     "2026-12-27"
    ],
    "items": [
     {
-     "id": "ext_7548a129b7",
-     "title": "Romeo & Julia – Liebe ist alles",
-     "when": "Fr 25.12.",
-     "time": "14:30",
-     "date": "2026-12-25",
+     "id": "ext_2d421c297a",
+     "title": "Ehrlich Brothers – Wonderworld",
+     "when": "So 27.12.",
+     "time": "15:00",
+     "date": "2026-12-27",
      "span": [
-      "2026-12-25",
-      "2026-12-25"
+      "2026-12-27",
+      "2026-12-27"
      ],
-     "venue": "Alte Oper",
-     "price": "ab 69,99 €",
-     "kind": "Musical",
-     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18793",
-     "label": "Tickets & Infos",
-     "img": "13bc7edc42d41657.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a7e29ee443",
-     "title": "Tigerpalast",
-     "when": "Fr 25.12.",
-     "time": "19:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tigerpalast Varieté",
-     "price": "ab 105 €",
+     "venue": "Festhalle Frankfurt",
+     "price": "ab 55,95 €",
      "kind": "Show",
-     "url": "https://www.tigerpalast.de/tickets-2/",
+     "url": "https://www.ehrlich-brothers.com/tickets",
      "label": "Tickets & Infos",
-     "img": "914d4dacaa2945dc.jpg",
+     "img": "78e1c7a23996db22.jpg",
      "multi": false
     },
     {
-     "id": "evnt_tfu241hpt0",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Fr 25.12.",
+     "id": "evnt_apju7gfu1i",
+     "title": "Löwen Frankfurt vs. Kölner Haie",
+     "when": "So 27.12.",
+     "time": "19:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-kolner-haie-evnt_apju7gfu1i",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_fa904fe73d",
+     "title": "The Busters – 40 Jahre",
+     "when": "So 27.12.",
      "time": "20:00",
-     "date": "2026-12-25",
+     "date": "2026-12-27",
      "span": [
-      "2026-12-25",
-      "2026-12-25"
+      "2026-12-27",
+      "2026-12-27"
      ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
+     "venue": "Das Bett",
+     "price": "ab 41 €",
+     "kind": "Konzert",
+     "url": "https://headlinemusic.de/produkt/the-busters-frankfurt-2026/",
      "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
+     "img": "2a1e50e80d1999ba.jpg",
      "multi": false
     },
     {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
+     "id": "evnt_w7fpnzqv6q",
+     "title": "Light it up! – Winterjam",
+     "when": "So 27.12.",
+     "time": "20:00",
+     "date": "2026-12-27",
      "span": [
-      "2026-12-25",
-      "2026-12-25"
+      "2026-12-27",
+      "2026-12-27"
      ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 24 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
      "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
+     "img": null,
      "multi": false
-    },
+    }
+   ]
+  },
+  "wochenende": {
+   "range": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "items": [
     {
      "id": "evnt_1qfvdfflwu",
      "title": "Chris Hopkins' Swinging Christmas",
@@ -496,82 +424,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-25",
+    "2026-12-26",
     "2026-12-27"
    ],
    "items": [
-    {
-     "id": "ext_7548a129b7",
-     "title": "Romeo & Julia – Liebe ist alles",
-     "when": "Fr 25.12.",
-     "time": "14:30",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 69,99 €",
-     "kind": "Musical",
-     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18793",
-     "label": "Tickets & Infos",
-     "img": "13bc7edc42d41657.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a7e29ee443",
-     "title": "Tigerpalast",
-     "when": "Fr 25.12.",
-     "time": "19:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tigerpalast Varieté",
-     "price": "ab 105 €",
-     "kind": "Show",
-     "url": "https://www.tigerpalast.de/tickets-2/",
-     "label": "Tickets & Infos",
-     "img": "914d4dacaa2945dc.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_tfu241hpt0",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Fr 25.12.",
-     "time": "20:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
-     "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_1qfvdfflwu",
      "title": "Chris Hopkins' Swinging Christmas",
@@ -774,82 +630,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-25",
+    "2026-12-26",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "ext_7548a129b7",
-     "title": "Romeo & Julia – Liebe ist alles",
-     "when": "Fr 25.12.",
-     "time": "14:30",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 69,99 €",
-     "kind": "Musical",
-     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18793",
-     "label": "Tickets & Infos",
-     "img": "13bc7edc42d41657.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a7e29ee443",
-     "title": "Tigerpalast",
-     "when": "Fr 25.12.",
-     "time": "19:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tigerpalast Varieté",
-     "price": "ab 105 €",
-     "kind": "Show",
-     "url": "https://www.tigerpalast.de/tickets-2/",
-     "label": "Tickets & Infos",
-     "img": "914d4dacaa2945dc.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_tfu241hpt0",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Fr 25.12.",
-     "time": "20:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
-     "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_1qfvdfflwu",
      "title": "Chris Hopkins' Swinging Christmas",

@@ -1,88 +1,8 @@
 {
  "handle": "069millenials",
- "built": "2026-12-25",
+ "built": "2026-12-26",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-25",
-    "2026-12-25"
-   ],
-   "items": [
-    {
-     "id": "evnt_tfu241hpt0",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Fr 25.12.",
-     "time": "20:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
-     "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_72897dcb1c",
-     "title": "BRAVE x Rambazamba",
-     "when": "Fr 25.12.",
-     "time": "23:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "MTW",
-     "price": "ab 16 €",
-     "kind": "Party",
-     "url": "https://xceed.me/en/frankfurt/event/brave-x-rambazamba-weihnachts-special/247539",
-     "label": "Tickets & Infos",
-     "img": "1fa9254107ed2184.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_26d5a3102b",
-     "title": "CIRCLE (Winter Bloom)",
-     "when": "Fr 25.12.",
-     "time": "23:59",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/circle-winter-bloom-1/253317",
-     "label": "Tickets & Infos",
-     "img": "81f89f98f768f036.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-26",
     "2026-12-26"
@@ -144,84 +64,74 @@
     }
    ]
   },
-  "wochenende": {
+  "morgen": {
    "range": [
-    "2026-12-25",
+    "2026-12-27",
     "2026-12-27"
    ],
    "items": [
     {
-     "id": "evnt_tfu241hpt0",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Fr 25.12.",
+     "id": "evnt_82u7rfkhr5",
+     "title": "Wir haben Fragen - EMMVEE & SERDAR",
+     "when": "So 27.12.",
+     "time": "19:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 43,95 €",
+     "kind": "Comedy-Shows",
+     "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfkhr5",
+     "label": "Tickets & Infos",
+     "img": "2cb6dac70858647d.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apju7gfu1i",
+     "title": "Löwen Frankfurt vs. Kölner Haie",
+     "when": "So 27.12.",
+     "time": "19:00",
+     "date": "2026-12-27",
+     "span": [
+      "2026-12-27",
+      "2026-12-27"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-kolner-haie-evnt_apju7gfu1i",
+     "label": "Tickets & Infos",
+     "img": "fb2d07832eb851ca.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_w7fpnzqv6q",
+     "title": "Light it up!",
+     "when": "So 27.12.",
      "time": "20:00",
-     "date": "2026-12-25",
+     "date": "2026-12-27",
      "span": [
-      "2026-12-25",
-      "2026-12-25"
+      "2026-12-27",
+      "2026-12-27"
      ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 24 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/light-it-up-winterjam-mit-banjoory-cashma-hoody-soundbwoys-destiny-evnt_w7fpnzqv6q",
      "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
+     "img": "3a357554163c8cdb.jpg",
      "multi": false
-    },
-    {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
-     "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_72897dcb1c",
-     "title": "BRAVE x Rambazamba",
-     "when": "Fr 25.12.",
-     "time": "23:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "MTW",
-     "price": "ab 16 €",
-     "kind": "Party",
-     "url": "https://xceed.me/en/frankfurt/event/brave-x-rambazamba-weihnachts-special/247539",
-     "label": "Tickets & Infos",
-     "img": "1fa9254107ed2184.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_26d5a3102b",
-     "title": "CIRCLE (Winter Bloom)",
-     "when": "Fr 25.12.",
-     "time": "23:59",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/circle-winter-bloom-1/253317",
-     "label": "Tickets & Infos",
-     "img": "81f89f98f768f036.jpg",
-     "multi": false
-    },
+    }
+   ]
+  },
+  "wochenende": {
+   "range": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "items": [
     {
      "id": "evnt_4m294p06v8",
      "title": "Misery. Nach dem Roman von Stephen King",
@@ -334,82 +244,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-25",
+    "2026-12-26",
     "2026-12-27"
    ],
    "items": [
-    {
-     "id": "evnt_tfu241hpt0",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Fr 25.12.",
-     "time": "20:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
-     "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_72897dcb1c",
-     "title": "BRAVE x Rambazamba",
-     "when": "Fr 25.12.",
-     "time": "23:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "MTW",
-     "price": "ab 16 €",
-     "kind": "Party",
-     "url": "https://xceed.me/en/frankfurt/event/brave-x-rambazamba-weihnachts-special/247539",
-     "label": "Tickets & Infos",
-     "img": "1fa9254107ed2184.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_26d5a3102b",
-     "title": "CIRCLE (Winter Bloom)",
-     "when": "Fr 25.12.",
-     "time": "23:59",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/circle-winter-bloom-1/253317",
-     "label": "Tickets & Infos",
-     "img": "81f89f98f768f036.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_4m294p06v8",
      "title": "Misery. Nach dem Roman von Stephen King",
@@ -522,82 +360,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-25",
+    "2026-12-26",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_tfu241hpt0",
-     "title": "Wer kocht, schießt nicht",
-     "when": "Fr 25.12.",
-     "time": "20:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Stalburg Theater",
-     "price": "ab 26 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/wer-kocht-schiesst-nicht-eine-koch-satire-von-michael-herl-evnt_tfu241hpt0",
-     "label": "Tickets & Infos",
-     "img": "b655506026b82f05.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
-     "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_72897dcb1c",
-     "title": "BRAVE x Rambazamba",
-     "when": "Fr 25.12.",
-     "time": "23:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "MTW",
-     "price": "ab 16 €",
-     "kind": "Party",
-     "url": "https://xceed.me/en/frankfurt/event/brave-x-rambazamba-weihnachts-special/247539",
-     "label": "Tickets & Infos",
-     "img": "1fa9254107ed2184.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_26d5a3102b",
-     "title": "CIRCLE (Winter Bloom)",
-     "when": "Fr 25.12.",
-     "time": "23:59",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/circle-winter-bloom-1/253317",
-     "label": "Tickets & Infos",
-     "img": "81f89f98f768f036.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_4m294p06v8",
      "title": "Misery. Nach dem Roman von Stephen King",

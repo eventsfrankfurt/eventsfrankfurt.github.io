@@ -1,70 +1,8 @@
 {
  "handle": "069studentlife",
- "built": "2026-12-25",
+ "built": "2026-12-26",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-25",
-    "2026-12-25"
-   ],
-   "items": [
-    {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
-     "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_72897dcb1c",
-     "title": "BRAVE x Rambazamba",
-     "when": "Fr 25.12.",
-     "time": "23:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "MTW",
-     "price": "ab 16 €",
-     "kind": "Party",
-     "url": "https://xceed.me/en/frankfurt/event/brave-x-rambazamba-weihnachts-special/247539",
-     "label": "Tickets & Infos",
-     "img": "1fa9254107ed2184.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_26d5a3102b",
-     "title": "CIRCLE (Winter Bloom)",
-     "when": "Fr 25.12.",
-     "time": "23:59",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/circle-winter-bloom-1/253317",
-     "label": "Tickets & Infos",
-     "img": "81f89f98f768f036.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-26",
     "2026-12-26"
@@ -108,66 +46,38 @@
     }
    ]
   },
-  "wochenende": {
+  "morgen": {
    "range": [
-    "2026-12-25",
+    "2026-12-27",
     "2026-12-27"
    ],
    "items": [
     {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
+     "id": "evnt_apju7gfu1i",
+     "title": "Löwen Frankfurt vs. Kölner Haie",
+     "when": "So 27.12.",
+     "time": "19:00",
+     "date": "2026-12-27",
      "span": [
-      "2026-12-25",
-      "2026-12-25"
+      "2026-12-27",
+      "2026-12-27"
      ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-kolner-haie-evnt_apju7gfu1i",
      "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
+     "img": "fb2d07832eb851ca.jpg",
      "multi": false
-    },
-    {
-     "id": "ext_72897dcb1c",
-     "title": "BRAVE x Rambazamba",
-     "when": "Fr 25.12.",
-     "time": "23:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "MTW",
-     "price": "ab 16 €",
-     "kind": "Party",
-     "url": "https://xceed.me/en/frankfurt/event/brave-x-rambazamba-weihnachts-special/247539",
-     "label": "Tickets & Infos",
-     "img": "1fa9254107ed2184.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_26d5a3102b",
-     "title": "CIRCLE (Winter Bloom)",
-     "when": "Fr 25.12.",
-     "time": "23:59",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/circle-winter-bloom-1/253317",
-     "label": "Tickets & Infos",
-     "img": "81f89f98f768f036.jpg",
-     "multi": false
-    },
+    }
+   ]
+  },
+  "wochenende": {
+   "range": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "items": [
     {
      "id": "evnt_5k7trrm9ha",
      "title": "The Hang Session #3",
@@ -226,64 +136,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-25",
+    "2026-12-26",
     "2026-12-27"
    ],
    "items": [
-    {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
-     "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_72897dcb1c",
-     "title": "BRAVE x Rambazamba",
-     "when": "Fr 25.12.",
-     "time": "23:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "MTW",
-     "price": "ab 16 €",
-     "kind": "Party",
-     "url": "https://xceed.me/en/frankfurt/event/brave-x-rambazamba-weihnachts-special/247539",
-     "label": "Tickets & Infos",
-     "img": "1fa9254107ed2184.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_26d5a3102b",
-     "title": "CIRCLE (Winter Bloom)",
-     "when": "Fr 25.12.",
-     "time": "23:59",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/circle-winter-bloom-1/253317",
-     "label": "Tickets & Infos",
-     "img": "81f89f98f768f036.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_5k7trrm9ha",
      "title": "The Hang Session #3",
@@ -342,64 +198,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-25",
+    "2026-12-26",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "ext_99b49e6848",
-     "title": "MOVE X-Mas Rave",
-     "when": "Fr 25.12.",
-     "time": "22:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tanzhaus West",
-     "price": "ab 17,50 €",
-     "kind": "Party",
-     "url": "https://move-events.stgdts.com/events/move-x-mas-rave-25-12-2026-16-tanzhaus-west-20261225-rT5pF",
-     "label": "Tickets & Infos",
-     "img": "5090b8590434de9d.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_72897dcb1c",
-     "title": "BRAVE x Rambazamba",
-     "when": "Fr 25.12.",
-     "time": "23:00",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "MTW",
-     "price": "ab 16 €",
-     "kind": "Party",
-     "url": "https://xceed.me/en/frankfurt/event/brave-x-rambazamba-weihnachts-special/247539",
-     "label": "Tickets & Infos",
-     "img": "1fa9254107ed2184.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_26d5a3102b",
-     "title": "CIRCLE (Winter Bloom)",
-     "when": "Fr 25.12.",
-     "time": "23:59",
-     "date": "2026-12-25",
-     "span": [
-      "2026-12-25",
-      "2026-12-25"
-     ],
-     "venue": "Tokonoma",
-     "price": "ab 10 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/circle-winter-bloom-1/253317",
-     "label": "Tickets & Infos",
-     "img": "81f89f98f768f036.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_5k7trrm9ha",
      "title": "The Hang Session #3",
