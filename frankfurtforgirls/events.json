@@ -123,7 +123,98 @@
     "2026-12-28",
     "2026-12-28"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_82u7rfyey9",
+     "title": "Wir haben Fragen - EMMVEE & SERDAR",
+     "when": "Mo 28.12.",
+     "time": "19:00",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 43,95 €",
+     "kind": "Comedy-Shows",
+     "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfyey9",
+     "label": "Tickets & Infos",
+     "img": "2cb6dac70858647d.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_bf04ee1192",
+     "title": "Ehrlich Brothers – Wonderworld",
+     "when": "Mo 28.12.",
+     "time": "19:00",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "ab 55,95 €",
+     "kind": "Show",
+     "url": "https://www.ehrlich-brothers.com/tickets",
+     "label": "Tickets & Infos",
+     "img": "78e1c7a23996db22.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_sl3n0itr18",
+     "title": "Zauberdufft und Wonnegraus",
+     "when": "Mo 28.12.",
+     "time": "19:30",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl3n0itr18",
+     "label": "Tickets & Infos",
+     "img": "7f28f060354258cd.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ee2c6o47ie",
+     "title": "The Doors Tribute Band",
+     "when": "Mo 28.12.",
+     "time": "20:00",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 27,65 €",
+     "kind": "Impro",
+     "url": "https://louco.app/events/the-doors-tribute-band-evnt_ee2c6o47ie",
+     "label": "Tickets & Infos",
+     "img": "b972742768208bf2.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ml7ehcj0e9",
+     "title": "VÖLKERBALL",
+     "when": "Mo 28.12.",
+     "time": "20:00",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 43,95 €",
+     "kind": "Tribute-Konzert",
+     "url": "https://louco.app/events/volkerball-a-tribute-to-rammstein-engel-tour-2026-evnt_ml7ehcj0e9",
+     "label": "Tickets & Infos",
+     "img": "115dcb7ea8376f61.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
@@ -469,6 +560,96 @@
      "url": "https://headlinemusic.de/produkt/the-busters-frankfurt-2026/",
      "label": "Tickets & Infos",
      "img": "2a1e50e80d1999ba.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_82u7rfyey9",
+     "title": "Wir haben Fragen - EMMVEE & SERDAR",
+     "when": "Mo 28.12.",
+     "time": "19:00",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 43,95 €",
+     "kind": "Comedy-Shows",
+     "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfyey9",
+     "label": "Tickets & Infos",
+     "img": "2cb6dac70858647d.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_bf04ee1192",
+     "title": "Ehrlich Brothers – Wonderworld",
+     "when": "Mo 28.12.",
+     "time": "19:00",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "ab 55,95 €",
+     "kind": "Show",
+     "url": "https://www.ehrlich-brothers.com/tickets",
+     "label": "Tickets & Infos",
+     "img": "78e1c7a23996db22.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_sl3n0itr18",
+     "title": "Zauberdufft und Wonnegraus",
+     "when": "Mo 28.12.",
+     "time": "19:30",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl3n0itr18",
+     "label": "Tickets & Infos",
+     "img": "7f28f060354258cd.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ee2c6o47ie",
+     "title": "The Doors Tribute Band",
+     "when": "Mo 28.12.",
+     "time": "20:00",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 27,65 €",
+     "kind": "Impro",
+     "url": "https://louco.app/events/the-doors-tribute-band-evnt_ee2c6o47ie",
+     "label": "Tickets & Infos",
+     "img": "b972742768208bf2.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ml7ehcj0e9",
+     "title": "VÖLKERBALL",
+     "when": "Mo 28.12.",
+     "time": "20:00",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 43,95 €",
+     "kind": "Tribute-Konzert",
+     "url": "https://louco.app/events/volkerball-a-tribute-to-rammstein-engel-tour-2026-evnt_ml7ehcj0e9",
+     "label": "Tickets & Infos",
+     "img": "115dcb7ea8376f61.jpg",
      "multi": false
     }
    ]
