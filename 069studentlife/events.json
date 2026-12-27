@@ -1,52 +1,8 @@
 {
  "handle": "069studentlife",
- "built": "2026-12-26",
+ "built": "2026-12-27",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-26",
-    "2026-12-26"
-   ],
-   "items": [
-    {
-     "id": "evnt_5k7trrm9ha",
-     "title": "The Hang Session #3",
-     "when": "Sa 26.12.",
-     "time": "20:00",
-     "date": "2026-12-26",
-     "span": [
-      "2026-12-26",
-      "2026-12-26"
-     ],
-     "venue": "Sankt Bonifatius Frankfurt",
-     "price": "ab 15 €",
-     "kind": "Impro",
-     "url": "https://louco.app/events/the-hang-session-3-cooles-christmas-kenny-wheeler-evnt_5k7trrm9ha",
-     "label": "Tickets & Infos",
-     "img": "b1bdb3596005ff2a.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_f68b02be4d",
-     "title": "LAUT mit Karotte",
-     "when": "Sa 26.12.",
-     "time": "22:00",
-     "date": "2026-12-26",
-     "span": [
-      "2026-12-26",
-      "2026-12-26"
-     ],
-     "venue": "Adam Riese",
-     "price": "ab 15 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/laut-mit-karotte/252279",
-     "label": "Tickets & Infos",
-     "img": "fb8a030b7bddcae3.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-27",
     "2026-12-27"
@@ -72,48 +28,19 @@
     }
    ]
   },
+  "morgen": {
+   "range": [
+    "2026-12-28",
+    "2026-12-28"
+   ],
+   "items": []
+  },
   "wochenende": {
    "range": [
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-27"
    ],
    "items": [
-    {
-     "id": "evnt_5k7trrm9ha",
-     "title": "The Hang Session #3",
-     "when": "Sa 26.12.",
-     "time": "20:00",
-     "date": "2026-12-26",
-     "span": [
-      "2026-12-26",
-      "2026-12-26"
-     ],
-     "venue": "Sankt Bonifatius Frankfurt",
-     "price": "ab 15 €",
-     "kind": "Impro",
-     "url": "https://louco.app/events/the-hang-session-3-cooles-christmas-kenny-wheeler-evnt_5k7trrm9ha",
-     "label": "Tickets & Infos",
-     "img": "b1bdb3596005ff2a.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_f68b02be4d",
-     "title": "LAUT mit Karotte",
-     "when": "Sa 26.12.",
-     "time": "22:00",
-     "date": "2026-12-26",
-     "span": [
-      "2026-12-26",
-      "2026-12-26"
-     ],
-     "venue": "Adam Riese",
-     "price": "ab 15 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/laut-mit-karotte/252279",
-     "label": "Tickets & Infos",
-     "img": "fb8a030b7bddcae3.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_apju7gfu1i",
      "title": "Löwen Frankfurt vs. Kölner Haie",
@@ -136,46 +63,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-27"
    ],
    "items": [
-    {
-     "id": "evnt_5k7trrm9ha",
-     "title": "The Hang Session #3",
-     "when": "Sa 26.12.",
-     "time": "20:00",
-     "date": "2026-12-26",
-     "span": [
-      "2026-12-26",
-      "2026-12-26"
-     ],
-     "venue": "Sankt Bonifatius Frankfurt",
-     "price": "ab 15 €",
-     "kind": "Impro",
-     "url": "https://louco.app/events/the-hang-session-3-cooles-christmas-kenny-wheeler-evnt_5k7trrm9ha",
-     "label": "Tickets & Infos",
-     "img": "b1bdb3596005ff2a.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_f68b02be4d",
-     "title": "LAUT mit Karotte",
-     "when": "Sa 26.12.",
-     "time": "22:00",
-     "date": "2026-12-26",
-     "span": [
-      "2026-12-26",
-      "2026-12-26"
-     ],
-     "venue": "Adam Riese",
-     "price": "ab 15 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/laut-mit-karotte/252279",
-     "label": "Tickets & Infos",
-     "img": "fb8a030b7bddcae3.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_apju7gfu1i",
      "title": "Löwen Frankfurt vs. Kölner Haie",
@@ -198,46 +89,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_5k7trrm9ha",
-     "title": "The Hang Session #3",
-     "when": "Sa 26.12.",
-     "time": "20:00",
-     "date": "2026-12-26",
-     "span": [
-      "2026-12-26",
-      "2026-12-26"
-     ],
-     "venue": "Sankt Bonifatius Frankfurt",
-     "price": "ab 15 €",
-     "kind": "Impro",
-     "url": "https://louco.app/events/the-hang-session-3-cooles-christmas-kenny-wheeler-evnt_5k7trrm9ha",
-     "label": "Tickets & Infos",
-     "img": "b1bdb3596005ff2a.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_f68b02be4d",
-     "title": "LAUT mit Karotte",
-     "when": "Sa 26.12.",
-     "time": "22:00",
-     "date": "2026-12-26",
-     "span": [
-      "2026-12-26",
-      "2026-12-26"
-     ],
-     "venue": "Adam Riese",
-     "price": "ab 15 €",
-     "kind": "Electronic",
-     "url": "https://xceed.me/en/frankfurt/event/laut-mit-karotte/252279",
-     "label": "Tickets & Infos",
-     "img": "fb8a030b7bddcae3.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_apju7gfu1i",
      "title": "Löwen Frankfurt vs. Kölner Haie",
