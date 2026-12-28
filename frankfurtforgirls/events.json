@@ -107,6 +107,42 @@
    ],
    "items": [
     {
+     "id": "evnt_ml806o0r7d",
+     "title": "U-Bahn Kontrollöre in…",
+     "when": "Di 29.12.",
+     "time": "19:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 32,80 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/u-bahn-kontrollore-in-tiefgefrorenen-frauenkleidern-evnt_ml806o0r7d",
+     "label": "Tickets & Infos",
+     "img": "eb7b536db1d8e043.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgafej9hb7",
+     "title": "Der Nussknacker - Der Nussknacker",
+     "when": "Di 29.12.",
+     "time": "19:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 49,50 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/der-nussknacker-der-nussknacker-evnt_mgafej9hb7",
+     "label": "Tickets & Infos",
+     "img": "76c0a75a071204e4.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_b9926e4925",
      "title": "Romeo & Julia – Liebe ist alles",
      "when": "Di 29.12.",
@@ -122,6 +158,42 @@
      "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
      "label": "Tickets & Infos",
      "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ls6opicvnw",
+     "title": "Im Weißen Rössl à trois",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/im-weissen-rossl-a-trois-evnt_ls6opicvnw",
+     "label": "Tickets & Infos",
+     "img": "7fea83834ab201f9.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8qqv1jz7h",
+     "title": "Die Schwerdtfegers - Best off",
+     "when": "Di 29.12.",
+     "time": "20:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Comedy-Shows",
+     "url": "https://louco.app/events/die-schwerdtfegers-best-off-evnt_b8qqv1jz7h",
+     "label": "Tickets & Infos",
+     "img": "9eb3ca27dd680d15.jpg",
      "multi": false
     }
    ]
@@ -267,6 +339,42 @@
      "multi": false
     },
     {
+     "id": "evnt_ml806o0r7d",
+     "title": "U-Bahn Kontrollöre in…",
+     "when": "Di 29.12.",
+     "time": "19:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 32,80 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/u-bahn-kontrollore-in-tiefgefrorenen-frauenkleidern-evnt_ml806o0r7d",
+     "label": "Tickets & Infos",
+     "img": "eb7b536db1d8e043.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgafej9hb7",
+     "title": "Der Nussknacker - Der Nussknacker",
+     "when": "Di 29.12.",
+     "time": "19:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 49,50 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/der-nussknacker-der-nussknacker-evnt_mgafej9hb7",
+     "label": "Tickets & Infos",
+     "img": "76c0a75a071204e4.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_b9926e4925",
      "title": "Romeo & Julia – Liebe ist alles",
      "when": "Di 29.12.",
@@ -282,6 +390,42 @@
      "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
      "label": "Tickets & Infos",
      "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ls6opicvnw",
+     "title": "Im Weißen Rössl à trois",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/im-weissen-rossl-a-trois-evnt_ls6opicvnw",
+     "label": "Tickets & Infos",
+     "img": "7fea83834ab201f9.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8qqv1jz7h",
+     "title": "Die Schwerdtfegers - Best off",
+     "when": "Di 29.12.",
+     "time": "20:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Comedy-Shows",
+     "url": "https://louco.app/events/die-schwerdtfegers-best-off-evnt_b8qqv1jz7h",
+     "label": "Tickets & Infos",
+     "img": "9eb3ca27dd680d15.jpg",
      "multi": false
     },
     {
@@ -455,6 +599,42 @@
      "multi": false
     },
     {
+     "id": "evnt_ml806o0r7d",
+     "title": "U-Bahn Kontrollöre in…",
+     "when": "Di 29.12.",
+     "time": "19:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 32,80 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/u-bahn-kontrollore-in-tiefgefrorenen-frauenkleidern-evnt_ml806o0r7d",
+     "label": "Tickets & Infos",
+     "img": "eb7b536db1d8e043.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgafej9hb7",
+     "title": "Der Nussknacker - Der Nussknacker",
+     "when": "Di 29.12.",
+     "time": "19:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 49,50 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/der-nussknacker-der-nussknacker-evnt_mgafej9hb7",
+     "label": "Tickets & Infos",
+     "img": "76c0a75a071204e4.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_b9926e4925",
      "title": "Romeo & Julia – Liebe ist alles",
      "when": "Di 29.12.",
@@ -470,6 +650,42 @@
      "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
      "label": "Tickets & Infos",
      "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ls6opicvnw",
+     "title": "Im Weißen Rössl à trois",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Volksbühne im Großen Hirschgraben",
+     "price": "ab 24 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/im-weissen-rossl-a-trois-evnt_ls6opicvnw",
+     "label": "Tickets & Infos",
+     "img": "7fea83834ab201f9.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b8qqv1jz7h",
+     "title": "Die Schwerdtfegers - Best off",
+     "when": "Di 29.12.",
+     "time": "20:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Comedy-Shows",
+     "url": "https://louco.app/events/die-schwerdtfegers-best-off-evnt_b8qqv1jz7h",
+     "label": "Tickets & Infos",
+     "img": "9eb3ca27dd680d15.jpg",
      "multi": false
     },
     {
