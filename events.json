@@ -105,7 +105,44 @@
     "2026-12-29",
     "2026-12-29"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_ml806o0r7d",
+     "title": "U-Bahn Kontrollöre in tiefgefrorenen Frauenkleidern",
+     "when": "Di 29.12.",
+     "time": "19:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 32,80 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/u-bahn-kontrollore-in-tiefgefrorenen-frauenkleidern-evnt_ml806o0r7d",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_b9926e4925",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
@@ -113,6 +150,42 @@
     "2027-01-03"
    ],
    "items": [
+    {
+     "id": "evnt_lr326526e2",
+     "title": "Silvester im Tigerpalast",
+     "when": "Fr 1.1.",
+     "time": "00:05",
+     "date": "2027-01-01",
+     "span": [
+      "2027-01-01",
+      "2027-01-01"
+     ],
+     "venue": "Tigerpalast",
+     "price": "ab 144 €",
+     "kind": "",
+     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_lr326526e2",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "evnt_88t4k9z3r6",
+     "title": "Schwanensee – Grand Classic Ballet",
+     "when": "Sa 2.1.",
+     "time": "20:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Messe Frankfurt / Congress Center",
+     "price": "ab 19,95 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
     {
      "id": "evnt_apjw6gnpld",
      "title": "Löwen Frankfurt vs. ERC Ingolstadt",
@@ -147,6 +220,24 @@
      "url": "https://louco.app/events/wladimir-kaminer-muttertage-evnt_mlbuau7l4b",
      "label": "Tickets & Infos",
      "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_a5bc7449e9",
+     "title": "Feuerwerk der Turnkunst",
+     "when": "So 3.1.",
+     "time": "19:00",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "",
+     "kind": "Show",
+     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/feuerwerk-der-turnkunst.html",
+     "label": "Tickets & Infos",
+     "img": "9e6be8918a70a55f.jpg",
      "multi": false
     }
    ]
@@ -248,6 +339,96 @@
      "multi": false
     },
     {
+     "id": "evnt_ml806o0r7d",
+     "title": "U-Bahn Kontrollöre in tiefgefrorenen Frauenkleidern",
+     "when": "Di 29.12.",
+     "time": "19:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 32,80 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/u-bahn-kontrollore-in-tiefgefrorenen-frauenkleidern-evnt_ml806o0r7d",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_b9926e4925",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_488586e4cc",
+     "title": "Unheilig – Liebe, Glaube, Monster Tour",
+     "when": "Mi 30.12.",
+     "time": "19:15",
+     "date": "2026-12-30",
+     "span": [
+      "2026-12-30",
+      "2026-12-30"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "",
+     "kind": "Konzert",
+     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/unheilig.html",
+     "label": "Tickets & Infos",
+     "img": "d26440f588b430f5.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_lr326526e2",
+     "title": "Silvester im Tigerpalast",
+     "when": "Fr 1.1.",
+     "time": "00:05",
+     "date": "2027-01-01",
+     "span": [
+      "2027-01-01",
+      "2027-01-01"
+     ],
+     "venue": "Tigerpalast",
+     "price": "ab 144 €",
+     "kind": "",
+     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_lr326526e2",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "evnt_88t4k9z3r6",
+     "title": "Schwanensee – Grand Classic Ballet",
+     "when": "Sa 2.1.",
+     "time": "20:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Messe Frankfurt / Congress Center",
+     "price": "ab 19,95 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
      "id": "evnt_apjw6gnpld",
      "title": "Löwen Frankfurt vs. ERC Ingolstadt",
      "when": "So 3.1.",
@@ -281,6 +462,24 @@
      "url": "https://louco.app/events/wladimir-kaminer-muttertage-evnt_mlbuau7l4b",
      "label": "Tickets & Infos",
      "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_a5bc7449e9",
+     "title": "Feuerwerk der Turnkunst",
+     "when": "So 3.1.",
+     "time": "19:00",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "",
+     "kind": "Show",
+     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/feuerwerk-der-turnkunst.html",
+     "label": "Tickets & Infos",
+     "img": "9e6be8918a70a55f.jpg",
      "multi": false
     }
    ]
@@ -379,6 +578,60 @@
      "url": "https://louco.app/events/volkerball-a-tribute-to-rammstein-engel-tour-2026-evnt_ml7ehcj0e9",
      "label": "Tickets & Infos",
      "img": "115dcb7ea8376f61.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ml806o0r7d",
+     "title": "U-Bahn Kontrollöre in tiefgefrorenen Frauenkleidern",
+     "when": "Di 29.12.",
+     "time": "19:00",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "ab 32,80 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/u-bahn-kontrollore-in-tiefgefrorenen-frauenkleidern-evnt_ml806o0r7d",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_b9926e4925",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_488586e4cc",
+     "title": "Unheilig – Liebe, Glaube, Monster Tour",
+     "when": "Mi 30.12.",
+     "time": "19:15",
+     "date": "2026-12-30",
+     "span": [
+      "2026-12-30",
+      "2026-12-30"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "",
+     "kind": "Konzert",
+     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/unheilig.html",
+     "label": "Tickets & Infos",
+     "img": "d26440f588b430f5.jpg",
      "multi": false
     }
    ]
