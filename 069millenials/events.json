@@ -9,6 +9,24 @@
    ],
    "items": [
     {
+     "id": "ext_66b719eaec",
+     "title": "Candlelight: Phil Collins",
+     "when": "Mo 28.12.",
+     "time": "18:30",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 65 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/612729",
+     "label": "Tickets & Infos",
+     "img": "dd34a1e424af4c3b.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_bf04ee1192",
      "title": "Ehrlich Brothers – Wonderworld",
      "when": "Mo 28.12.",
@@ -96,6 +114,24 @@
      "url": "https://louco.app/events/volkerball-a-tribute-to-rammstein-engel-tour-2026-evnt_ml7ehcj0e9",
      "label": "Tickets & Infos",
      "img": "115dcb7ea8376f61.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_5f155a0e46",
+     "title": "Candlelight: Tribut an Linkin Park",
+     "when": "Mo 28.12.",
+     "time": "20:30",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 33 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/197741",
+     "label": "Tickets & Infos",
+     "img": "698640aface23f11.jpg",
      "multi": false
     }
    ]
@@ -105,14 +141,88 @@
     "2026-12-29",
     "2026-12-29"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "ext_b9926e4925",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
     "2027-01-01",
     "2027-01-03"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_88t4k9z3r6",
+     "title": "Schwanensee",
+     "when": "Sa 2.1.",
+     "time": "20:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Messe Frankfurt / Congress Center",
+     "price": "ab 19,95 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
+     "label": "Tickets & Infos",
+     "img": "ed0befb0cb997e26.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_bf6f7c5626",
+     "title": "GIBSON LOVES SATURDAYS",
+     "when": "Sa 2.1.",
+     "time": "23:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Gibson Club",
+     "price": "ab 18 €",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/gibson-loves-saturdays/",
+     "label": "Tickets & Infos",
+     "img": "060d5d3c65ad3e54.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apjw6gnpld",
+     "title": "Löwen Frankfurt vs. ERC Ingolstadt",
+     "when": "So 3.1.",
+     "time": "16:30",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-erc-ingolstadt-evnt_apjw6gnpld",
+     "label": "Tickets & Infos",
+     "img": "282bb597795533a6.jpg",
+     "multi": false
+    }
+   ]
   },
   "woche": {
    "range": [
@@ -120,6 +230,24 @@
     "2027-01-03"
    ],
    "items": [
+    {
+     "id": "ext_66b719eaec",
+     "title": "Candlelight: Phil Collins",
+     "when": "Mo 28.12.",
+     "time": "18:30",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 65 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/612729",
+     "label": "Tickets & Infos",
+     "img": "dd34a1e424af4c3b.jpg",
+     "multi": false
+    },
     {
      "id": "ext_bf04ee1192",
      "title": "Ehrlich Brothers – Wonderworld",
@@ -208,6 +336,168 @@
      "url": "https://louco.app/events/volkerball-a-tribute-to-rammstein-engel-tour-2026-evnt_ml7ehcj0e9",
      "label": "Tickets & Infos",
      "img": "115dcb7ea8376f61.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_5f155a0e46",
+     "title": "Candlelight: Tribut an Linkin Park",
+     "when": "Mo 28.12.",
+     "time": "20:30",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 33 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/197741",
+     "label": "Tickets & Infos",
+     "img": "698640aface23f11.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_b9926e4925",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_bc7d6b4bca",
+     "title": "Unheilig",
+     "when": "Mi 30.12.",
+     "time": "19:15",
+     "date": "2026-12-30",
+     "span": [
+      "2026-12-30",
+      "2026-12-30"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "",
+     "kind": "Konzert",
+     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/unheilig.html",
+     "label": "Tickets & Infos",
+     "img": "d26440f588b430f5.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b5rhjkdbjo",
+     "title": "hart aber fake 2.0",
+     "when": "Mi 30.12.",
+     "time": "20:00",
+     "date": "2026-12-30",
+     "span": [
+      "2026-12-30",
+      "2026-12-30"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjkdbjo",
+     "label": "Tickets & Infos",
+     "img": "af1e790e6c95d98b.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgafej2nil",
+     "title": "Das Phantom der Oper",
+     "when": "Do 31.12.",
+     "time": "18:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 66,35 €",
+     "kind": "Musicals",
+     "url": "https://louco.app/events/die-originalproduktion-von-sassonsautter-das-phantom-der-oper-evnt_mgafej2nil",
+     "label": "Tickets & Infos",
+     "img": "5fc483dbc8a87e8a.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mlab1ydpbm",
+     "title": "Monsieur Brezelberger",
+     "when": "Do 31.12.",
+     "time": "21:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Kabarett Die Käs",
+     "price": "ab 30,60 €",
+     "kind": "Comedy",
+     "url": "https://louco.app/events/monsieur-brezelberger-kaninchen-ohne-taille-evnt_mlab1ydpbm",
+     "label": "Tickets & Infos",
+     "img": "e195eddb3636f316.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_88t4k9z3r6",
+     "title": "Schwanensee",
+     "when": "Sa 2.1.",
+     "time": "20:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Messe Frankfurt / Congress Center",
+     "price": "ab 19,95 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
+     "label": "Tickets & Infos",
+     "img": "ed0befb0cb997e26.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_bf6f7c5626",
+     "title": "GIBSON LOVES SATURDAYS",
+     "when": "Sa 2.1.",
+     "time": "23:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Gibson Club",
+     "price": "ab 18 €",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/gibson-loves-saturdays/",
+     "label": "Tickets & Infos",
+     "img": "060d5d3c65ad3e54.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apjw6gnpld",
+     "title": "Löwen Frankfurt vs. ERC Ingolstadt",
+     "when": "So 3.1.",
+     "time": "16:30",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-erc-ingolstadt-evnt_apjw6gnpld",
+     "label": "Tickets & Infos",
+     "img": "282bb597795533a6.jpg",
      "multi": false
     }
    ]
@@ -219,6 +509,24 @@
    ],
    "items": [
     {
+     "id": "ext_66b719eaec",
+     "title": "Candlelight: Phil Collins",
+     "when": "Mo 28.12.",
+     "time": "18:30",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 65 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/612729",
+     "label": "Tickets & Infos",
+     "img": "dd34a1e424af4c3b.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_bf04ee1192",
      "title": "Ehrlich Brothers – Wonderworld",
      "when": "Mo 28.12.",
@@ -306,6 +614,114 @@
      "url": "https://louco.app/events/volkerball-a-tribute-to-rammstein-engel-tour-2026-evnt_ml7ehcj0e9",
      "label": "Tickets & Infos",
      "img": "115dcb7ea8376f61.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_5f155a0e46",
+     "title": "Candlelight: Tribut an Linkin Park",
+     "when": "Mo 28.12.",
+     "time": "20:30",
+     "date": "2026-12-28",
+     "span": [
+      "2026-12-28",
+      "2026-12-28"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 33 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/197741",
+     "label": "Tickets & Infos",
+     "img": "698640aface23f11.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_b9926e4925",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_bc7d6b4bca",
+     "title": "Unheilig",
+     "when": "Mi 30.12.",
+     "time": "19:15",
+     "date": "2026-12-30",
+     "span": [
+      "2026-12-30",
+      "2026-12-30"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "",
+     "kind": "Konzert",
+     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/unheilig.html",
+     "label": "Tickets & Infos",
+     "img": "d26440f588b430f5.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b5rhjkdbjo",
+     "title": "hart aber fake 2.0",
+     "when": "Mi 30.12.",
+     "time": "20:00",
+     "date": "2026-12-30",
+     "span": [
+      "2026-12-30",
+      "2026-12-30"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjkdbjo",
+     "label": "Tickets & Infos",
+     "img": "af1e790e6c95d98b.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgafej2nil",
+     "title": "Das Phantom der Oper",
+     "when": "Do 31.12.",
+     "time": "18:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 66,35 €",
+     "kind": "Musicals",
+     "url": "https://louco.app/events/die-originalproduktion-von-sassonsautter-das-phantom-der-oper-evnt_mgafej2nil",
+     "label": "Tickets & Infos",
+     "img": "5fc483dbc8a87e8a.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mlab1ydpbm",
+     "title": "Monsieur Brezelberger",
+     "when": "Do 31.12.",
+     "time": "21:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Kabarett Die Käs",
+     "price": "ab 30,60 €",
+     "kind": "Comedy",
+     "url": "https://louco.app/events/monsieur-brezelberger-kaninchen-ohne-taille-evnt_mlab1ydpbm",
+     "label": "Tickets & Infos",
+     "img": "e195eddb3636f316.jpg",
      "multi": false
     }
    ]

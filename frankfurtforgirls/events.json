@@ -105,14 +105,70 @@
     "2026-12-29",
     "2026-12-29"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "ext_b9926e4925",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
     "2027-01-01",
     "2027-01-03"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "ext_bf6f7c5626",
+     "title": "GIBSON LOVES SATURDAYS",
+     "when": "Sa 2.1.",
+     "time": "23:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Gibson Club",
+     "price": "ab 18 €",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/gibson-loves-saturdays/",
+     "label": "Tickets & Infos",
+     "img": "060d5d3c65ad3e54.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apjw6gnpld",
+     "title": "Löwen Frankfurt vs. ERC Ingolstadt",
+     "when": "So 3.1.",
+     "time": "16:30",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-erc-ingolstadt-evnt_apjw6gnpld",
+     "label": "Tickets & Infos",
+     "img": "282bb597795533a6.jpg",
+     "multi": false
+    }
+   ]
   },
   "woche": {
    "range": [
@@ -208,6 +264,96 @@
      "url": "https://louco.app/events/volkerball-a-tribute-to-rammstein-engel-tour-2026-evnt_ml7ehcj0e9",
      "label": "Tickets & Infos",
      "img": "115dcb7ea8376f61.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_b9926e4925",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b5rhjkdbjo",
+     "title": "hart aber fake 2.0",
+     "when": "Mi 30.12.",
+     "time": "20:00",
+     "date": "2026-12-30",
+     "span": [
+      "2026-12-30",
+      "2026-12-30"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjkdbjo",
+     "label": "Tickets & Infos",
+     "img": "af1e790e6c95d98b.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a38188c6a9",
+     "title": "SILVESTER PARTY im ZOOM",
+     "when": "Do 31.12.",
+     "time": "22:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/silvester-2026",
+     "label": "Tickets & Infos",
+     "img": "4af63770685fce00.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_bf6f7c5626",
+     "title": "GIBSON LOVES SATURDAYS",
+     "when": "Sa 2.1.",
+     "time": "23:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Gibson Club",
+     "price": "ab 18 €",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/gibson-loves-saturdays/",
+     "label": "Tickets & Infos",
+     "img": "060d5d3c65ad3e54.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_apjw6gnpld",
+     "title": "Löwen Frankfurt vs. ERC Ingolstadt",
+     "when": "So 3.1.",
+     "time": "16:30",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-erc-ingolstadt-evnt_apjw6gnpld",
+     "label": "Tickets & Infos",
+     "img": "282bb597795533a6.jpg",
      "multi": false
     }
    ]
@@ -306,6 +452,60 @@
      "url": "https://louco.app/events/volkerball-a-tribute-to-rammstein-engel-tour-2026-evnt_ml7ehcj0e9",
      "label": "Tickets & Infos",
      "img": "115dcb7ea8376f61.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_b9926e4925",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Di 29.12.",
+     "time": "19:30",
+     "date": "2026-12-29",
+     "span": [
+      "2026-12-29",
+      "2026-12-29"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18798",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b5rhjkdbjo",
+     "title": "hart aber fake 2.0",
+     "when": "Mi 30.12.",
+     "time": "20:00",
+     "date": "2026-12-30",
+     "span": [
+      "2026-12-30",
+      "2026-12-30"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjkdbjo",
+     "label": "Tickets & Infos",
+     "img": "af1e790e6c95d98b.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_a38188c6a9",
+     "title": "SILVESTER PARTY im ZOOM",
+     "when": "Do 31.12.",
+     "time": "22:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "ZOOM Frankfurt",
+     "price": "",
+     "kind": "Party",
+     "url": "https://zoomfrankfurt.com/programm/silvester-2026",
+     "label": "Tickets & Infos",
+     "img": "4af63770685fce00.jpg",
      "multi": false
     }
    ]
