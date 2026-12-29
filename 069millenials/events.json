@@ -1,142 +1,8 @@
 {
  "handle": "069millenials",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-28",
-    "2026-12-28"
-   ],
-   "items": [
-    {
-     "id": "ext_66b719eaec",
-     "title": "Candlelight: Phil Collins",
-     "when": "Mo 28.12.",
-     "time": "18:30",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Logenhaus zur Einigkeit",
-     "price": "ab 65 €",
-     "kind": "Konzert",
-     "url": "https://feverup.com/m/612729",
-     "label": "Tickets & Infos",
-     "img": "dd34a1e424af4c3b.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_bf04ee1192",
-     "title": "Ehrlich Brothers – Wonderworld",
-     "when": "Mo 28.12.",
-     "time": "19:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Festhalle Frankfurt",
-     "price": "ab 55,95 €",
-     "kind": "Show",
-     "url": "https://www.ehrlich-brothers.com/tickets",
-     "label": "Tickets & Infos",
-     "img": "78e1c7a23996db22.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_82u7rfyey9",
-     "title": "Wir haben Fragen - EMMVEE & SERDAR",
-     "when": "Mo 28.12.",
-     "time": "19:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 43,95 €",
-     "kind": "Comedy-Shows",
-     "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfyey9",
-     "label": "Tickets & Infos",
-     "img": "2cb6dac70858647d.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_sl3n0itr18",
-     "title": "Zauberdufft und Wonnegraus",
-     "when": "Mo 28.12.",
-     "time": "19:30",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Volksbühne im Großen Hirschgraben",
-     "price": "ab 24 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl3n0itr18",
-     "label": "Tickets & Infos",
-     "img": "7f28f060354258cd.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_ee2c6o47ie",
-     "title": "The Doors Tribute Band",
-     "when": "Mo 28.12.",
-     "time": "20:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Nachtleben",
-     "price": "ab 27,65 €",
-     "kind": "Impro",
-     "url": "https://louco.app/events/the-doors-tribute-band-evnt_ee2c6o47ie",
-     "label": "Tickets & Infos",
-     "img": "b972742768208bf2.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_ml7ehcj0e9",
-     "title": "VÖLKERBALL",
-     "when": "Mo 28.12.",
-     "time": "20:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 43,95 €",
-     "kind": "Tribute-Konzert",
-     "url": "https://louco.app/events/volkerball-a-tribute-to-rammstein-engel-tour-2026-evnt_ml7ehcj0e9",
-     "label": "Tickets & Infos",
-     "img": "115dcb7ea8376f61.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_5f155a0e46",
-     "title": "Candlelight: Tribut an Linkin Park",
-     "when": "Mo 28.12.",
-     "time": "20:30",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Logenhaus zur Einigkeit",
-     "price": "ab 33 €",
-     "kind": "Konzert",
-     "url": "https://feverup.com/m/197741",
-     "label": "Tickets & Infos",
-     "img": "698640aface23f11.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-29",
     "2026-12-29"
@@ -234,6 +100,50 @@
     }
    ]
   },
+  "morgen": {
+   "range": [
+    "2026-12-30",
+    "2026-12-30"
+   ],
+   "items": [
+    {
+     "id": "ext_bc7d6b4bca",
+     "title": "Unheilig",
+     "when": "Mi 30.12.",
+     "time": "19:15",
+     "date": "2026-12-30",
+     "span": [
+      "2026-12-30",
+      "2026-12-30"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "",
+     "kind": "Konzert",
+     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/unheilig.html",
+     "label": "Tickets & Infos",
+     "img": "d26440f588b430f5.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b5rhjkdbjo",
+     "title": "hart aber fake 2.0",
+     "when": "Mi 30.12.",
+     "time": "20:00",
+     "date": "2026-12-30",
+     "span": [
+      "2026-12-30",
+      "2026-12-30"
+     ],
+     "venue": "Theater Die Schmiere",
+     "price": "ab 19,50 €",
+     "kind": "Kabarett",
+     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjkdbjo",
+     "label": "Tickets & Infos",
+     "img": "af1e790e6c95d98b.jpg",
+     "multi": false
+    }
+   ]
+  },
   "wochenende": {
    "range": [
     "2027-01-01",
@@ -298,136 +208,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-28",
+    "2026-12-29",
     "2027-01-03"
    ],
    "items": [
-    {
-     "id": "ext_66b719eaec",
-     "title": "Candlelight: Phil Collins",
-     "when": "Mo 28.12.",
-     "time": "18:30",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Logenhaus zur Einigkeit",
-     "price": "ab 65 €",
-     "kind": "Konzert",
-     "url": "https://feverup.com/m/612729",
-     "label": "Tickets & Infos",
-     "img": "dd34a1e424af4c3b.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_bf04ee1192",
-     "title": "Ehrlich Brothers – Wonderworld",
-     "when": "Mo 28.12.",
-     "time": "19:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Festhalle Frankfurt",
-     "price": "ab 55,95 €",
-     "kind": "Show",
-     "url": "https://www.ehrlich-brothers.com/tickets",
-     "label": "Tickets & Infos",
-     "img": "78e1c7a23996db22.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_82u7rfyey9",
-     "title": "Wir haben Fragen - EMMVEE & SERDAR",
-     "when": "Mo 28.12.",
-     "time": "19:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 43,95 €",
-     "kind": "Comedy-Shows",
-     "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfyey9",
-     "label": "Tickets & Infos",
-     "img": "2cb6dac70858647d.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_sl3n0itr18",
-     "title": "Zauberdufft und Wonnegraus",
-     "when": "Mo 28.12.",
-     "time": "19:30",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Volksbühne im Großen Hirschgraben",
-     "price": "ab 24 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl3n0itr18",
-     "label": "Tickets & Infos",
-     "img": "7f28f060354258cd.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_ee2c6o47ie",
-     "title": "The Doors Tribute Band",
-     "when": "Mo 28.12.",
-     "time": "20:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Nachtleben",
-     "price": "ab 27,65 €",
-     "kind": "Impro",
-     "url": "https://louco.app/events/the-doors-tribute-band-evnt_ee2c6o47ie",
-     "label": "Tickets & Infos",
-     "img": "b972742768208bf2.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_ml7ehcj0e9",
-     "title": "VÖLKERBALL",
-     "when": "Mo 28.12.",
-     "time": "20:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 43,95 €",
-     "kind": "Tribute-Konzert",
-     "url": "https://louco.app/events/volkerball-a-tribute-to-rammstein-engel-tour-2026-evnt_ml7ehcj0e9",
-     "label": "Tickets & Infos",
-     "img": "115dcb7ea8376f61.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_5f155a0e46",
-     "title": "Candlelight: Tribut an Linkin Park",
-     "when": "Mo 28.12.",
-     "time": "20:30",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Logenhaus zur Einigkeit",
-     "price": "ab 33 €",
-     "kind": "Konzert",
-     "url": "https://feverup.com/m/197741",
-     "label": "Tickets & Infos",
-     "img": "698640aface23f11.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_ml806o0r7d",
      "title": "U-Bahn Kontrollöre in…",
@@ -648,136 +432,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-28",
+    "2026-12-29",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "ext_66b719eaec",
-     "title": "Candlelight: Phil Collins",
-     "when": "Mo 28.12.",
-     "time": "18:30",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Logenhaus zur Einigkeit",
-     "price": "ab 65 €",
-     "kind": "Konzert",
-     "url": "https://feverup.com/m/612729",
-     "label": "Tickets & Infos",
-     "img": "dd34a1e424af4c3b.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_bf04ee1192",
-     "title": "Ehrlich Brothers – Wonderworld",
-     "when": "Mo 28.12.",
-     "time": "19:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Festhalle Frankfurt",
-     "price": "ab 55,95 €",
-     "kind": "Show",
-     "url": "https://www.ehrlich-brothers.com/tickets",
-     "label": "Tickets & Infos",
-     "img": "78e1c7a23996db22.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_82u7rfyey9",
-     "title": "Wir haben Fragen - EMMVEE & SERDAR",
-     "when": "Mo 28.12.",
-     "time": "19:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 43,95 €",
-     "kind": "Comedy-Shows",
-     "url": "https://louco.app/events/wir-haben-fragen-emmvee-serdar-evnt_82u7rfyey9",
-     "label": "Tickets & Infos",
-     "img": "2cb6dac70858647d.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_sl3n0itr18",
-     "title": "Zauberdufft und Wonnegraus",
-     "when": "Mo 28.12.",
-     "time": "19:30",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Volksbühne im Großen Hirschgraben",
-     "price": "ab 24 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/zauberdufft-und-wonnegraus-goethes-urfaust-evnt_sl3n0itr18",
-     "label": "Tickets & Infos",
-     "img": "7f28f060354258cd.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_ee2c6o47ie",
-     "title": "The Doors Tribute Band",
-     "when": "Mo 28.12.",
-     "time": "20:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Nachtleben",
-     "price": "ab 27,65 €",
-     "kind": "Impro",
-     "url": "https://louco.app/events/the-doors-tribute-band-evnt_ee2c6o47ie",
-     "label": "Tickets & Infos",
-     "img": "b972742768208bf2.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_ml7ehcj0e9",
-     "title": "VÖLKERBALL",
-     "when": "Mo 28.12.",
-     "time": "20:00",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Batschkapp",
-     "price": "ab 43,95 €",
-     "kind": "Tribute-Konzert",
-     "url": "https://louco.app/events/volkerball-a-tribute-to-rammstein-engel-tour-2026-evnt_ml7ehcj0e9",
-     "label": "Tickets & Infos",
-     "img": "115dcb7ea8376f61.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_5f155a0e46",
-     "title": "Candlelight: Tribut an Linkin Park",
-     "when": "Mo 28.12.",
-     "time": "20:30",
-     "date": "2026-12-28",
-     "span": [
-      "2026-12-28",
-      "2026-12-28"
-     ],
-     "venue": "Logenhaus zur Einigkeit",
-     "price": "ab 33 €",
-     "kind": "Konzert",
-     "url": "https://feverup.com/m/197741",
-     "label": "Tickets & Infos",
-     "img": "698640aface23f11.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_ml806o0r7d",
      "title": "U-Bahn Kontrollöre in…",
