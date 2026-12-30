@@ -105,7 +105,98 @@
     "2026-12-31",
     "2026-12-31"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_mgafej2nil",
+     "title": "Das Phantom der Oper",
+     "when": "Do 31.12.",
+     "time": "18:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 66,35 €",
+     "kind": "Musical",
+     "url": "https://louco.app/events/die-originalproduktion-von-sassonsautter-das-phantom-der-oper-evnt_mgafej2nil",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_8dab0e6edc",
+     "title": "Silvester Club Cruise",
+     "when": "Do 31.12.",
+     "time": "21:30",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Eiserner Steg",
+     "price": "ab 89 €",
+     "kind": "Party-Schiff auf dem Main",
+     "url": "https://www.primus-linie.de/de/fahrten/silvester-club-cruise-frankfurt-2026-170",
+     "label": "Tickets & Infos",
+     "img": "935ea4e4620f6dc2.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7eaa41c166",
+     "title": "The Last Invitation",
+     "when": "Do 31.12.",
+     "time": "21:30",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Westhafen Pier 1",
+     "price": "ab 75 €",
+     "kind": "Party am Main",
+     "url": "https://www.houseofjugos.com/events/the-last-invitation-silvester",
+     "label": "Tickets & Infos",
+     "img": "86819e4880627dad.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_9793613189",
+     "title": "2000er Silvester Party",
+     "when": "Do 31.12.",
+     "time": "22:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 23,68 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/2000er-silvester-party-frankfurt-nachtleben-2026-12-31-220000",
+     "label": "Tickets & Infos",
+     "img": "30eb28cbce6c3d9f.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_46250d733b",
+     "title": "Batschkapp Silvester Party",
+     "when": "Do 31.12.",
+     "time": "22:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Batschkapp",
+     "price": "Restkarten 30 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/batschkapp-silvester-party-frankfurt-batschkapp-2026-12-31-220000",
+     "label": "Tickets & Infos",
+     "img": "6e6efb39a397b8a3.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
@@ -125,7 +216,7 @@
      ],
      "venue": "Tigerpalast",
      "price": "ab 144 €",
-     "kind": "",
+     "kind": "Varieté-Show",
      "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_lr326526e2",
      "label": "Tickets & Infos",
      "img": null,
@@ -302,6 +393,96 @@
      "multi": false
     },
     {
+     "id": "evnt_mgafej2nil",
+     "title": "Das Phantom der Oper",
+     "when": "Do 31.12.",
+     "time": "18:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 66,35 €",
+     "kind": "Musical",
+     "url": "https://louco.app/events/die-originalproduktion-von-sassonsautter-das-phantom-der-oper-evnt_mgafej2nil",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_8dab0e6edc",
+     "title": "Silvester Club Cruise",
+     "when": "Do 31.12.",
+     "time": "21:30",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Eiserner Steg",
+     "price": "ab 89 €",
+     "kind": "Party-Schiff auf dem Main",
+     "url": "https://www.primus-linie.de/de/fahrten/silvester-club-cruise-frankfurt-2026-170",
+     "label": "Tickets & Infos",
+     "img": "935ea4e4620f6dc2.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7eaa41c166",
+     "title": "The Last Invitation",
+     "when": "Do 31.12.",
+     "time": "21:30",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Westhafen Pier 1",
+     "price": "ab 75 €",
+     "kind": "Party am Main",
+     "url": "https://www.houseofjugos.com/events/the-last-invitation-silvester",
+     "label": "Tickets & Infos",
+     "img": "86819e4880627dad.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_9793613189",
+     "title": "2000er Silvester Party",
+     "when": "Do 31.12.",
+     "time": "22:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 23,68 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/2000er-silvester-party-frankfurt-nachtleben-2026-12-31-220000",
+     "label": "Tickets & Infos",
+     "img": "30eb28cbce6c3d9f.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_46250d733b",
+     "title": "Batschkapp Silvester Party",
+     "when": "Do 31.12.",
+     "time": "22:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Batschkapp",
+     "price": "Restkarten 30 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/batschkapp-silvester-party-frankfurt-batschkapp-2026-12-31-220000",
+     "label": "Tickets & Infos",
+     "img": "6e6efb39a397b8a3.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_lr326526e2",
      "title": "Silvester im Tigerpalast",
      "when": "Fr 1.1.",
@@ -313,7 +494,7 @@
      ],
      "venue": "Tigerpalast",
      "price": "ab 144 €",
-     "kind": "",
+     "kind": "Varieté-Show",
      "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_lr326526e2",
      "label": "Tickets & Infos",
      "img": null,
@@ -487,6 +668,96 @@
      "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61a5pir6v",
      "label": "Tickets & Infos",
      "img": "1459eccb7cbbc5de.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mgafej2nil",
+     "title": "Das Phantom der Oper",
+     "when": "Do 31.12.",
+     "time": "18:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Jahrhunderthalle Frankfurt",
+     "price": "ab 66,35 €",
+     "kind": "Musical",
+     "url": "https://louco.app/events/die-originalproduktion-von-sassonsautter-das-phantom-der-oper-evnt_mgafej2nil",
+     "label": "Tickets & Infos",
+     "img": null,
+     "multi": false
+    },
+    {
+     "id": "ext_8dab0e6edc",
+     "title": "Silvester Club Cruise",
+     "when": "Do 31.12.",
+     "time": "21:30",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Eiserner Steg",
+     "price": "ab 89 €",
+     "kind": "Party-Schiff auf dem Main",
+     "url": "https://www.primus-linie.de/de/fahrten/silvester-club-cruise-frankfurt-2026-170",
+     "label": "Tickets & Infos",
+     "img": "935ea4e4620f6dc2.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_7eaa41c166",
+     "title": "The Last Invitation",
+     "when": "Do 31.12.",
+     "time": "21:30",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Westhafen Pier 1",
+     "price": "ab 75 €",
+     "kind": "Party am Main",
+     "url": "https://www.houseofjugos.com/events/the-last-invitation-silvester",
+     "label": "Tickets & Infos",
+     "img": "86819e4880627dad.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_9793613189",
+     "title": "2000er Silvester Party",
+     "when": "Do 31.12.",
+     "time": "22:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Nachtleben",
+     "price": "ab 23,68 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/2000er-silvester-party-frankfurt-nachtleben-2026-12-31-220000",
+     "label": "Tickets & Infos",
+     "img": "30eb28cbce6c3d9f.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_46250d733b",
+     "title": "Batschkapp Silvester Party",
+     "when": "Do 31.12.",
+     "time": "22:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Batschkapp",
+     "price": "Restkarten 30 €",
+     "kind": "Party",
+     "url": "https://www.batschkapp.net/events/batschkapp-silvester-party-frankfurt-batschkapp-2026-12-31-220000",
+     "label": "Tickets & Infos",
+     "img": "6e6efb39a397b8a3.jpg",
      "multi": false
     }
    ]
