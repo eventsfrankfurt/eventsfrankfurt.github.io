@@ -53,6 +53,24 @@
    ],
    "items": [
     {
+     "id": "evnt_ml9rbnbef5",
+     "title": "ARD-Silvesterkonzert",
+     "when": "Do 31.12.",
+     "time": "17:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "HR-Fernsehstudios",
+     "price": "ab 20 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/ard-silvesterkonzert-evnt_ml9rbnbef5",
+     "label": "Tickets & Infos",
+     "img": "1e7d5bec0f08766f.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mgafej2nil",
      "title": "Das Phantom der Oper",
      "when": "Do 31.12.",
@@ -71,6 +89,42 @@
      "multi": false
     },
     {
+     "id": "ext_89cefca627",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Do 31.12.",
+     "time": "19:30",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18801",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_10137mverj",
+     "title": "SILVESTER PARTY MIT DJ PARAM",
+     "when": "Do 31.12.",
+     "time": "21:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 23 €",
+     "kind": "Party",
+     "url": "https://louco.app/events/silvester-party-mit-dj-param-evnt_10137mverj",
+     "label": "Tickets & Infos",
+     "img": "a143caa58d798d10.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mlab1ydpbm",
      "title": "Monsieur Brezelberger",
      "when": "Do 31.12.",
@@ -86,6 +140,24 @@
      "url": "https://louco.app/events/monsieur-brezelberger-kaninchen-ohne-taille-evnt_mlab1ydpbm",
      "label": "Tickets & Infos",
      "img": "e195eddb3636f316.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_505e218647",
+     "title": "Heat New Years Eve",
+     "when": "Do 31.12.",
+     "time": "23:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Adam Riese",
+     "price": "ab 45,20 €",
+     "kind": "Party",
+     "url": "https://ra.co/events/2537892",
+     "label": "Tickets & Infos",
+     "img": "d890245a7ee619f2.jpg",
      "multi": false
     }
    ]
@@ -195,6 +267,24 @@
      "multi": false
     },
     {
+     "id": "evnt_ml9rbnbef5",
+     "title": "ARD-Silvesterkonzert",
+     "when": "Do 31.12.",
+     "time": "17:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "HR-Fernsehstudios",
+     "price": "ab 20 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/ard-silvesterkonzert-evnt_ml9rbnbef5",
+     "label": "Tickets & Infos",
+     "img": "1e7d5bec0f08766f.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mgafej2nil",
      "title": "Das Phantom der Oper",
      "when": "Do 31.12.",
@@ -213,6 +303,42 @@
      "multi": false
     },
     {
+     "id": "ext_89cefca627",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Do 31.12.",
+     "time": "19:30",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18801",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_10137mverj",
+     "title": "SILVESTER PARTY MIT DJ PARAM",
+     "when": "Do 31.12.",
+     "time": "21:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 23 €",
+     "kind": "Party",
+     "url": "https://louco.app/events/silvester-party-mit-dj-param-evnt_10137mverj",
+     "label": "Tickets & Infos",
+     "img": "a143caa58d798d10.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mlab1ydpbm",
      "title": "Monsieur Brezelberger",
      "when": "Do 31.12.",
@@ -228,6 +354,24 @@
      "url": "https://louco.app/events/monsieur-brezelberger-kaninchen-ohne-taille-evnt_mlab1ydpbm",
      "label": "Tickets & Infos",
      "img": "e195eddb3636f316.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_505e218647",
+     "title": "Heat New Years Eve",
+     "when": "Do 31.12.",
+     "time": "23:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Adam Riese",
+     "price": "ab 45,20 €",
+     "kind": "Party",
+     "url": "https://ra.co/events/2537892",
+     "label": "Tickets & Infos",
+     "img": "d890245a7ee619f2.jpg",
      "multi": false
     },
     {
@@ -329,6 +473,24 @@
      "multi": false
     },
     {
+     "id": "evnt_ml9rbnbef5",
+     "title": "ARD-Silvesterkonzert",
+     "when": "Do 31.12.",
+     "time": "17:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "HR-Fernsehstudios",
+     "price": "ab 20 €",
+     "kind": "Klassikkonzerte",
+     "url": "https://louco.app/events/ard-silvesterkonzert-evnt_ml9rbnbef5",
+     "label": "Tickets & Infos",
+     "img": "1e7d5bec0f08766f.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mgafej2nil",
      "title": "Das Phantom der Oper",
      "when": "Do 31.12.",
@@ -347,6 +509,42 @@
      "multi": false
     },
     {
+     "id": "ext_89cefca627",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Do 31.12.",
+     "time": "19:30",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18801",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_10137mverj",
+     "title": "SILVESTER PARTY MIT DJ PARAM",
+     "when": "Do 31.12.",
+     "time": "21:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Brotfabrik",
+     "price": "ab 23 €",
+     "kind": "Party",
+     "url": "https://louco.app/events/silvester-party-mit-dj-param-evnt_10137mverj",
+     "label": "Tickets & Infos",
+     "img": "a143caa58d798d10.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_mlab1ydpbm",
      "title": "Monsieur Brezelberger",
      "when": "Do 31.12.",
@@ -362,6 +560,24 @@
      "url": "https://louco.app/events/monsieur-brezelberger-kaninchen-ohne-taille-evnt_mlab1ydpbm",
      "label": "Tickets & Infos",
      "img": "e195eddb3636f316.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_505e218647",
+     "title": "Heat New Years Eve",
+     "when": "Do 31.12.",
+     "time": "23:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Adam Riese",
+     "price": "ab 45,20 €",
+     "kind": "Party",
+     "url": "https://ra.co/events/2537892",
+     "label": "Tickets & Infos",
+     "img": "d890245a7ee619f2.jpg",
      "multi": false
     }
    ]
