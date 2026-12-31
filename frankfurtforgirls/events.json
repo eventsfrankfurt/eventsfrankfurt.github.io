@@ -141,7 +141,26 @@
     "2027-01-01",
     "2027-01-01"
    ],
-   "items": []
+   "items": [
+    {
+     "id": "evnt_e61c4r6kwz",
+     "title": "Oh mein Gott!",
+     "when": "Fr 1.1.",
+     "time": "20:00",
+     "date": "2027-01-01",
+     "span": [
+      "2027-01-01",
+      "2027-01-01"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 25,40 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61c4r6kwz",
+     "label": "Tickets & Infos",
+     "img": "1459eccb7cbbc5de.jpg",
+     "multi": false
+    }
+   ]
   },
   "wochenende": {
    "range": [
@@ -149,6 +168,42 @@
     "2027-01-03"
    ],
    "items": [
+    {
+     "id": "evnt_e61c4r6kwz",
+     "title": "Oh mein Gott!",
+     "when": "Fr 1.1.",
+     "time": "20:00",
+     "date": "2027-01-01",
+     "span": [
+      "2027-01-01",
+      "2027-01-01"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 25,40 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61c4r6kwz",
+     "label": "Tickets & Infos",
+     "img": "1459eccb7cbbc5de.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_88t4k9z3r6",
+     "title": "Schwanensee",
+     "when": "Sa 2.1.",
+     "time": "20:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Messe Frankfurt / Congress Center",
+     "price": "ab 19,95 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
+     "label": "Tickets & Infos",
+     "img": "ed0befb0cb997e26.jpg",
+     "multi": false
+    },
     {
      "id": "ext_bf6f7c5626",
      "title": "GIBSON LOVES SATURDAYS",
@@ -183,6 +238,42 @@
      "url": "https://louco.app/events/lowen-frankfurt-erc-ingolstadt-evnt_apjw6gnpld",
      "label": "Tickets & Infos",
      "img": "282bb597795533a6.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_294d4b39da",
+     "title": "Candlelight: Ariana Grande",
+     "when": "So 3.1.",
+     "time": "18:30",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 30 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/689833",
+     "label": "Tickets & Infos",
+     "img": "2ce0acb2ff211143.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mlbuau7l4b",
+     "title": "WLADIMIR KAMINER - Müttertage",
+     "when": "So 3.1.",
+     "time": "19:00",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 32,05 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wladimir-kaminer-muttertage-evnt_mlbuau7l4b",
+     "label": "Tickets & Infos",
+     "img": "6342d2d9584544d2.jpg",
      "multi": false
     }
    ]
@@ -320,6 +411,42 @@
      "multi": false
     },
     {
+     "id": "evnt_e61c4r6kwz",
+     "title": "Oh mein Gott!",
+     "when": "Fr 1.1.",
+     "time": "20:00",
+     "date": "2027-01-01",
+     "span": [
+      "2027-01-01",
+      "2027-01-01"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 25,40 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61c4r6kwz",
+     "label": "Tickets & Infos",
+     "img": "1459eccb7cbbc5de.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_88t4k9z3r6",
+     "title": "Schwanensee",
+     "when": "Sa 2.1.",
+     "time": "20:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Messe Frankfurt / Congress Center",
+     "price": "ab 19,95 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
+     "label": "Tickets & Infos",
+     "img": "ed0befb0cb997e26.jpg",
+     "multi": false
+    },
+    {
      "id": "ext_bf6f7c5626",
      "title": "GIBSON LOVES SATURDAYS",
      "when": "Sa 2.1.",
@@ -353,6 +480,42 @@
      "url": "https://louco.app/events/lowen-frankfurt-erc-ingolstadt-evnt_apjw6gnpld",
      "label": "Tickets & Infos",
      "img": "282bb597795533a6.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_294d4b39da",
+     "title": "Candlelight: Ariana Grande",
+     "when": "So 3.1.",
+     "time": "18:30",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 30 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/689833",
+     "label": "Tickets & Infos",
+     "img": "2ce0acb2ff211143.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mlbuau7l4b",
+     "title": "WLADIMIR KAMINER - Müttertage",
+     "when": "So 3.1.",
+     "time": "19:00",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 32,05 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wladimir-kaminer-muttertage-evnt_mlbuau7l4b",
+     "label": "Tickets & Infos",
+     "img": "6342d2d9584544d2.jpg",
      "multi": false
     }
    ]
