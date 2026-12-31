@@ -28,7 +28,7 @@
     },
     {
      "id": "evnt_mgafej2nil",
-     "title": "Die Originalproduktion von Sasson/Sautter",
+     "title": "DAS PHANTOM DER OPER",
      "when": "Do 31.12.",
      "time": "18:00",
      "date": "2026-12-31",
@@ -60,6 +60,42 @@
      "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18801",
      "label": "Tickets & Infos",
      "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s8stopce2j",
+     "title": "Internationale Varietérevue 2026/27",
+     "when": "Do 31.12.",
+     "time": "20:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Tigerpalast",
+     "price": "ab 144 €",
+     "kind": "",
+     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_s8stopce2j",
+     "label": "Tickets & Infos",
+     "img": "96fa2f6181920822.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_505e218647",
+     "title": "Heat New Years Eve",
+     "when": "Do 31.12.",
+     "time": "21:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Adam Riese",
+     "price": "ab 45,20 €",
+     "kind": "Party",
+     "url": "https://ra.co/events/2537892",
+     "label": "Tickets & Infos",
+     "img": "d890245a7ee619f2.jpg",
      "multi": false
     },
     {
@@ -96,24 +132,6 @@
      "url": "https://zoomfrankfurt.com/programm/silvester-2026",
      "label": "Tickets & Infos",
      "img": "4af63770685fce00.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_505e218647",
-     "title": "Heat New Years Eve",
-     "when": "Do 31.12.",
-     "time": "23:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Adam Riese",
-     "price": "ab 45,20 €",
-     "kind": "Party",
-     "url": "https://ra.co/events/2537892",
-     "label": "Tickets & Infos",
-     "img": "d890245a7ee619f2.jpg",
      "multi": false
     }
    ]
@@ -195,7 +213,7 @@
     },
     {
      "id": "evnt_mgafej2nil",
-     "title": "Die Originalproduktion von Sasson/Sautter",
+     "title": "DAS PHANTOM DER OPER",
      "when": "Do 31.12.",
      "time": "18:00",
      "date": "2026-12-31",
@@ -227,6 +245,42 @@
      "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18801",
      "label": "Tickets & Infos",
      "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s8stopce2j",
+     "title": "Internationale Varietérevue 2026/27",
+     "when": "Do 31.12.",
+     "time": "20:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Tigerpalast",
+     "price": "ab 144 €",
+     "kind": "",
+     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_s8stopce2j",
+     "label": "Tickets & Infos",
+     "img": "96fa2f6181920822.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_505e218647",
+     "title": "Heat New Years Eve",
+     "when": "Do 31.12.",
+     "time": "21:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Adam Riese",
+     "price": "ab 45,20 €",
+     "kind": "Party",
+     "url": "https://ra.co/events/2537892",
+     "label": "Tickets & Infos",
+     "img": "d890245a7ee619f2.jpg",
      "multi": false
     },
     {
@@ -263,24 +317,6 @@
      "url": "https://zoomfrankfurt.com/programm/silvester-2026",
      "label": "Tickets & Infos",
      "img": "4af63770685fce00.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_505e218647",
-     "title": "Heat New Years Eve",
-     "when": "Do 31.12.",
-     "time": "23:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Adam Riese",
-     "price": "ab 45,20 €",
-     "kind": "Party",
-     "url": "https://ra.co/events/2537892",
-     "label": "Tickets & Infos",
-     "img": "d890245a7ee619f2.jpg",
      "multi": false
     },
     {
@@ -347,7 +383,7 @@
     },
     {
      "id": "evnt_mgafej2nil",
-     "title": "Die Originalproduktion von Sasson/Sautter",
+     "title": "DAS PHANTOM DER OPER",
      "when": "Do 31.12.",
      "time": "18:00",
      "date": "2026-12-31",
@@ -379,6 +415,42 @@
      "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18801",
      "label": "Tickets & Infos",
      "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_s8stopce2j",
+     "title": "Internationale Varietérevue 2026/27",
+     "when": "Do 31.12.",
+     "time": "20:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Tigerpalast",
+     "price": "ab 144 €",
+     "kind": "",
+     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_s8stopce2j",
+     "label": "Tickets & Infos",
+     "img": "96fa2f6181920822.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_505e218647",
+     "title": "Heat New Years Eve",
+     "when": "Do 31.12.",
+     "time": "21:00",
+     "date": "2026-12-31",
+     "span": [
+      "2026-12-31",
+      "2026-12-31"
+     ],
+     "venue": "Adam Riese",
+     "price": "ab 45,20 €",
+     "kind": "Party",
+     "url": "https://ra.co/events/2537892",
+     "label": "Tickets & Infos",
+     "img": "d890245a7ee619f2.jpg",
      "multi": false
     },
     {
@@ -415,24 +487,6 @@
      "url": "https://zoomfrankfurt.com/programm/silvester-2026",
      "label": "Tickets & Infos",
      "img": "4af63770685fce00.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_505e218647",
-     "title": "Heat New Years Eve",
-     "when": "Do 31.12.",
-     "time": "23:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Adam Riese",
-     "price": "ab 45,20 €",
-     "kind": "Party",
-     "url": "https://ra.co/events/2537892",
-     "label": "Tickets & Infos",
-     "img": "d890245a7ee619f2.jpg",
      "multi": false
     }
    ]
