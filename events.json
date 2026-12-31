@@ -1,106 +1,8 @@
 {
  "handle": "events.frankfurt",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-30",
-    "2026-12-30"
-   ],
-   "items": [
-    {
-     "id": "evnt_mgafejfd92",
-     "title": "Der Nussknacker - Der Nussknacker",
-     "when": "Mi 30.12.",
-     "time": "19:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 49,50 €",
-     "kind": "Ballett & Tanz",
-     "url": "https://louco.app/events/der-nussknacker-der-nussknacker-evnt_mgafejfd92",
-     "label": "Tickets & Infos",
-     "img": "76c0a75a071204e4.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_488586e4cc",
-     "title": "Unheilig & Special Guests",
-     "when": "Mi 30.12.",
-     "time": "19:15",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Festhalle Frankfurt",
-     "price": "",
-     "kind": "Konzert",
-     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/unheilig.html",
-     "label": "Tickets & Infos",
-     "img": "d26440f588b430f5.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_e06925a685",
-     "title": "Romeo & Julia – Liebe ist alles",
-     "when": "Mi 30.12.",
-     "time": "19:30",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 69,99 €",
-     "kind": "Musical",
-     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18799",
-     "label": "Tickets & Infos",
-     "img": "13bc7edc42d41657.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b5rhjkdbjo",
-     "title": "hart aber fake 2.0",
-     "when": "Mi 30.12.",
-     "time": "20:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjkdbjo",
-     "label": "Tickets & Infos",
-     "img": "af1e790e6c95d98b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_e61a5pir6v",
-     "title": "Oh mein Gott!",
-     "when": "Mi 30.12.",
-     "time": "20:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 25,40 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61a5pir6v",
-     "label": "Tickets & Infos",
-     "img": "1459eccb7cbbc5de.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-31",
     "2026-12-31"
@@ -194,6 +96,32 @@
      "url": "https://www.batschkapp.net/events/batschkapp-silvester-party-frankfurt-batschkapp-2026-12-31-220000",
      "label": "Tickets & Infos",
      "img": "6e6efb39a397b8a3.jpg",
+     "multi": false
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2027-01-01",
+    "2027-01-01"
+   ],
+   "items": [
+    {
+     "id": "evnt_lr326526e2",
+     "title": "Silvester im Tigerpalast",
+     "when": "Fr 1.1.",
+     "time": "00:05",
+     "date": "2027-01-01",
+     "span": [
+      "2027-01-01",
+      "2027-01-01"
+     ],
+     "venue": "Tigerpalast",
+     "price": "ab 144 €",
+     "kind": "Varieté-Show",
+     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_lr326526e2",
+     "label": "Tickets & Infos",
+     "img": null,
      "multi": false
     }
    ]
@@ -298,100 +226,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-30",
+    "2026-12-31",
     "2027-01-03"
    ],
    "items": [
-    {
-     "id": "evnt_mgafejfd92",
-     "title": "Der Nussknacker - Der Nussknacker",
-     "when": "Mi 30.12.",
-     "time": "19:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 49,50 €",
-     "kind": "Ballett & Tanz",
-     "url": "https://louco.app/events/der-nussknacker-der-nussknacker-evnt_mgafejfd92",
-     "label": "Tickets & Infos",
-     "img": "76c0a75a071204e4.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_488586e4cc",
-     "title": "Unheilig & Special Guests",
-     "when": "Mi 30.12.",
-     "time": "19:15",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Festhalle Frankfurt",
-     "price": "",
-     "kind": "Konzert",
-     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/unheilig.html",
-     "label": "Tickets & Infos",
-     "img": "d26440f588b430f5.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_e06925a685",
-     "title": "Romeo & Julia – Liebe ist alles",
-     "when": "Mi 30.12.",
-     "time": "19:30",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 69,99 €",
-     "kind": "Musical",
-     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18799",
-     "label": "Tickets & Infos",
-     "img": "13bc7edc42d41657.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b5rhjkdbjo",
-     "title": "hart aber fake 2.0",
-     "when": "Mi 30.12.",
-     "time": "20:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjkdbjo",
-     "label": "Tickets & Infos",
-     "img": "af1e790e6c95d98b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_e61a5pir6v",
-     "title": "Oh mein Gott!",
-     "when": "Mi 30.12.",
-     "time": "20:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 25,40 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61a5pir6v",
-     "label": "Tickets & Infos",
-     "img": "1459eccb7cbbc5de.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_mgafej2nil",
      "title": "Das Phantom der Oper",
@@ -576,100 +414,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-30",
+    "2026-12-31",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "evnt_mgafejfd92",
-     "title": "Der Nussknacker - Der Nussknacker",
-     "when": "Mi 30.12.",
-     "time": "19:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 49,50 €",
-     "kind": "Ballett & Tanz",
-     "url": "https://louco.app/events/der-nussknacker-der-nussknacker-evnt_mgafejfd92",
-     "label": "Tickets & Infos",
-     "img": "76c0a75a071204e4.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_488586e4cc",
-     "title": "Unheilig & Special Guests",
-     "when": "Mi 30.12.",
-     "time": "19:15",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Festhalle Frankfurt",
-     "price": "",
-     "kind": "Konzert",
-     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/unheilig.html",
-     "label": "Tickets & Infos",
-     "img": "d26440f588b430f5.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_e06925a685",
-     "title": "Romeo & Julia – Liebe ist alles",
-     "when": "Mi 30.12.",
-     "time": "19:30",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 69,99 €",
-     "kind": "Musical",
-     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18799",
-     "label": "Tickets & Infos",
-     "img": "13bc7edc42d41657.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b5rhjkdbjo",
-     "title": "hart aber fake 2.0",
-     "when": "Mi 30.12.",
-     "time": "20:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjkdbjo",
-     "label": "Tickets & Infos",
-     "img": "af1e790e6c95d98b.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_e61a5pir6v",
-     "title": "Oh mein Gott!",
-     "when": "Mi 30.12.",
-     "time": "20:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 25,40 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61a5pir6v",
-     "label": "Tickets & Infos",
-     "img": "1459eccb7cbbc5de.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_mgafej2nil",
      "title": "Das Phantom der Oper",

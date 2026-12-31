@@ -1,52 +1,8 @@
 {
  "handle": "069millenials",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-30",
-    "2026-12-30"
-   ],
-   "items": [
-    {
-     "id": "ext_bc7d6b4bca",
-     "title": "Unheilig",
-     "when": "Mi 30.12.",
-     "time": "19:15",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Festhalle Frankfurt",
-     "price": "",
-     "kind": "Konzert",
-     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/unheilig.html",
-     "label": "Tickets & Infos",
-     "img": "d26440f588b430f5.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b5rhjkdbjo",
-     "title": "hart aber fake 2.0",
-     "when": "Mi 30.12.",
-     "time": "20:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjkdbjo",
-     "label": "Tickets & Infos",
-     "img": "af1e790e6c95d98b.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2026-12-31",
     "2026-12-31"
@@ -162,6 +118,13 @@
     }
    ]
   },
+  "morgen": {
+   "range": [
+    "2027-01-01",
+    "2027-01-01"
+   ],
+   "items": []
+  },
   "wochenende": {
    "range": [
     "2027-01-01",
@@ -226,46 +189,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-30",
+    "2026-12-31",
     "2027-01-03"
    ],
    "items": [
-    {
-     "id": "ext_bc7d6b4bca",
-     "title": "Unheilig",
-     "when": "Mi 30.12.",
-     "time": "19:15",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Festhalle Frankfurt",
-     "price": "",
-     "kind": "Konzert",
-     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/unheilig.html",
-     "label": "Tickets & Infos",
-     "img": "d26440f588b430f5.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b5rhjkdbjo",
-     "title": "hart aber fake 2.0",
-     "when": "Mi 30.12.",
-     "time": "20:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjkdbjo",
-     "label": "Tickets & Infos",
-     "img": "af1e790e6c95d98b.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_ml9rbnbef5",
      "title": "ARD-Silvesterkonzert",
@@ -432,46 +359,10 @@
   },
   "monat": {
    "range": [
-    "2026-12-30",
+    "2026-12-31",
     "2026-12-31"
    ],
    "items": [
-    {
-     "id": "ext_bc7d6b4bca",
-     "title": "Unheilig",
-     "when": "Mi 30.12.",
-     "time": "19:15",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Festhalle Frankfurt",
-     "price": "",
-     "kind": "Konzert",
-     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/unheilig.html",
-     "label": "Tickets & Infos",
-     "img": "d26440f588b430f5.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_b5rhjkdbjo",
-     "title": "hart aber fake 2.0",
-     "when": "Mi 30.12.",
-     "time": "20:00",
-     "date": "2026-12-30",
-     "span": [
-      "2026-12-30",
-      "2026-12-30"
-     ],
-     "venue": "Theater Die Schmiere",
-     "price": "ab 19,50 €",
-     "kind": "Kabarett",
-     "url": "https://louco.app/events/hart-aber-fake-20-evnt_b5rhjkdbjo",
-     "label": "Tickets & Infos",
-     "img": "af1e790e6c95d98b.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_ml9rbnbef5",
      "title": "ARD-Silvesterkonzert",
