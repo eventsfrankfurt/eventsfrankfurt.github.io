@@ -1,142 +1,8 @@
 {
  "handle": "frankfurtforgirls",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "categories": {
   "heute": {
-   "range": [
-    "2026-12-31",
-    "2026-12-31"
-   ],
-   "items": [
-    {
-     "id": "evnt_ml9rbnbef5",
-     "title": "ARD-Silvesterkonzert",
-     "when": "Do 31.12.",
-     "time": "17:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "HR-Fernsehstudios",
-     "price": "ab 20 €",
-     "kind": "Klassikkonzerte",
-     "url": "https://louco.app/events/ard-silvesterkonzert-evnt_ml9rbnbef5",
-     "label": "Tickets & Infos",
-     "img": "1e7d5bec0f08766f.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mgafej2nil",
-     "title": "DAS PHANTOM DER OPER",
-     "when": "Do 31.12.",
-     "time": "18:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 66,35 €",
-     "kind": "Musicals",
-     "url": "https://louco.app/events/die-originalproduktion-von-sassonsautter-das-phantom-der-oper-evnt_mgafej2nil",
-     "label": "Tickets & Infos",
-     "img": "5fc483dbc8a87e8a.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_89cefca627",
-     "title": "Romeo & Julia – Liebe ist alles",
-     "when": "Do 31.12.",
-     "time": "19:30",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 69,99 €",
-     "kind": "Musical",
-     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18801",
-     "label": "Tickets & Infos",
-     "img": "13bc7edc42d41657.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s8stopce2j",
-     "title": "Internationale Varietérevue 2026/27",
-     "when": "Do 31.12.",
-     "time": "20:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Tigerpalast",
-     "price": "ab 144 €",
-     "kind": "",
-     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_s8stopce2j",
-     "label": "Tickets & Infos",
-     "img": "96fa2f6181920822.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_505e218647",
-     "title": "Heat New Years Eve",
-     "when": "Do 31.12.",
-     "time": "21:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Adam Riese",
-     "price": "ab 45,20 €",
-     "kind": "Party",
-     "url": "https://ra.co/events/2537892",
-     "label": "Tickets & Infos",
-     "img": "d890245a7ee619f2.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_10137mverj",
-     "title": "SILVESTER PARTY MIT DJ PARAM",
-     "when": "Do 31.12.",
-     "time": "21:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 23 €",
-     "kind": "Party",
-     "url": "https://louco.app/events/silvester-party-mit-dj-param-evnt_10137mverj",
-     "label": "Tickets & Infos",
-     "img": "a143caa58d798d10.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a38188c6a9",
-     "title": "SILVESTER PARTY im ZOOM",
-     "when": "Do 31.12.",
-     "time": "22:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "",
-     "kind": "Party",
-     "url": "https://zoomfrankfurt.com/programm/silvester-2026",
-     "label": "Tickets & Infos",
-     "img": "4af63770685fce00.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2027-01-01",
     "2027-01-01"
@@ -158,6 +24,50 @@
      "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61c4r6kwz",
      "label": "Tickets & Infos",
      "img": "1459eccb7cbbc5de.jpg",
+     "multi": false
+    }
+   ]
+  },
+  "morgen": {
+   "range": [
+    "2027-01-02",
+    "2027-01-02"
+   ],
+   "items": [
+    {
+     "id": "evnt_88t4k9z3r6",
+     "title": "Schwanensee",
+     "when": "Sa 2.1.",
+     "time": "20:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Messe Frankfurt / Congress Center",
+     "price": "ab 19,95 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
+     "label": "Tickets & Infos",
+     "img": "ed0befb0cb997e26.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_bf6f7c5626",
+     "title": "GIBSON LOVES SATURDAYS",
+     "when": "Sa 2.1.",
+     "time": "23:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Gibson Club",
+     "price": "ab 18 €",
+     "kind": "Party",
+     "url": "https://gibson-club.de/events/gibson-loves-saturdays/",
+     "label": "Tickets & Infos",
+     "img": "060d5d3c65ad3e54.jpg",
      "multi": false
     }
    ]
@@ -280,136 +190,10 @@
   },
   "woche": {
    "range": [
-    "2026-12-31",
+    "2027-01-01",
     "2027-01-03"
    ],
    "items": [
-    {
-     "id": "evnt_ml9rbnbef5",
-     "title": "ARD-Silvesterkonzert",
-     "when": "Do 31.12.",
-     "time": "17:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "HR-Fernsehstudios",
-     "price": "ab 20 €",
-     "kind": "Klassikkonzerte",
-     "url": "https://louco.app/events/ard-silvesterkonzert-evnt_ml9rbnbef5",
-     "label": "Tickets & Infos",
-     "img": "1e7d5bec0f08766f.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mgafej2nil",
-     "title": "DAS PHANTOM DER OPER",
-     "when": "Do 31.12.",
-     "time": "18:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 66,35 €",
-     "kind": "Musicals",
-     "url": "https://louco.app/events/die-originalproduktion-von-sassonsautter-das-phantom-der-oper-evnt_mgafej2nil",
-     "label": "Tickets & Infos",
-     "img": "5fc483dbc8a87e8a.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_89cefca627",
-     "title": "Romeo & Julia – Liebe ist alles",
-     "when": "Do 31.12.",
-     "time": "19:30",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 69,99 €",
-     "kind": "Musical",
-     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18801",
-     "label": "Tickets & Infos",
-     "img": "13bc7edc42d41657.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s8stopce2j",
-     "title": "Internationale Varietérevue 2026/27",
-     "when": "Do 31.12.",
-     "time": "20:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Tigerpalast",
-     "price": "ab 144 €",
-     "kind": "",
-     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_s8stopce2j",
-     "label": "Tickets & Infos",
-     "img": "96fa2f6181920822.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_505e218647",
-     "title": "Heat New Years Eve",
-     "when": "Do 31.12.",
-     "time": "21:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Adam Riese",
-     "price": "ab 45,20 €",
-     "kind": "Party",
-     "url": "https://ra.co/events/2537892",
-     "label": "Tickets & Infos",
-     "img": "d890245a7ee619f2.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_10137mverj",
-     "title": "SILVESTER PARTY MIT DJ PARAM",
-     "when": "Do 31.12.",
-     "time": "21:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Brotfabrik",
-     "price": "ab 23 €",
-     "kind": "Party",
-     "url": "https://louco.app/events/silvester-party-mit-dj-param-evnt_10137mverj",
-     "label": "Tickets & Infos",
-     "img": "a143caa58d798d10.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_a38188c6a9",
-     "title": "SILVESTER PARTY im ZOOM",
-     "when": "Do 31.12.",
-     "time": "22:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "ZOOM Frankfurt",
-     "price": "",
-     "kind": "Party",
-     "url": "https://zoomfrankfurt.com/programm/silvester-2026",
-     "label": "Tickets & Infos",
-     "img": "4af63770685fce00.jpg",
-     "multi": false
-    },
     {
      "id": "evnt_e61c4r6kwz",
      "title": "Oh mein Gott!",
@@ -522,134 +306,260 @@
   },
   "monat": {
    "range": [
-    "2026-12-31",
-    "2026-12-31"
+    "2027-01-01",
+    "2027-01-31"
    ],
    "items": [
     {
-     "id": "evnt_ml9rbnbef5",
-     "title": "ARD-Silvesterkonzert",
-     "when": "Do 31.12.",
-     "time": "17:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "HR-Fernsehstudios",
-     "price": "ab 20 €",
-     "kind": "Klassikkonzerte",
-     "url": "https://louco.app/events/ard-silvesterkonzert-evnt_ml9rbnbef5",
-     "label": "Tickets & Infos",
-     "img": "1e7d5bec0f08766f.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_mgafej2nil",
-     "title": "DAS PHANTOM DER OPER",
-     "when": "Do 31.12.",
-     "time": "18:00",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Jahrhunderthalle Frankfurt",
-     "price": "ab 66,35 €",
-     "kind": "Musicals",
-     "url": "https://louco.app/events/die-originalproduktion-von-sassonsautter-das-phantom-der-oper-evnt_mgafej2nil",
-     "label": "Tickets & Infos",
-     "img": "5fc483dbc8a87e8a.jpg",
-     "multi": false
-    },
-    {
-     "id": "ext_89cefca627",
-     "title": "Romeo & Julia – Liebe ist alles",
-     "when": "Do 31.12.",
-     "time": "19:30",
-     "date": "2026-12-31",
-     "span": [
-      "2026-12-31",
-      "2026-12-31"
-     ],
-     "venue": "Alte Oper",
-     "price": "ab 69,99 €",
-     "kind": "Musical",
-     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18801",
-     "label": "Tickets & Infos",
-     "img": "13bc7edc42d41657.jpg",
-     "multi": false
-    },
-    {
-     "id": "evnt_s8stopce2j",
-     "title": "Internationale Varietérevue 2026/27",
-     "when": "Do 31.12.",
+     "id": "evnt_e61c4r6kwz",
+     "title": "Oh mein Gott!",
+     "when": "Fr 1.1.",
      "time": "20:00",
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "span": [
-      "2026-12-31",
-      "2026-12-31"
+      "2027-01-01",
+      "2027-01-01"
      ],
-     "venue": "Tigerpalast",
-     "price": "ab 144 €",
-     "kind": "",
-     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_s8stopce2j",
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 25,40 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61c4r6kwz",
      "label": "Tickets & Infos",
-     "img": "96fa2f6181920822.jpg",
+     "img": "1459eccb7cbbc5de.jpg",
      "multi": false
     },
     {
-     "id": "ext_505e218647",
-     "title": "Heat New Years Eve",
-     "when": "Do 31.12.",
-     "time": "21:00",
-     "date": "2026-12-31",
+     "id": "evnt_88t4k9z3r6",
+     "title": "Schwanensee",
+     "when": "Sa 2.1.",
+     "time": "20:00",
+     "date": "2027-01-02",
      "span": [
-      "2026-12-31",
-      "2026-12-31"
+      "2027-01-02",
+      "2027-01-02"
      ],
-     "venue": "Adam Riese",
-     "price": "ab 45,20 €",
+     "venue": "Messe Frankfurt / Congress Center",
+     "price": "ab 19,95 €",
+     "kind": "Ballett & Tanz",
+     "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
+     "label": "Tickets & Infos",
+     "img": "ed0befb0cb997e26.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_bf6f7c5626",
+     "title": "GIBSON LOVES SATURDAYS",
+     "when": "Sa 2.1.",
+     "time": "23:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Gibson Club",
+     "price": "ab 18 €",
      "kind": "Party",
-     "url": "https://ra.co/events/2537892",
+     "url": "https://gibson-club.de/events/gibson-loves-saturdays/",
      "label": "Tickets & Infos",
-     "img": "d890245a7ee619f2.jpg",
+     "img": "060d5d3c65ad3e54.jpg",
      "multi": false
     },
     {
-     "id": "evnt_10137mverj",
-     "title": "SILVESTER PARTY MIT DJ PARAM",
-     "when": "Do 31.12.",
-     "time": "21:00",
-     "date": "2026-12-31",
+     "id": "evnt_apjw6gnpld",
+     "title": "Löwen Frankfurt vs. ERC Ingolstadt",
+     "when": "So 3.1.",
+     "time": "16:30",
+     "date": "2027-01-03",
      "span": [
-      "2026-12-31",
-      "2026-12-31"
+      "2027-01-03",
+      "2027-01-03"
      ],
-     "venue": "Brotfabrik",
-     "price": "ab 23 €",
-     "kind": "Party",
-     "url": "https://louco.app/events/silvester-party-mit-dj-param-evnt_10137mverj",
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-erc-ingolstadt-evnt_apjw6gnpld",
      "label": "Tickets & Infos",
-     "img": "a143caa58d798d10.jpg",
+     "img": "282bb597795533a6.jpg",
      "multi": false
     },
     {
-     "id": "ext_a38188c6a9",
-     "title": "SILVESTER PARTY im ZOOM",
-     "when": "Do 31.12.",
-     "time": "22:00",
-     "date": "2026-12-31",
+     "id": "ext_294d4b39da",
+     "title": "Candlelight: Ariana Grande",
+     "when": "So 3.1.",
+     "time": "18:30",
+     "date": "2027-01-03",
      "span": [
-      "2026-12-31",
-      "2026-12-31"
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Logenhaus zur Einigkeit",
+     "price": "ab 30 €",
+     "kind": "Konzert",
+     "url": "https://feverup.com/m/689833",
+     "label": "Tickets & Infos",
+     "img": "2ce0acb2ff211143.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mlbuau7l4b",
+     "title": "WLADIMIR KAMINER - Müttertage",
+     "when": "So 3.1.",
+     "time": "19:00",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 32,05 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wladimir-kaminer-muttertage-evnt_mlbuau7l4b",
+     "label": "Tickets & Infos",
+     "img": "6342d2d9584544d2.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_01be832fb0",
+     "title": "Disney Der Glöckner von Notre Dame",
+     "when": "Mi 6.1.",
+     "time": "19:30",
+     "date": "2027-01-06",
+     "span": [
+      "2027-01-06",
+      "2027-01-06"
+     ],
+     "venue": "Alte Oper Frankfurt",
+     "price": "ab 79,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/disney-der-glockner-von-notre-dame/18904",
+     "label": "Tickets & Infos",
+     "img": "10a048c47efbd0ff.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_b9fe6c1e69",
+     "title": "Blok3 – Live Europe 2027",
+     "when": "Fr 8.1.",
+     "time": "20:00",
+     "date": "2027-01-08",
+     "span": [
+      "2027-01-08",
+      "2027-01-08"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "",
+     "kind": "Konzert",
+     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/blok3.html",
+     "label": "Tickets & Infos",
+     "img": "22d476ca9b288c61.jpg",
+     "multi": false
+    },
+    {
+     "id": "ext_ed830a8ebe",
+     "title": "POP GIRLY NIGHT",
+     "when": "Fr 8.1.",
+     "time": "23:00",
+     "date": "2027-01-08",
+     "span": [
+      "2027-01-08",
+      "2027-01-08"
      ],
      "venue": "ZOOM Frankfurt",
      "price": "",
      "kind": "Party",
-     "url": "https://zoomfrankfurt.com/programm/silvester-2026",
+     "url": "https://zoomfrankfurt.com/programm/pop-girly-night-2027-01",
      "label": "Tickets & Infos",
-     "img": "4af63770685fce00.jpg",
+     "img": "2ac59dda251aa763.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_3ins1xb18t",
+     "title": "MIDNIGHT-RELEASE PARTY ACOTAR 7",
+     "when": "Mo 11.1.",
+     "time": "21:00",
+     "date": "2027-01-11",
+     "span": [
+      "2027-01-11",
+      "2027-01-11"
+     ],
+     "venue": "Hugendubel",
+     "price": "",
+     "kind": "Party",
+     "url": "https://louco.app/events/midnight-release-party-acotar-7-evnt_3ins1xb18t",
+     "label": "Tickets & Infos",
+     "img": "d42778883c4bea17.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mllvdgvm3d",
+     "title": "Macho Man",
+     "when": "Do 21.1.",
+     "time": "19:30",
+     "date": "2027-01-21",
+     "span": [
+      "2027-01-21",
+      "2027-01-21"
+     ],
+     "venue": "Theater Alte Brücke",
+     "price": "ab 21,80 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/macho-man-komodie-nach-dem-romanbestseller-von-moritz-netenjakob-evnt_mllvdgvm3d",
+     "label": "Tickets & Infos",
+     "img": "e26101e79ff36a7a.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_b27o7hj0xf",
+     "title": "Die hessische Weiberfastnacht 2027",
+     "when": "Do 21.1.",
+     "time": "19:31",
+     "date": "2027-01-21",
+     "span": [
+      "2027-01-21",
+      "2027-01-21"
+     ],
+     "venue": "HR-Fernsehstudios",
+     "price": "ab 35 €",
+     "kind": "Konzert",
+     "url": "https://louco.app/events/die-hessische-weiberfastnacht-2027-evnt_b27o7hj0xf",
+     "label": "Tickets & Infos",
+     "img": "5f2429fa479abffe.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_8ob76dc2ux",
+     "title": "10. Jazzfestival",
+     "when": "Do 28.1.",
+     "time": "20:00",
+     "date": "2027-01-28",
+     "span": [
+      "2027-01-28",
+      "2027-01-28"
+     ],
+     "venue": "Sankt Bonifatius Frankfurt",
+     "price": "ab 23 €",
+     "kind": "Rock & Pop",
+     "url": "https://louco.app/events/10-jazzfestival-moritz-stahl-transient-bodies-evnt_8ob76dc2ux",
+     "label": "Tickets & Infos",
+     "img": "d6dc36ade6e53c80.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_ot5dkpa7p9",
+     "title": "Mindestens haltbar bis",
+     "when": "Fr 29.1.",
+     "time": "20:00",
+     "date": "2027-01-29",
+     "span": [
+      "2027-01-29",
+      "2027-01-29"
+     ],
+     "venue": "Kulturhaus Frankfurt",
+     "price": "ab 25,40 €",
+     "kind": "",
+     "url": "https://louco.app/events/mindestens-haltbar-bis-von-und-mit-melina-hepp-evnt_ot5dkpa7p9",
+     "label": "Tickets & Infos",
+     "img": "8781104f8561d3f0.jpg",
      "multi": false
     }
    ]
