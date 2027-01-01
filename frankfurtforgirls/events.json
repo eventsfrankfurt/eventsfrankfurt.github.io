@@ -35,6 +35,24 @@
    ],
    "items": [
     {
+     "id": "ext_707ca855d0",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Sa 2.1.",
+     "time": "14:30",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18802",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_88t4k9z3r6",
      "title": "Schwanensee",
      "when": "Sa 2.1.",
@@ -50,6 +68,24 @@
      "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
      "label": "Tickets & Infos",
      "img": "ed0befb0cb997e26.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_be20zxiiim",
+     "title": "Internationale Varietérevue 2026/27",
+     "when": "Sa 2.1.",
+     "time": "22:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Tigerpalast",
+     "price": "ab 89 €",
+     "kind": "",
+     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_be20zxiiim",
+     "label": "Tickets & Infos",
+     "img": "96fa2f6181920822.jpg",
      "multi": false
     },
     {
@@ -97,6 +133,24 @@
      "multi": false
     },
     {
+     "id": "ext_707ca855d0",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Sa 2.1.",
+     "time": "14:30",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18802",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_88t4k9z3r6",
      "title": "Schwanensee",
      "when": "Sa 2.1.",
@@ -112,6 +166,24 @@
      "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
      "label": "Tickets & Infos",
      "img": "ed0befb0cb997e26.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_be20zxiiim",
+     "title": "Internationale Varietérevue 2026/27",
+     "when": "Sa 2.1.",
+     "time": "22:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Tigerpalast",
+     "price": "ab 89 €",
+     "kind": "",
+     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_be20zxiiim",
+     "label": "Tickets & Infos",
+     "img": "96fa2f6181920822.jpg",
      "multi": false
     },
     {
@@ -213,6 +285,24 @@
      "multi": false
     },
     {
+     "id": "ext_707ca855d0",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Sa 2.1.",
+     "time": "14:30",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18802",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_88t4k9z3r6",
      "title": "Schwanensee",
      "when": "Sa 2.1.",
@@ -228,6 +318,24 @@
      "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
      "label": "Tickets & Infos",
      "img": "ed0befb0cb997e26.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_be20zxiiim",
+     "title": "Internationale Varietérevue 2026/27",
+     "when": "Sa 2.1.",
+     "time": "22:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Tigerpalast",
+     "price": "ab 89 €",
+     "kind": "",
+     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_be20zxiiim",
+     "label": "Tickets & Infos",
+     "img": "96fa2f6181920822.jpg",
      "multi": false
     },
     {
@@ -329,6 +437,24 @@
      "multi": false
     },
     {
+     "id": "ext_707ca855d0",
+     "title": "Romeo & Julia – Liebe ist alles",
+     "when": "Sa 2.1.",
+     "time": "14:30",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Alte Oper",
+     "price": "ab 69,99 €",
+     "kind": "Musical",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18802",
+     "label": "Tickets & Infos",
+     "img": "13bc7edc42d41657.jpg",
+     "multi": false
+    },
+    {
      "id": "evnt_88t4k9z3r6",
      "title": "Schwanensee",
      "when": "Sa 2.1.",
@@ -344,6 +470,24 @@
      "url": "https://louco.app/events/schwanensee-grand-classic-ballet-die-traditionelle-wintertournee-evnt_88t4k9z3r6",
      "label": "Tickets & Infos",
      "img": "ed0befb0cb997e26.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_be20zxiiim",
+     "title": "Internationale Varietérevue 2026/27",
+     "when": "Sa 2.1.",
+     "time": "22:00",
+     "date": "2027-01-02",
+     "span": [
+      "2027-01-02",
+      "2027-01-02"
+     ],
+     "venue": "Tigerpalast",
+     "price": "ab 89 €",
+     "kind": "",
+     "url": "https://louco.app/events/internationale-varieterevue-202627-evnt_be20zxiiim",
+     "label": "Tickets & Infos",
+     "img": "96fa2f6181920822.jpg",
      "multi": false
     },
     {
