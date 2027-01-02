@@ -1,15 +1,8 @@
 {
  "handle": "069studentlife",
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "categories": {
   "heute": {
-   "range": [
-    "2027-01-01",
-    "2027-01-01"
-   ],
-   "items": []
-  },
-  "morgen": {
    "range": [
     "2027-01-02",
     "2027-01-02"
@@ -53,9 +46,35 @@
     }
    ]
   },
+  "morgen": {
+   "range": [
+    "2027-01-03",
+    "2027-01-03"
+   ],
+   "items": [
+    {
+     "id": "evnt_apjw6gnpld",
+     "title": "Löwen Frankfurt vs. ERC Ingolstadt",
+     "when": "So 3.1.",
+     "time": "16:30",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-erc-ingolstadt-evnt_apjw6gnpld",
+     "label": "Tickets & Infos",
+     "img": "282bb597795533a6.jpg",
+     "multi": false
+    }
+   ]
+  },
   "wochenende": {
    "range": [
-    "2027-01-01",
+    "2027-01-02",
     "2027-01-03"
    ],
    "items": [
@@ -117,7 +136,7 @@
   },
   "woche": {
    "range": [
-    "2027-01-01",
+    "2027-01-02",
     "2027-01-03"
    ],
    "items": [
@@ -179,7 +198,7 @@
   },
   "monat": {
    "range": [
-    "2027-01-01",
+    "2027-01-02",
     "2027-01-31"
    ],
    "items": [

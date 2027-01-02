@@ -1,34 +1,8 @@
 {
  "handle": "069millenials",
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "categories": {
   "heute": {
-   "range": [
-    "2027-01-01",
-    "2027-01-01"
-   ],
-   "items": [
-    {
-     "id": "evnt_e61c4r6kwz",
-     "title": "Oh mein Gott!",
-     "when": "Fr 1.1.",
-     "time": "20:00",
-     "date": "2027-01-01",
-     "span": [
-      "2027-01-01",
-      "2027-01-01"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 25,40 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61c4r6kwz",
-     "label": "Tickets & Infos",
-     "img": "1459eccb7cbbc5de.jpg",
-     "multi": false
-    }
-   ]
-  },
-  "morgen": {
    "range": [
     "2027-01-02",
     "2027-01-02"
@@ -90,30 +64,74 @@
     }
    ]
   },
-  "wochenende": {
+  "morgen": {
    "range": [
-    "2027-01-01",
+    "2027-01-03",
     "2027-01-03"
    ],
    "items": [
     {
-     "id": "evnt_e61c4r6kwz",
-     "title": "Oh mein Gott!",
-     "when": "Fr 1.1.",
-     "time": "20:00",
-     "date": "2027-01-01",
+     "id": "evnt_apjw6gnpld",
+     "title": "Löwen Frankfurt vs. ERC Ingolstadt",
+     "when": "So 3.1.",
+     "time": "16:30",
+     "date": "2027-01-03",
      "span": [
-      "2027-01-01",
-      "2027-01-01"
+      "2027-01-03",
+      "2027-01-03"
      ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 25,40 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61c4r6kwz",
+     "venue": "Eissporthalle Frankfurt",
+     "price": "ab 9 €",
+     "kind": "Eishockey",
+     "url": "https://louco.app/events/lowen-frankfurt-erc-ingolstadt-evnt_apjw6gnpld",
      "label": "Tickets & Infos",
-     "img": "1459eccb7cbbc5de.jpg",
+     "img": "282bb597795533a6.jpg",
      "multi": false
     },
+    {
+     "id": "ext_a5bc7449e9",
+     "title": "Feuerwerk der Turnkunst",
+     "when": "So 3.1.",
+     "time": "19:00",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Festhalle Frankfurt",
+     "price": "",
+     "kind": "Show",
+     "url": "https://festhalle.messefrankfurt.com/frankfurt/en/event-calendar/feuerwerk-der-turnkunst.html",
+     "label": "Tickets & Infos",
+     "img": "9e6be8918a70a55f.jpg",
+     "multi": false
+    },
+    {
+     "id": "evnt_mlbuau7l4b",
+     "title": "WLADIMIR KAMINER - Müttertage",
+     "when": "So 3.1.",
+     "time": "19:00",
+     "date": "2027-01-03",
+     "span": [
+      "2027-01-03",
+      "2027-01-03"
+     ],
+     "venue": "Batschkapp",
+     "price": "ab 32,05 €",
+     "kind": "Theater",
+     "url": "https://louco.app/events/wladimir-kaminer-muttertage-evnt_mlbuau7l4b",
+     "label": "Tickets & Infos",
+     "img": "6342d2d9584544d2.jpg",
+     "multi": false
+    }
+   ]
+  },
+  "wochenende": {
+   "range": [
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "items": [
     {
      "id": "ext_e0b5b3d18c",
      "title": "Candlelight: Michael Jackson",
@@ -226,28 +244,10 @@
   },
   "woche": {
    "range": [
-    "2027-01-01",
+    "2027-01-02",
     "2027-01-03"
    ],
    "items": [
-    {
-     "id": "evnt_e61c4r6kwz",
-     "title": "Oh mein Gott!",
-     "when": "Fr 1.1.",
-     "time": "20:00",
-     "date": "2027-01-01",
-     "span": [
-      "2027-01-01",
-      "2027-01-01"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 25,40 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61c4r6kwz",
-     "label": "Tickets & Infos",
-     "img": "1459eccb7cbbc5de.jpg",
-     "multi": false
-    },
     {
      "id": "ext_e0b5b3d18c",
      "title": "Candlelight: Michael Jackson",
@@ -360,28 +360,10 @@
   },
   "monat": {
    "range": [
-    "2027-01-01",
+    "2027-01-02",
     "2027-01-31"
    ],
    "items": [
-    {
-     "id": "evnt_e61c4r6kwz",
-     "title": "Oh mein Gott!",
-     "when": "Fr 1.1.",
-     "time": "20:00",
-     "date": "2027-01-01",
-     "span": [
-      "2027-01-01",
-      "2027-01-01"
-     ],
-     "venue": "Kulturhaus Frankfurt",
-     "price": "ab 25,40 €",
-     "kind": "Theater",
-     "url": "https://louco.app/events/oh-mein-gott-komodie-von-anat-gov-evnt_e61c4r6kwz",
-     "label": "Tickets & Infos",
-     "img": "1459eccb7cbbc5de.jpg",
-     "multi": false
-    },
     {
      "id": "ext_e0b5b3d18c",
      "title": "Candlelight: Michael Jackson",
